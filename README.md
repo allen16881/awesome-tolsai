@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Mobile Agent Testers](https://www.tolsai.com/tools/mobile-agent-testers-ai-app-testing-on-20-phones) · [GitHub](https://github.com/pierridotite/mobile-agent-testers) — 20 AI testers try your mobile app on 20 phones in parallel, no test scripts.
-- [Ephyra](https://www.tolsai.com/tools/ephyra-datadog-agentic-property-based-testing) · [GitHub](https://github.com/datadog-labs/ephyra) — Datadog's property-based testing library built for coding agents to find bugs.
-- [AgentScope](https://www.tolsai.com/tools/agentscope-python-agent-framework) · [GitHub](https://github.com/agentscope-ai/agentscope) — Python agent framework with tools, MCP, multi-agent pipelines and realtime voice.
+- [Riffsheet](https://www.tolsai.com/tools/riffsheet-ai-video-breakdown-skill-claude-code) · [GitHub](https://github.com/riffkit/riffsheet) — Shot-by-shot video breakdown skill for Claude Code and Codex, run on your own machine.
+- [Turbotap](https://www.tolsai.com/tools/turbotap-iphone-automation-cli-for-ai-agents) · [GitHub](https://github.com/Maxteabag/turbotap) — Drive a real iPhone over Wi-Fi from Claude Code, Codex or your terminal.
+- [Aethens](https://www.tolsai.com/tools/aethens-audit-ai-eval-verifiers-rl-environments) · [GitHub](https://github.com/beastrog/aethens) — Audit the tests that score your coding agents: an open CLI for AI eval verifiers.
 
-All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -134,6 +134,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI Agent
 
+- [Pippin](https://www.tolsai.com/tools/pippin-message-your-ai-agents-from-phone) — Reply to your AI coding agents from your phone in an end-to-end encrypted room. （[中文](https://www.tolsai.com/zh/tools/pippin-message-your-ai-agents-from-phone)：在手机上回复 AI 编程 Agent：端到端加密，免注册免安装） `added 2026-11-29`
+- [Fleetlayer](https://www.tolsai.com/tools/fleetlayer-connect-claude-code-codex-sessions-across-machines) — Connect Claude Code and Codex sessions across your machines and accounts. （[中文](https://www.tolsai.com/zh/tools/fleetlayer-connect-claude-code-codex-sessions-across-machines)：把多台机器、多个账号上的 Claude Code 和 Codex 会话连成一个 Agent 舰队） `added 2026-11-29`
+- [Turbotap](https://www.tolsai.com/tools/turbotap-iphone-automation-cli-for-ai-agents) — Drive a real iPhone over Wi-Fi from Claude Code, Codex or your terminal. （[中文](https://www.tolsai.com/zh/tools/turbotap-iphone-automation-cli-for-ai-agents)：用 AI Agent 远程操控真实 iPhone：Wi-Fi 下一条命令跑完多步操作） `added 2026-11-29`
 - [Hush](https://www.tolsai.com/tools/hush-fast-background-computer-use-for-ai-agents-mac) — Fast background computer use for AI agents on macOS: 178 ms per action round. （[中文](https://www.tolsai.com/zh/tools/hush-fast-background-computer-use-for-ai-agents-mac)：让 AI Agent 在后台操作 Mac 应用，单轮 178 毫秒。） `added 2026-11-27`
 - [AgentScope](https://www.tolsai.com/tools/agentscope-python-agent-framework) — Python agent framework with tools, MCP, multi-agent pipelines and realtime voice. （[中文](https://www.tolsai.com/zh/tools/agentscope-python-agent-framework)：Python 智能体框架，内置工具、MCP、多 Agent 与实时语音。） `added 2026-11-27`
 - [Agent First Browse](https://www.tolsai.com/tools/agent-first-browse-token-efficient-browser-mcp) — Fast, token-efficient autonomous browser control for AI agents, with MCP and CLI. （[中文](https://www.tolsai.com/zh/tools/agent-first-browse-token-efficient-browser-mcp)：面向 AI Agent 的省 token 浏览器控制，基于无障碍树，带 MCP 和 CLI。） `added 2026-11-26`
@@ -232,6 +235,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI API
 
+- [WikiVectors](https://www.tolsai.com/tools/wikivectors-wikipedia-search-api-for-ai) — Wikipedia search API for AI apps: citable paragraphs with source links, updated within the hour. （[中文](https://www.tolsai.com/zh/tools/wikivectors-wikipedia-search-api-for-ai)：给 AI 应用用的维基百科搜索 API：返回可引用段落和来源，一小时内同步） `added 2026-11-29`
 - [Maglev](https://www.tolsai.com/tools/maglev-mcp-tools-one-api-key) — MCP server that gives AI agents hundreds of third-party tools through one API key, paid per call. （[中文](https://www.tolsai.com/zh/tools/maglev-mcp-tools-one-api-key)：一个 API Key 给 AI Agent 接上数百个第三方工具的 MCP 服务器，按调用付费。） `added 2026-11-21`
 - [opencodex](https://www.tolsai.com/tools/opencodex-coding-agent-gateway) — Open-source local gateway that lets Codex, Claude Code and other coding tools run on the model provider you choose. （[中文](https://www.tolsai.com/zh/tools/opencodex-coding-agent-gateway)：开源本地模型网关：让 Codex、Claude Code 等编程工具接入你自选的模型供应商。） `added 2026-11-14`
 - [Makoda](https://www.tolsai.com/tools/makoda-local-ai-api) — Reuse your ChatGPT or Claude / Codex subscription as a local AI API for your dev projects, without a separate API key. （[中文](https://www.tolsai.com/zh/tools/makoda-local-ai-api)：把已有的 ChatGPT 或 Claude／Codex 订阅变成开发用的本地 AI API，无需另购 API Key。） `added 2026-11-07`
@@ -258,6 +262,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI Browsers
 
+- [browser-cli](https://www.tolsai.com/tools/browser-cli-coding-agents-use-your-signed-in-browser) — Let Claude Code, Codex or Cursor use the browser you're already signed into. （[中文](https://www.tolsai.com/zh/tools/browser-cli-coding-agents-use-your-signed-in-browser)：让编程 Agent 直接用你已登录的浏览器：Chrome、Arc、Firefox 都行） `added 2026-11-29`
 - [turbo-browser-mcp](https://www.tolsai.com/tools/turbo-browser-mcp-playwright-server) — Playwright MCP server with 10 batched tools, delta DOM snapshots and one-turn form filling to cut agent token use. （[中文](https://www.tolsai.com/zh/tools/turbo-browser-mcp-playwright-server)：基于 Playwright 的 MCP 服务器，10 个批量工具、增量 DOM 快照、一轮填完表单，帮 Agent 省 Token。） `added 2026-11-16`
 - [agweb](https://www.tolsai.com/tools/agweb-browser-for-coding-agents) — macOS browser for coding agents on WebKit: never steals focus, one live dashboard for every agent's tabs, light on memory. （[中文](https://www.tolsai.com/zh/tools/agweb-browser-for-coding-agents)：给编程 Agent 用的 macOS 浏览器（WebKit）：不抢焦点，一个面板看所有 Agent 的标签页，省内存。） `added 2026-11-15`
 - [Peji](https://www.tolsai.com/tools/peji-ai-browser) — Agentic AI browser for iPhone that operates real web pages for you (navigating, clicking and typing) and asks before anything sensitive. （[中文](https://www.tolsai.com/zh/tools/peji-ai-browser)：iPhone 上的智能体 AI 浏览器：替你在真实网页里导航、点击、输入完成任务，涉及敏感操作前会先征求确认。） `added 2026-11-04`
@@ -279,6 +284,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI Code Assistant
 
+- [AgentWitch](https://www.tolsai.com/tools/agentwitch-lessons-memory-for-coding-agents) — Stop your coding agents from repeating the same mistake: shared lessons and token-waste insight. （[中文](https://www.tolsai.com/zh/tools/agentwitch-lessons-memory-for-coding-agents)：让 Claude Code、Cursor 不再犯同样的错：编程 Agent 经验记忆与 Token 浪费分析） `added 2026-11-29`
+- [DASH](https://www.tolsai.com/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side) — Run Claude Code, Codex and Cursor side by side on one canvas and see who needs you. （[中文](https://www.tolsai.com/zh/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side)：同时跑 Claude Code、Codex、Cursor：多 Agent 画布，一眼看到谁在等你） `added 2026-11-29`
+- [Canopy](https://www.tolsai.com/tools/canopy-open-canvas-for-coding-agents) — A canvas for coding agents, terminals, a browser and an iOS simulator side by side. （[中文](https://www.tolsai.com/zh/tools/canopy-open-canvas-for-coding-agents)：编程 Agent 画布：多个 Agent、终端、浏览器和 iOS 模拟器摆在一屏） `added 2026-11-29`
+- [Unterm](https://www.tolsai.com/tools/unterm-gpu-terminal-for-claude-code-codex) — A Rust GPU terminal built for Claude Code, Codex and Gemini CLI agents. （[中文](https://www.tolsai.com/zh/tools/unterm-gpu-terminal-for-claude-code-codex)：Claude Code、Codex 专用终端：Rust GPU 渲染，多 Agent 各用独立工作树） `added 2026-11-29`
 - [KeepPlain](https://www.tolsai.com/tools/keepplain-git-blame-agent-sessions) — Git blame for AI agent sessions: see which Claude Code, Codex or Cursor session wrote a line and why. （[中文](https://www.tolsai.com/zh/tools/keepplain-git-blame-agent-sessions)：AI Agent 会话版 git blame：查出某行代码是哪个 Claude Code、Codex 或 Cursor 会话写的、为什么这样写。） `added 2026-11-23`
 - [trix](https://www.tolsai.com/tools/trix-terminal-workspace-coding-agents) — Terminal workspace for coding agents: see which agent is working, waiting for you or finished. （[中文](https://www.tolsai.com/zh/tools/trix-terminal-workspace-coding-agents)：编程 Agent 的终端工作台：一眼看出哪个 Agent 在干活、在等你、已完成。） `added 2026-11-23`
 - [agent-mcts](https://www.tolsai.com/tools/agent-mcts-monte-carlo-tree-search-coding-agents) — Monte Carlo tree search for coding agents: run Claude Code on several branches and apply the best result. （[中文](https://www.tolsai.com/zh/tools/agent-mcts-monte-carlo-tree-search-coding-agents)：给编程 Agent 加上蒙特卡洛树搜索：让 Claude Code 多路尝试，自动选出最佳结果。） `added 2026-11-23`
@@ -474,6 +483,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI For Data Analytics
 
+- [DashPrompts](https://www.tolsai.com/tools/dashprompts-ai-power-bi-dashboard-generator) — AI Power BI dashboard generator: upload CSV or Excel, describe it, get an editable .pbip. （[中文](https://www.tolsai.com/zh/tools/dashprompts-ai-power-bi-dashboard-generator)：AI 生成 Power BI 仪表板：上传 CSV 或 Excel，一句话描述就出可编辑报表） `added 2026-11-29`
 - [SaturnSQL Context](https://www.tolsai.com/tools/saturnsql-context-layer-for-ai) — Context layer that teaches Claude, ChatGPT and Cursor what your database columns mean, so AI answers match your team's numbers. （[中文](https://www.tolsai.com/zh/tools/saturnsql-context-layer-for-ai)：数据库 AI 上下文层：告诉 Claude、ChatGPT、Cursor 每个字段是什么意思，查数不再算错。） `added 2026-11-21`
 - [Wren AI](https://www.tolsai.com/tools/wren-ai-genbi-text-to-sql) — Open-source GenBI engine: a governed semantic layer so AI agents turn business questions into correct SQL and dashboards. （[中文](https://www.tolsai.com/zh/tools/wren-ai-genbi-text-to-sql)：开源 GenBI 引擎：给 AI Agent 提供受治理的语义层，把业务问题转成正确的 SQL 和看板。） `added 2026-11-16`
 - [Airbyte](https://www.tolsai.com/tools/airbyte-data-ai-agents) — Open-source data movement for ELT pipelines and AI agents: APIs, databases and files into warehouses, lakes and AI apps. （[中文](https://www.tolsai.com/zh/tools/airbyte-data-ai-agents)：开源数据移动平台：面向 ELT 与 AI Agent，把 API／数据库／文件同步到数仓、湖与 AI 应用。） `added 2026-11-07`
@@ -777,6 +787,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI Testing
 
+- [Aethens](https://www.tolsai.com/tools/aethens-audit-ai-eval-verifiers-rl-environments) — Audit the tests that score your coding agents: an open CLI for AI eval verifiers. （[中文](https://www.tolsai.com/zh/tools/aethens-audit-ai-eval-verifiers-rl-environments)：AI 评测基准审计：找出 RL 环境和编程任务里会放过错误答案的测试） `added 2026-11-29`
 - [Selenia](https://www.tolsai.com/tools/selenia-plain-english-selenium-locators-local-model) — Find Selenium elements with plain English using a 24 MB local model, no LLM or API key. （[中文](https://www.tolsai.com/zh/tools/selenia-plain-english-selenium-locators-local-model)：用一句英文描述找 Selenium 元素，24MB 本地模型，不用大模型。） `added 2026-11-27`
 - [Ephyra](https://www.tolsai.com/tools/ephyra-datadog-agentic-property-based-testing) — Datadog's property-based testing library built for coding agents to find bugs. （[中文](https://www.tolsai.com/zh/tools/ephyra-datadog-agentic-property-based-testing)：Datadog 出品，让编程 Agent 自动写属性测试找 bug。） `added 2026-11-27`
 - [Mobile Agent Testers](https://www.tolsai.com/tools/mobile-agent-testers-ai-app-testing-on-20-phones) — 20 AI testers try your mobile app on 20 phones in parallel, no test scripts. （[中文](https://www.tolsai.com/zh/tools/mobile-agent-testers-ai-app-testing-on-20-phones)：20 个 AI 测试员同时在 20 台手机上测你的 App。） `added 2026-11-27`
@@ -824,6 +835,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI Video Editor
 
+- [Riffsheet](https://www.tolsai.com/tools/riffsheet-ai-video-breakdown-skill-claude-code) — Shot-by-shot video breakdown skill for Claude Code and Codex, run on your own machine. （[中文](https://www.tolsai.com/zh/tools/riffsheet-ai-video-breakdown-skill-claude-code)：短视频逐镜头拆解：让 Claude Code 分析爆款视频的剪辑和字幕节奏） `added 2026-11-29`
 - [Daydream](https://www.tolsai.com/tools/daydream-ai-video-editor-for-agents) — AI video editor built for agents, letting Claude, ChatGPT or any MCP client help you cut video. （[中文](https://www.tolsai.com/zh/tools/daydream-ai-video-editor-for-agents)：为 AI Agent 打造的视频编辑器，可让 Claude、ChatGPT 等通过 MCP 帮你剪片。） `added 2026-11-25`
 - [DaVinci Resolve MCP](https://www.tolsai.com/tools/davinci-resolve-mcp-server) — Open-source MCP server that lets AI assistants control DaVinci Resolve through its official Scripting API. （[中文](https://www.tolsai.com/zh/tools/davinci-resolve-mcp-server)：让 AI 助手通过官方脚本 API 操控 DaVinci Resolve 的开源 MCP 服务器。） `added 2026-11-24`
 - [Trainn MCP](https://www.tolsai.com/tools/trainn-mcp) — Connects Trainn to Claude, ChatGPT, Notion or Cursor so AI chat can create and update product videos, help articles and courses. （[中文](https://www.tolsai.com/zh/tools/trainn-mcp)：把 Trainn 接入 Claude、ChatGPT、Notion、Cursor：在 AI 对话里制作和更新产品视频、帮助文章和课程。） `added 2026-11-14`
@@ -858,6 +870,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI Voice Assistants
 
+- [Voicehook](https://www.tolsai.com/tools/voicehook-talk-to-coding-agents-by-voice) — Talk with Claude Code, Codex or Cursor like a phone call and answer by voice. （[中文](https://www.tolsai.com/zh/tools/voicehook-talk-to-coding-agents-by-voice)：用语音和 Claude Code 对话：像打电话一样给编程 Agent 布置和确认任务） `added 2026-11-29`
 - [ThunderPhone Zeus](https://www.tolsai.com/tools/thunderphone-zeus-voice-agent-harness) — ThunderPhone v3's Zeus is an agentic harness for building voice AI phone agents, with calls from 2¢ a minute. （[中文](https://www.tolsai.com/zh/tools/thunderphone-zeus-voice-agent-harness)：ThunderPhone v3 推出 Zeus：为语音 AI 电话 Agent 打造的 Agent 开发框架，通话低至每分钟 2 美分。） `added 2026-11-20`
 - [Dograh](https://www.tolsai.com/tools/dograh-open-source-voice-ai-agents) — Open-source, self-hostable voice AI agent platform with a visual workflow builder, an alternative to Vapi and Retell. （[中文](https://www.tolsai.com/zh/tools/dograh-open-source-voice-ai-agents)：开源、可自托管的语音 AI Agent 平台，带可视化流程编辑器，可替代 Vapi 和 Retell。） `added 2026-11-18`
 - [Jarvis](https://www.tolsai.com/tools/jarvis-local-ai-voice-assistant) — Private, local-first desktop AI assistant with voice and text chat, local memory and MCP tools; no subscription. （[中文](https://www.tolsai.com/zh/tools/jarvis-local-ai-voice-assistant)：私密、本地优先的桌面 AI 助手，支持语音和文字聊天、本地记忆和 MCP 工具，无需订阅。） `added 2026-11-17`
@@ -890,6 +903,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-27](daily/2026-11-27.md) �
 
 ## AI Writing Assistants
 
+- [Semantic Zoom](https://www.tolsai.com/tools/semantic-zoom-mac-app-plain-english-rewriter) — Mac app that turns workplace English into plain English and makes your replies sound natural. （[中文](https://www.tolsai.com/zh/tools/semantic-zoom-mac-app-plain-english-rewriter)：Mac 英文邮件润色和翻译助手：把地道英文读懂，把中式英语改自然） `added 2026-11-29`
 - [Draftmux](https://www.tolsai.com/tools/draftmux-polish-agent-written-pr-descriptions-slack-updates) — Editor for polishing the PR descriptions, issues and Slack updates your coding agent writes. （[中文](https://www.tolsai.com/zh/tools/draftmux-polish-agent-written-pr-descriptions-slack-updates)：让编程 Agent 起草 PR 说明和 Slack 消息，边改边看效果。） `added 2026-11-27`
 - [SimpleEnglish](https://www.tolsai.com/tools/simpleenglish-agent-skill) — An open-source agent skill that makes LLMs write plain English with the discipline of ASD-STE100 Simplified Technical English. （[中文](https://www.tolsai.com/zh/tools/simpleenglish-agent-skill)：开源 Agent 技能：让大模型按 ASD-STE100 简化技术英语的规范写出直白、无歧义的英文。） `added 2026-11-12`
 - [editmd](https://www.tolsai.com/tools/editmd) — Native macOS WYSIWYG markdown editor that merges an AI agent's edits into the open file in real time instead of clobbering yours. （[中文](https://www.tolsai.com/zh/tools/editmd)：macOS 原生所见即所得 Markdown 编辑器：AI 智能体改文件时实时合并，不会覆盖你的修改。） `added 2026-10-24`
