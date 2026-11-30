@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Riffsheet](https://www.tolsai.com/tools/riffsheet-ai-video-breakdown-skill-claude-code) · [GitHub](https://github.com/riffkit/riffsheet) — Shot-by-shot video breakdown skill for Claude Code and Codex, run on your own machine.
-- [Turbotap](https://www.tolsai.com/tools/turbotap-iphone-automation-cli-for-ai-agents) · [GitHub](https://github.com/Maxteabag/turbotap) — Drive a real iPhone over Wi-Fi from Claude Code, Codex or your terminal.
-- [Aethens](https://www.tolsai.com/tools/aethens-audit-ai-eval-verifiers-rl-environments) · [GitHub](https://github.com/beastrog/aethens) — Audit the tests that score your coding agents: an open CLI for AI eval verifiers.
+- [WebBrain](https://www.tolsai.com/tools/webbrain-ai-browser-agent-local-llm) · [GitHub](https://github.com/webbrain-one/webbrain) — WebBrain: AI browser agent for Chrome, Firefox and Edge
+- [Sophon-Realtime](https://www.tolsai.com/tools/sophon-realtime-full-duplex-voice-model) · [GitHub](https://github.com/adventists-ai/sophon-realtime) — Sophon-Realtime: full-duplex voice model that runs on a 24 GB GPU
+- [AEGIS Integrity](https://www.tolsai.com/tools/aegis-integrity-ai-citation-checker) · [GitHub](https://github.com/sunilgentyala/aegis-integrity) — AEGIS: catch invented citations and AI-text signals in a manuscript
 
-All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -59,6 +59,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 - [AI Image Recognition](#ai-image-recognition)
 - [AI Image Upscaler](#ai-image-upscaler)
 - [AI Inference](#ai-inference)
+- [AI Interior Design](#ai-interior-design)
 - [AI Investing](#ai-investing)
 - [AI Knowledge Base](#ai-knowledge-base)
 - [AI Knowledge Graph](#ai-knowledge-graph)
@@ -74,6 +75,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 - [AI Observability](#ai-observability)
 - [AI OCR](#ai-ocr)
 - [AI PDF](#ai-pdf)
+- [AI Plagiarism Checker](#ai-plagiarism-checker)
 - [AI Presentation Generator](#ai-presentation-generator)
 - [AI Productivity Tools](#ai-productivity-tools)
 - [AI Project Management](#ai-project-management)
@@ -134,6 +136,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## AI Agent
 
+- [Bunshin](https://www.tolsai.com/tools/bunshin-linux-desktops-for-ai-agents) — Bunshin: Linux desktops for AI agents in a tenth of a second （[中文](https://www.tolsai.com/zh/tools/bunshin-linux-desktops-for-ai-agents)：Bunshin：0.1 秒给 AI Agent 开一个 Linux 桌面（开源沙箱）） `added 2026-11-30`
 - [Pippin](https://www.tolsai.com/tools/pippin-message-your-ai-agents-from-phone) — Reply to your AI coding agents from your phone in an end-to-end encrypted room. （[中文](https://www.tolsai.com/zh/tools/pippin-message-your-ai-agents-from-phone)：在手机上回复 AI 编程 Agent：端到端加密，免注册免安装） `added 2026-11-29`
 - [Fleetlayer](https://www.tolsai.com/tools/fleetlayer-connect-claude-code-codex-sessions-across-machines) — Connect Claude Code and Codex sessions across your machines and accounts. （[中文](https://www.tolsai.com/zh/tools/fleetlayer-connect-claude-code-codex-sessions-across-machines)：把多台机器、多个账号上的 Claude Code 和 Codex 会话连成一个 Agent 舰队） `added 2026-11-29`
 - [Turbotap](https://www.tolsai.com/tools/turbotap-iphone-automation-cli-for-ai-agents) — Drive a real iPhone over Wi-Fi from Claude Code, Codex or your terminal. （[中文](https://www.tolsai.com/zh/tools/turbotap-iphone-automation-cli-for-ai-agents)：用 AI Agent 远程操控真实 iPhone：Wi-Fi 下一条命令跑完多步操作） `added 2026-11-29`
@@ -235,6 +238,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## AI API
 
+- [Wideband](https://www.tolsai.com/tools/wideband-flat-rate-coding-agent-plan) — Wideband: $25/month flat-rate model plan for coding agents （[中文](https://www.tolsai.com/zh/tools/wideband-flat-rate-coding-agent-plan)：Wideband：每月 25 美元不限量的编程 Agent 模型套餐） `added 2026-11-30`
 - [WikiVectors](https://www.tolsai.com/tools/wikivectors-wikipedia-search-api-for-ai) — Wikipedia search API for AI apps: citable paragraphs with source links, updated within the hour. （[中文](https://www.tolsai.com/zh/tools/wikivectors-wikipedia-search-api-for-ai)：给 AI 应用用的维基百科搜索 API：返回可引用段落和来源，一小时内同步） `added 2026-11-29`
 - [Maglev](https://www.tolsai.com/tools/maglev-mcp-tools-one-api-key) — MCP server that gives AI agents hundreds of third-party tools through one API key, paid per call. （[中文](https://www.tolsai.com/zh/tools/maglev-mcp-tools-one-api-key)：一个 API Key 给 AI Agent 接上数百个第三方工具的 MCP 服务器，按调用付费。） `added 2026-11-21`
 - [opencodex](https://www.tolsai.com/tools/opencodex-coding-agent-gateway) — Open-source local gateway that lets Codex, Claude Code and other coding tools run on the model provider you choose. （[中文](https://www.tolsai.com/zh/tools/opencodex-coding-agent-gateway)：开源本地模型网关：让 Codex、Claude Code 等编程工具接入你自选的模型供应商。） `added 2026-11-14`
@@ -262,6 +266,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## AI Browsers
 
+- [WebBrain](https://www.tolsai.com/tools/webbrain-ai-browser-agent-local-llm) — WebBrain: AI browser agent for Chrome, Firefox and Edge （[中文](https://www.tolsai.com/zh/tools/webbrain-ai-browser-agent-local-llm)：WebBrain：开源 AI 浏览器助手，可接本地 Ollama 模型） `added 2026-11-30`
 - [browser-cli](https://www.tolsai.com/tools/browser-cli-coding-agents-use-your-signed-in-browser) — Let Claude Code, Codex or Cursor use the browser you're already signed into. （[中文](https://www.tolsai.com/zh/tools/browser-cli-coding-agents-use-your-signed-in-browser)：让编程 Agent 直接用你已登录的浏览器：Chrome、Arc、Firefox 都行） `added 2026-11-29`
 - [turbo-browser-mcp](https://www.tolsai.com/tools/turbo-browser-mcp-playwright-server) — Playwright MCP server with 10 batched tools, delta DOM snapshots and one-turn form filling to cut agent token use. （[中文](https://www.tolsai.com/zh/tools/turbo-browser-mcp-playwright-server)：基于 Playwright 的 MCP 服务器，10 个批量工具、增量 DOM 快照、一轮填完表单，帮 Agent 省 Token。） `added 2026-11-16`
 - [agweb](https://www.tolsai.com/tools/agweb-browser-for-coding-agents) — macOS browser for coding agents on WebKit: never steals focus, one live dashboard for every agent's tabs, light on memory. （[中文](https://www.tolsai.com/zh/tools/agweb-browser-for-coding-agents)：给编程 Agent 用的 macOS 浏览器（WebKit）：不抢焦点，一个面板看所有 Agent 的标签页，省内存。） `added 2026-11-15`
@@ -284,6 +289,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## AI Code Assistant
 
+- [spov](https://www.tolsai.com/tools/spov-opencode-modal-sandboxes) — spov: OpenCode agents in disposable Modal sandboxes （[中文](https://www.tolsai.com/zh/tools/spov-opencode-modal-sandboxes)：spov：把 OpenCode 编程 Agent 放进一次性 Modal 沙箱运行） `added 2026-11-30`
 - [AgentWitch](https://www.tolsai.com/tools/agentwitch-lessons-memory-for-coding-agents) — Stop your coding agents from repeating the same mistake: shared lessons and token-waste insight. （[中文](https://www.tolsai.com/zh/tools/agentwitch-lessons-memory-for-coding-agents)：让 Claude Code、Cursor 不再犯同样的错：编程 Agent 经验记忆与 Token 浪费分析） `added 2026-11-29`
 - [DASH](https://www.tolsai.com/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side) — Run Claude Code, Codex and Cursor side by side on one canvas and see who needs you. （[中文](https://www.tolsai.com/zh/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side)：同时跑 Claude Code、Codex、Cursor：多 Agent 画布，一眼看到谁在等你） `added 2026-11-29`
 - [Canopy](https://www.tolsai.com/tools/canopy-open-canvas-for-coding-agents) — A canvas for coding agents, terminals, a browser and an iOS simulator side by side. （[中文](https://www.tolsai.com/zh/tools/canopy-open-canvas-for-coding-agents)：编程 Agent 画布：多个 Agent、终端、浏览器和 iOS 模拟器摆在一屏） `added 2026-11-29`
@@ -377,6 +383,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## AI Developer Tools
 
+- [Calyban](https://www.tolsai.com/tools/calyban-install-claude-code-skills-mcp-servers) — Calyban: one-click installer for Claude Code skills and MCP servers （[中文](https://www.tolsai.com/zh/tools/calyban-install-claude-code-skills-mcp-servers)：Calyban：一键安装 Claude Code 技能和 MCP 服务器，并做安全检查） `added 2026-11-30`
+- [leanprompt](https://www.tolsai.com/tools/leanprompt-llm-token-cost-audit-skill) — leanprompt: agent skills that cut wasted LLM tokens in your app （[中文](https://www.tolsai.com/zh/tools/leanprompt-llm-token-cost-audit-skill)：leanprompt：帮编程 Agent 找出应用里浪费的 LLM token） `added 2026-11-30`
+- [holix](https://www.tolsai.com/tools/holix-context-folding-mcp-server-rust) — holix: local context-folding MCP server that saves agent tokens （[中文](https://www.tolsai.com/zh/tools/holix-context-folding-mcp-server-rust)：holix：给编程 Agent 省上下文的本地记忆 MCP 服务器） `added 2026-11-30`
 - [Seahelm](https://www.tolsai.com/tools/seahelm-macos-workspace-parallel-coding-agents) — Native macOS workspace for running coding agents in parallel, one git worktree each. （[中文](https://www.tolsai.com/zh/tools/seahelm-macos-workspace-parallel-coding-agents)：Mac 原生工作台，一个 worktree 一个编程 Agent 并行开发。） `added 2026-11-27`
 - [Postvec](https://www.tolsai.com/tools/postvec-postgres-hybrid-search-embedding-migration) — PostgreSQL extension for hybrid BM25 and semantic search, with embedding migration without re-embedding. （[中文](https://www.tolsai.com/zh/tools/postvec-postgres-hybrid-search-embedding-migration)：PostgreSQL 扩展：一条 SQL 做 BM25 加语义混合检索，换嵌入模型不用重新嵌入。） `added 2026-11-26`
 - [Merget](https://www.tolsai.com/tools/merget-merge-queue-ai-coding-agents) — Merge queue for AI coding agents on GitHub, using static analysis to resolve conflicting pull requests. （[中文](https://www.tolsai.com/zh/tools/merget-merge-queue-ai-coding-agents)：面向 AI 编程 Agent 的 GitHub 合并队列，用静态分析发现并解决 PR 冲突。） `added 2026-11-26`
@@ -554,6 +563,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## AI Inference
 
+- [ramgod](https://www.tolsai.com/tools/ramgod-run-moe-llm-bigger-than-ram-mac) — ramgod: MoE LLM runner for Macs with less RAM than the model （[中文](https://www.tolsai.com/zh/tools/ramgod-run-moe-llm-bigger-than-ram-mac)：ramgod：8GB 内存的 Mac 也能跑超过内存的 MoE 大模型） `added 2026-11-30`
 - [vLLM Ascend](https://www.tolsai.com/tools/vllm-ascend-huawei-npu-inference) — Community plugin that runs the vLLM inference engine on Huawei Ascend NPUs. （[中文](https://www.tolsai.com/zh/tools/vllm-ascend-huawei-npu-inference)：让 vLLM 推理引擎跑在华为昇腾 NPU 上的社区官方插件。） `added 2026-11-19`
 - [TrnRT](https://www.tolsai.com/tools/trnrt-llm-inference-aws-trainium) — Open-source LLM inference engine for AWS Trainium with NKI megakernels, 1M-token context and an OpenAI-compatible API. （[中文](https://www.tolsai.com/zh/tools/trnrt-llm-inference-aws-trainium)：面向 AWS Trainium 的开源大模型推理引擎：NKI 融合内核、百万 token 上下文、兼容 OpenAI 接口。） `added 2026-11-18`
 - [ggml](https://www.tolsai.com/tools/ggml-tensor-library) — Dependency-free C/C++ tensor library behind llama.cpp, with 2 to 8-bit quantization and CPU/GPU/NPU/browser backends. （[中文](https://www.tolsai.com/zh/tools/ggml-tensor-library)：llama.cpp 背后的 C/C++ 张量库，无依赖，支持 2～8 位量化和 CPU/GPU/NPU/浏览器后端。） `added 2026-11-16`
@@ -563,6 +573,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 - [FreeToken](https://www.tolsai.com/tools/freetoken) — Open-source edge-native MoE serving engine for running frontier-scale open-weight models (290B+ MoE) locally on consumer NVIDIA GPUs. （[中文](https://www.tolsai.com/zh/tools/freetoken)：开源的端侧 MoE 推理引擎，让消费级 NVIDIA 显卡在本地跑前沿规模的开源权重模型（2900 亿参数以上的 MoE）。） `added 2026-11-02`
 - [spinf-serve](https://www.tolsai.com/tools/spinf-serve) — Open-source inference server for bulk classification: reads content once and returns calibrated probabilities for many questions on one GPU. （[中文](https://www.tolsai.com/zh/tools/spinf-serve)：开源批量分类推理服务器：内容只读一次，在单张 GPU 上为多个问题返回校准后的概率。） `added 2026-10-31`
 - [Magnitude](https://www.tolsai.com/tools/magnitude) — Open-source local inference engine that auto-tunes kernels for your hardware, claiming over 2x Ollama speed, with one-click agent connections. （[中文](https://www.tolsai.com/zh/tools/magnitude)：开源本地推理引擎，按你的硬件自动调优内核，官方称比 Ollama 快 2 倍以上，可一键接入编程智能体。） `added 2026-10-31`
+
+## AI Interior Design
+
+- [Roomzine](https://www.tolsai.com/tools/roomzine-ai-interior-design-from-photo) — Roomzine: AI interior design that turns a room photo into a magazine spread （[中文](https://www.tolsai.com/zh/tools/roomzine-ai-interior-design-from-photo)：Roomzine：上传一张房间照片，AI 生成装修改造效果杂志） `added 2026-11-30`
 
 ## AI Investing
 
@@ -651,6 +665,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 ## AI PDF
 
 - [Gamma PDF](https://www.tolsai.com/tools/gamma-pdf-ai-paper-reader) — Open-source, self-hostable PDF reader for papers with outliner notes, live LaTeX and an AI that gives cited answers. （[中文](https://www.tolsai.com/zh/tools/gamma-pdf-ai-paper-reader)：开源、可自建的论文 PDF 阅读器，带大纲笔记、实时 LaTeX，AI 回答附原文引用。） `added 2026-11-16`
+
+## AI Plagiarism Checker
+
+- [AEGIS Integrity](https://www.tolsai.com/tools/aegis-integrity-ai-citation-checker) — AEGIS: catch invented citations and AI-text signals in a manuscript （[中文](https://www.tolsai.com/zh/tools/aegis-integrity-ai-citation-checker)：AEGIS：查论文虚构引用和 AI 写作痕迹的开源工具） `added 2026-11-30`
 
 ## AI Presentation Generator
 
@@ -870,6 +888,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## AI Voice Assistants
 
+- [Sophon-Realtime](https://www.tolsai.com/tools/sophon-realtime-full-duplex-voice-model) — Sophon-Realtime: full-duplex voice model that runs on a 24 GB GPU （[中文](https://www.tolsai.com/zh/tools/sophon-realtime-full-duplex-voice-model)：Sophon-Realtime：开源全双工语音大模型，24GB 显卡可跑） `added 2026-11-30`
 - [Voicehook](https://www.tolsai.com/tools/voicehook-talk-to-coding-agents-by-voice) — Talk with Claude Code, Codex or Cursor like a phone call and answer by voice. （[中文](https://www.tolsai.com/zh/tools/voicehook-talk-to-coding-agents-by-voice)：用语音和 Claude Code 对话：像打电话一样给编程 Agent 布置和确认任务） `added 2026-11-29`
 - [ThunderPhone Zeus](https://www.tolsai.com/tools/thunderphone-zeus-voice-agent-harness) — ThunderPhone v3's Zeus is an agentic harness for building voice AI phone agents, with calls from 2¢ a minute. （[中文](https://www.tolsai.com/zh/tools/thunderphone-zeus-voice-agent-harness)：ThunderPhone v3 推出 Zeus：为语音 AI 电话 Agent 打造的 Agent 开发框架，通话低至每分钟 2 美分。） `added 2026-11-20`
 - [Dograh](https://www.tolsai.com/tools/dograh-open-source-voice-ai-agents) — Open-source, self-hostable voice AI agent platform with a visual workflow builder, an alternative to Vapi and Retell. （[中文](https://www.tolsai.com/zh/tools/dograh-open-source-voice-ai-agents)：开源、可自托管的语音 AI Agent 平台，带可视化流程编辑器，可替代 Vapi 和 Retell。） `added 2026-11-18`
@@ -896,6 +915,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## AI Workflow
 
+- [Agentic Signal](https://www.tolsai.com/tools/agentic-signal-visual-ai-workflow-local-models) — Agentic Signal: drag-and-drop AI workflows on local Ollama models （[中文](https://www.tolsai.com/zh/tools/agentic-signal-visual-ai-workflow-local-models)：Agentic Signal：拖拽节点搭 AI 工作流，可用本地 Ollama 模型） `added 2026-11-30`
 - [Windmill](https://www.tolsai.com/tools/windmill-ai-workflows) — Code-first platform for workflows, internal apps and AI agents on a fast self-hostable orchestrator. （[中文](https://www.tolsai.com/zh/tools/windmill-ai-workflows)：代码优先的工作流／内部应用／AI Agent 平台，可自托管的高速编排器。） `added 2026-11-07`
 - [AI-DLC](https://www.tolsai.com/tools/aidlc-workflows) — AWS Labs AI-Driven Development Life Cycle: harness-neutral workflows that turn coding assistants into structured, verifiable delivery. （[中文](https://www.tolsai.com/zh/tools/aidlc-workflows)：AWS Labs 的 AI 驱动开发生命周期：与具体 Agent 解耦的工作流，把编程助手变成可验证的交付流程。） `added 2026-11-06`
 - [GitHub Agentic Workflows](https://www.tolsai.com/tools/github-agentic-workflows) — GitHub's gh-aw CLI extension: write AI-powered repository automations in Markdown and run agents securely in GitHub Actions. （[中文](https://www.tolsai.com/zh/tools/github-agentic-workflows)：GitHub 官方的 gh-aw 命令行扩展：用 Markdown 编写 AI 驱动的仓库自动化，在 GitHub Actions 里安全运行智能体。） `added 2026-10-26`
@@ -953,6 +973,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-29](daily/2026-11-29.md) �
 
 ## Open Source AI Models
 
+- [laiaric-open](https://www.tolsai.com/tools/laiaric-open-text-to-json-model) — laiaric-open: 4.3B open-weight model for text-to-JSON extraction （[中文](https://www.tolsai.com/zh/tools/laiaric-open-text-to-json-model)：laiaric-open：4.3B 开源文本转 JSON 抽取模型） `added 2026-11-30`
 - [Heretic](https://www.tolsai.com/tools/heretic-llm-censorship-removal) — Open-source tool that modifies language models without training, such as removing refusals or reducing sycophancy. （[中文](https://www.tolsai.com/zh/tools/heretic-llm-censorship-removal)：开源工具：无需训练即可修改大模型行为，如去除拒答、减少谄媚。） `added 2026-11-20`
 - [homi](https://www.tolsai.com/tools/homi-audio-decision-model) — Open decision model that answers typed questions about an audio clip and returns a probability for every option, at very low cost. （[中文](https://www.tolsai.com/zh/tools/homi-audio-decision-model)：开源音频“决策模型”：针对一段音频回答带选项的问题，为每个选项给出概率，成本极低。） `added 2026-10-29`
 
