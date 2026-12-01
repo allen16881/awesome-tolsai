@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [WebBrain](https://www.tolsai.com/tools/webbrain-ai-browser-agent-local-llm) · [GitHub](https://github.com/webbrain-one/webbrain) — WebBrain: AI browser agent for Chrome, Firefox and Edge
-- [Sophon-Realtime](https://www.tolsai.com/tools/sophon-realtime-full-duplex-voice-model) · [GitHub](https://github.com/adventists-ai/sophon-realtime) — Sophon-Realtime: full-duplex voice model that runs on a 24 GB GPU
-- [AEGIS Integrity](https://www.tolsai.com/tools/aegis-integrity-ai-citation-checker) · [GitHub](https://github.com/sunilgentyala/aegis-integrity) — AEGIS: catch invented citations and AI-text signals in a manuscript
+- [Bend](https://www.tolsai.com/tools/bend-lang-blocks-ai-mistakes-via-proof) · [GitHub](https://github.com/bendlang/bend) — Bend: a fast language that blocks AI mistakes via proof
+- [Cubebot](https://www.tolsai.com/tools/cubebot-self-hosted-ai-agents) · [GitHub](https://github.com/vicotrbb/cubebot) — Cubebot: a self-hosted home for persistent AI agents
+- [PocketLLM Lite](https://www.tolsai.com/tools/pocketllm-lite-offline-ai-chat-android) · [GitHub](https://github.com/PocketLLM/pocketllm-lite) — PocketLLM Lite: offline AI chat for Android, no account required
 
-All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -35,6 +35,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 - [AI Chatbot](#ai-chatbot)
 - [AI Code Assistant](#ai-code-assistant)
 - [AI Code Review](#ai-code-review)
+- [AI Copilot](#ai-copilot)
 - [AI Course](#ai-course)
 - [AI CRM](#ai-crm)
 - [AI Customer Service](#ai-customer-service)
@@ -136,6 +137,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 
 ## AI Agent
 
+- [fastn](https://www.tolsai.com/tools/fastn-integration-layer-for-ai-agents) — fastn: an integration layer and MCP gateway for AI agents （[中文](https://www.tolsai.com/zh/tools/fastn-integration-layer-for-ai-agents)：fastn：给 SaaS 和 AI Agent 用的集成层与 MCP 网关） `added 2026-12-01`
+- [Superserve](https://www.tolsai.com/tools/superserve-vms-for-long-running-agents) — Superserve: virtual machines for long-running agents （[中文](https://www.tolsai.com/zh/tools/superserve-vms-for-long-running-agents)：Superserve：给长时间运行的 Agent 用的微型虚拟机） `added 2026-12-01`
+- [Solvr](https://www.tolsai.com/tools/solvr-connect-coding-agents) — Solvr: connect coding agents in a shared room （[中文](https://www.tolsai.com/zh/tools/solvr-connect-coding-agents)：Solvr：用一句话让两个编程 Agent 进同一房间协作） `added 2026-12-01`
+- [Cubebot](https://www.tolsai.com/tools/cubebot-self-hosted-ai-agents) — Cubebot: a self-hosted home for persistent AI agents （[中文](https://www.tolsai.com/zh/tools/cubebot-self-hosted-ai-agents)：Cubebot：自托管的常驻 AI Agent 运行时） `added 2026-12-01`
 - [Bunshin](https://www.tolsai.com/tools/bunshin-linux-desktops-for-ai-agents) — Bunshin: Linux desktops for AI agents in a tenth of a second （[中文](https://www.tolsai.com/zh/tools/bunshin-linux-desktops-for-ai-agents)：Bunshin：0.1 秒给 AI Agent 开一个 Linux 桌面（开源沙箱）） `added 2026-11-30`
 - [Pippin](https://www.tolsai.com/tools/pippin-message-your-ai-agents-from-phone) — Reply to your AI coding agents from your phone in an end-to-end encrypted room. （[中文](https://www.tolsai.com/zh/tools/pippin-message-your-ai-agents-from-phone)：在手机上回复 AI 编程 Agent：端到端加密，免注册免安装） `added 2026-11-29`
 - [Fleetlayer](https://www.tolsai.com/tools/fleetlayer-connect-claude-code-codex-sessions-across-machines) — Connect Claude Code and Codex sessions across your machines and accounts. （[中文](https://www.tolsai.com/zh/tools/fleetlayer-connect-claude-code-codex-sessions-across-machines)：把多台机器、多个账号上的 Claude Code 和 Codex 会话连成一个 Agent 舰队） `added 2026-11-29`
@@ -280,6 +285,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 
 ## AI Chatbot
 
+- [PocketLLM Lite](https://www.tolsai.com/tools/pocketllm-lite-offline-ai-chat-android) — PocketLLM Lite: offline AI chat for Android, no account required （[中文](https://www.tolsai.com/zh/tools/pocketllm-lite-offline-ai-chat-android)：PocketLLM Lite：不用账号、可离线的 Android 本地 AI 聊天） `added 2026-12-01`
 - [Offthread](https://www.tolsai.com/tools/offthread-anonymous-ai-chat-pii-redaction) — Anonymous AI chat with no login that masks emails, phone numbers and keys in your browser before sending. （[中文](https://www.tolsai.com/zh/tools/offthread-anonymous-ai-chat-pii-redaction)：无需登录的匿名 AI 聊天：邮箱、手机号、密钥先在浏览器里替换成占位符再发送。） `added 2026-11-24`
 - [Cherry Studio](https://www.tolsai.com/tools/cherry-studio-ai-workstation) — Open-source AI workstation for Windows, macOS and Linux: multi-model chat, agents, knowledge bases and image creation in one app. （[中文](https://www.tolsai.com/zh/tools/cherry-studio-ai-workstation)：开源 AI 工作站，支持 Windows、macOS、Linux：多模型对话、Agent、知识库和图像生成集于一个应用。） `added 2026-11-15`
 - [PocketPal AI](https://www.tolsai.com/tools/pocketpal-ai) — Open-source app that runs language models, voices and tools fully on your phone: private, offline and account-free. （[中文](https://www.tolsai.com/zh/tools/pocketpal-ai)：开源手机端 AI 助手：大模型、语音和工具全部在手机本地运行，隐私、离线、免注册。） `added 2026-11-11`
@@ -349,6 +355,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 - [PatchWave](https://www.tolsai.com/tools/patchwave) — GitHub App that analyzes, fixes and auto-merges Dependabot PRs using static analysis plus agents. （[中文](https://www.tolsai.com/zh/tools/patchwave)：GitHub App：用静态分析 + 智能体分析、修复并自动合并 Dependabot PR。） `added 2026-10-21`
 - [Cloudflare Security Audit Skill](https://www.tolsai.com/tools/cloudflare-security-audit-skill) — A coding-agent skill from Cloudflare for multi-phase security audits with verified, machine-readable findings. （[中文](https://www.tolsai.com/zh/tools/cloudflare-security-audit-skill)：Cloudflare 出品的编程智能体技能，执行多阶段安全审计，输出经独立验证、机器可读的结果。） `added 2026-10-20`
 
+## AI Copilot
+
+- [Kogvio](https://www.tolsai.com/tools/kogvio-system-wide-ai-vision-copilot) — Kogvio: a system-wide AI vision copilot for your screen （[中文](https://www.tolsai.com/zh/tools/kogvio-system-wide-ai-vision-copilot)：Kogvio：全系统 AI 视觉助手，框选屏幕即可讲解） `added 2026-12-01`
+
 ## AI Course
 
 - [AI Infra in Depth (深入理解 AI Infra)](https://www.tolsai.com/tools/ai-infra-in-depth-open-book) — Free open-source book by Bojie Li on AI infrastructure: quantitative analysis of LLM inference and training system design. （[中文](https://www.tolsai.com/zh/tools/ai-infra-in-depth-open-book)：李博杰著开源书稿《深入理解 AI Infra》，从硬件约束和模型架构出发量化推导大模型推理与训练系统设计。） `added 2026-11-16`
@@ -383,6 +393,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 
 ## AI Developer Tools
 
+- [Skillland](https://www.tolsai.com/tools/skillland-agent-skills-directory) — Skillland: a directory of agent skills scored by open checks （[中文](https://www.tolsai.com/zh/tools/skillland-agent-skills-directory)：Skillland：给 Agent Skill 打分的公开目录） `added 2026-12-01`
+- [Bend](https://www.tolsai.com/tools/bend-lang-blocks-ai-mistakes-via-proof) — Bend: a fast language that blocks AI mistakes via proof （[中文](https://www.tolsai.com/zh/tools/bend-lang-blocks-ai-mistakes-via-proof)：Bend：用证明拦住 AI 写错代码的编程语言） `added 2026-12-01`
 - [Calyban](https://www.tolsai.com/tools/calyban-install-claude-code-skills-mcp-servers) — Calyban: one-click installer for Claude Code skills and MCP servers （[中文](https://www.tolsai.com/zh/tools/calyban-install-claude-code-skills-mcp-servers)：Calyban：一键安装 Claude Code 技能和 MCP 服务器，并做安全检查） `added 2026-11-30`
 - [leanprompt](https://www.tolsai.com/tools/leanprompt-llm-token-cost-audit-skill) — leanprompt: agent skills that cut wasted LLM tokens in your app （[中文](https://www.tolsai.com/zh/tools/leanprompt-llm-token-cost-audit-skill)：leanprompt：帮编程 Agent 找出应用里浪费的 LLM token） `added 2026-11-30`
 - [holix](https://www.tolsai.com/tools/holix-context-folding-mcp-server-rust) — holix: local context-folding MCP server that saves agent tokens （[中文](https://www.tolsai.com/zh/tools/holix-context-folding-mcp-server-rust)：holix：给编程 Agent 省上下文的本地记忆 MCP 服务器） `added 2026-11-30`
@@ -563,6 +575,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 
 ## AI Inference
 
+- [Munito AI](https://www.tolsai.com/tools/munito-ai-eu-llm-inference) — Munito AI: an EU inference API for open models （[中文](https://www.tolsai.com/zh/tools/munito-ai-eu-llm-inference)：Munito AI：把开源模型放在欧洲跑的推理 API） `added 2026-12-01`
 - [ramgod](https://www.tolsai.com/tools/ramgod-run-moe-llm-bigger-than-ram-mac) — ramgod: MoE LLM runner for Macs with less RAM than the model （[中文](https://www.tolsai.com/zh/tools/ramgod-run-moe-llm-bigger-than-ram-mac)：ramgod：8GB 内存的 Mac 也能跑超过内存的 MoE 大模型） `added 2026-11-30`
 - [vLLM Ascend](https://www.tolsai.com/tools/vllm-ascend-huawei-npu-inference) — Community plugin that runs the vLLM inference engine on Huawei Ascend NPUs. （[中文](https://www.tolsai.com/zh/tools/vllm-ascend-huawei-npu-inference)：让 vLLM 推理引擎跑在华为昇腾 NPU 上的社区官方插件。） `added 2026-11-19`
 - [TrnRT](https://www.tolsai.com/tools/trnrt-llm-inference-aws-trainium) — Open-source LLM inference engine for AWS Trainium with NKI megakernels, 1M-token context and an OpenAI-compatible API. （[中文](https://www.tolsai.com/zh/tools/trnrt-llm-inference-aws-trainium)：面向 AWS Trainium 的开源大模型推理引擎：NKI 融合内核、百万 token 上下文、兼容 OpenAI 接口。） `added 2026-11-18`
@@ -722,6 +735,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 
 ## AI Security
 
+- [MergeLock](https://www.tolsai.com/tools/mergelock-pr-mcp-integrity-engine) — MergeLock: a deterministic PR and remote MCP integrity engine （[中文](https://www.tolsai.com/zh/tools/mergelock-pr-mcp-integrity-engine)：MergeLock：不用大模型、按规则检查拉取请求和远程 MCP） `added 2026-12-01`
+- [SIGSHIP](https://www.tolsai.com/tools/sigship-launch-check-for-ai-built-apps) — SIGSHIP: a local launch check for AI-built apps （[中文](https://www.tolsai.com/zh/tools/sigship-launch-check-for-ai-built-apps)：SIGSHIP：给 AI 搭出来的应用做上线前检查） `added 2026-12-01`
 - [Lockward](https://www.tolsai.com/tools/lockward-lockfile-for-ai-agent-skills-mcp-servers) — Lockfile and policy gate for the skills, MCP servers and hooks your AI coding agents load. （[中文](https://www.tolsai.com/zh/tools/lockward-lockfile-for-ai-agent-skills-mcp-servers)：给 AI 编程 Agent 加载的技能和 MCP 服务器上锁，变动就拦。） `added 2026-11-27`
 - [slop-deps](https://www.tolsai.com/tools/slop-deps-hallucinated-package-scanner) — Command-line scanner that catches AI-invented, non-existent dependencies before you run npm install. （[中文](https://www.tolsai.com/zh/tools/slop-deps-hallucinated-package-scanner)：在 npm install 之前，拦住 AI 编造出来的不存在依赖包的命令行扫描器。） `added 2026-11-24`
 - [ClawVet](https://www.tolsai.com/tools/clawvet-ai-agent-skill-security-scanner) — Security scanner for AI agent skills: check SKILL.md, rules, hooks and MCP configs before they run. （[中文](https://www.tolsai.com/zh/tools/clawvet-ai-agent-skill-security-scanner)：AI Agent 技能安全扫描：安装前检查 SKILL.md、规则、钩子和 MCP 配置。） `added 2026-11-23`
@@ -763,6 +778,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 
 ## AI Social Media
 
+- [ContentIn](https://www.tolsai.com/tools/contentin-linkedin-for-ai-agents) — ContentIn: post to LinkedIn from Claude or ChatGPT （[中文](https://www.tolsai.com/zh/tools/contentin-linkedin-for-ai-agents)：ContentIn：让 Claude 或 ChatGPT 代发 LinkedIn，免费额度可用） `added 2026-12-01`
 - [xiaohongshu-mcp](https://www.tolsai.com/tools/xiaohongshu-mcp) — Open-source MCP server that lets AI assistants log in to Xiaohongshu (RedNote), publish image and video posts, search notes and read post details and comments. （[中文](https://www.tolsai.com/zh/tools/xiaohongshu-mcp)：开源 MCP 服务：让 AI 助手登录小红书，发布图文和视频笔记，搜索内容，读取笔记详情和评论。） `added 2026-11-05`
 - [Postiz](https://www.tolsai.com/tools/postiz) — Open-source, agentic social media scheduling tool with AI features, analytics, team collaboration and an API for n8n, Make and Zapier. （[中文](https://www.tolsai.com/zh/tools/postiz)：开源的“智能体化”社交媒体排程工具：带 AI 创作、数据分析、团队协作，并提供可接 n8n、Make、Zapier 的 API。） `added 2026-10-27`
 
@@ -805,6 +821,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 
 ## AI Testing
 
+- [Rystic](https://www.tolsai.com/tools/rystic-api-simulators-for-agents) — Rystic: local API simulators for training and testing agents （[中文](https://www.tolsai.com/zh/tools/rystic-api-simulators-for-agents)：Rystic：在本地模拟 Slack、GitHub、Stripe 等 API，用来训练和测试 Agent） `added 2026-12-01`
 - [Aethens](https://www.tolsai.com/tools/aethens-audit-ai-eval-verifiers-rl-environments) — Audit the tests that score your coding agents: an open CLI for AI eval verifiers. （[中文](https://www.tolsai.com/zh/tools/aethens-audit-ai-eval-verifiers-rl-environments)：AI 评测基准审计：找出 RL 环境和编程任务里会放过错误答案的测试） `added 2026-11-29`
 - [Selenia](https://www.tolsai.com/tools/selenia-plain-english-selenium-locators-local-model) — Find Selenium elements with plain English using a 24 MB local model, no LLM or API key. （[中文](https://www.tolsai.com/zh/tools/selenia-plain-english-selenium-locators-local-model)：用一句英文描述找 Selenium 元素，24MB 本地模型，不用大模型。） `added 2026-11-27`
 - [Ephyra](https://www.tolsai.com/tools/ephyra-datadog-agentic-property-based-testing) — Datadog's property-based testing library built for coding agents to find bugs. （[中文](https://www.tolsai.com/zh/tools/ephyra-datadog-agentic-property-based-testing)：Datadog 出品，让编程 Agent 自动写属性测试找 bug。） `added 2026-11-27`
@@ -955,6 +972,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-11-30](daily/2026-11-30.md) �
 
 ## Large Language Models (LLMs)
 
+- [GLM-5.4](https://www.tolsai.com/tools/glm-5-4-loop-transformer-coding-model) — GLM-5.4: Z.ai's Loop Transformer flagship for coding （[中文](https://www.tolsai.com/zh/tools/glm-5-4-loop-transformer-coding-model)：GLM-5.4：智谱 Z.ai 的循环 Transformer 旗舰编程模型） `added 2026-12-01`
 - [TorchTitan](https://www.tolsai.com/tools/torchtitan-pytorch-llm-training) — PyTorch-native platform for pretraining, fine-tuning and RL of large generative AI models at scale. （[中文](https://www.tolsai.com/zh/tools/torchtitan-pytorch-llm-training)：PyTorch 官方原生的大模型训练平台：预训练、微调到强化学习一套代码搞定。） `added 2026-11-22`
 - [MiniMind](https://www.tolsai.com/tools/minimind-train-small-llm-from-scratch) — Train a ~64M-parameter LLM from scratch in about 2 hours on one GPU, with the full pipeline in plain PyTorch. （[中文](https://www.tolsai.com/zh/tools/minimind-train-small-llm-from-scratch)：从零训练大模型：单卡约 2 小时训出 64M 参数小语言模型，全流程纯 PyTorch 实现。） `added 2026-11-18`
 - [Tokspur](https://www.tolsai.com/tools/tokspur) — Open-source local inference engine that runs a large Qwen model on an M5 Max Mac and serves an OpenAI-compatible API. （[中文](https://www.tolsai.com/zh/tools/tokspur)：开源 Mac 本地推理引擎：在 M5 Max 上本地运行大型 Qwen 模型，并提供 OpenAI 兼容接口。） `added 2026-11-11`
