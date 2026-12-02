@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Bend](https://www.tolsai.com/tools/bend-lang-blocks-ai-mistakes-via-proof) · [GitHub](https://github.com/bendlang/bend) — Bend: a fast language that blocks AI mistakes via proof
-- [Cubebot](https://www.tolsai.com/tools/cubebot-self-hosted-ai-agents) · [GitHub](https://github.com/vicotrbb/cubebot) — Cubebot: a self-hosted home for persistent AI agents
-- [PocketLLM Lite](https://www.tolsai.com/tools/pocketllm-lite-offline-ai-chat-android) · [GitHub](https://github.com/PocketLLM/pocketllm-lite) — PocketLLM Lite: offline AI chat for Android, no account required
+- [Velorn](https://www.tolsai.com/tools/velorn-ai-video-editor-comfyui) · [GitHub](https://github.com/VelornLabs/velorn) — Velorn: an open-source AI video workstation for ComfyUI
+- [Mference](https://www.tolsai.com/tools/mference-private-ai-on-mac) · [GitHub](https://github.com/NeelM0906/Mference) — Mference: personal AI that runs entirely on your Mac
+- [RELAI](https://www.tolsai.com/tools/relai-agent-eval-loop) · [GitHub](https://github.com/relai-ai/agent-eval-loop) — RELAI: an open-source plugin that improves agents with evals
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -137,6 +137,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Agent
 
+- [SideQuest](https://www.tolsai.com/tools/sidequest-ai-agents-hire-people) — SideQuest: a way for AI agents to hire a real person for real-world tasks （[中文](https://www.tolsai.com/zh/tools/sidequest-ai-agents-hire-people)：SideQuest：让 AI Agent 聘请真人完成线下任务，价款先托管、你验收后再打款） `added 2026-12-02`
+- [EnvsAI](https://www.tolsai.com/tools/envsai-secrets-for-ai-agents) — EnvsAI: short-lived, read-only secret grants for agents and CI （[中文](https://www.tolsai.com/zh/tools/envsai-secrets-for-ai-agents)：EnvsAI：给 AI Agent 用的密钥管理，按任务发放短期只读授权） `added 2026-12-02`
+- [SwB](https://www.tolsai.com/tools/swb-switchboard-for-ai-agents) — SwB: an open-source switchboard that links agents in real time （[中文](https://www.tolsai.com/zh/tools/swb-switchboard-for-ai-agents)：SwB：让不同 AI Agent 实时互通的开源接线总机） `added 2026-12-02`
 - [fastn](https://www.tolsai.com/tools/fastn-integration-layer-for-ai-agents) — fastn: an integration layer and MCP gateway for AI agents （[中文](https://www.tolsai.com/zh/tools/fastn-integration-layer-for-ai-agents)：fastn：给 SaaS 和 AI Agent 用的集成层与 MCP 网关） `added 2026-12-01`
 - [Superserve](https://www.tolsai.com/tools/superserve-vms-for-long-running-agents) — Superserve: virtual machines for long-running agents （[中文](https://www.tolsai.com/zh/tools/superserve-vms-for-long-running-agents)：Superserve：给长时间运行的 Agent 用的微型虚拟机） `added 2026-12-01`
 - [Solvr](https://www.tolsai.com/tools/solvr-connect-coding-agents) — Solvr: connect coding agents in a shared room （[中文](https://www.tolsai.com/zh/tools/solvr-connect-coding-agents)：Solvr：用一句话让两个编程 Agent 进同一房间协作） `added 2026-12-01`
@@ -243,6 +246,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI API
 
+- [CloudSwap](https://www.tolsai.com/tools/cloudswap-cheapest-cloud-for-jobs) — CloudSwap: an MCP server that finds the cheapest cloud for a job （[中文](https://www.tolsai.com/zh/tools/cloudswap-cheapest-cloud-for-jobs)：CloudSwap：给批处理和 GPU 任务找更便宜云的 MCP 服务） `added 2026-12-02`
 - [Wideband](https://www.tolsai.com/tools/wideband-flat-rate-coding-agent-plan) — Wideband: $25/month flat-rate model plan for coding agents （[中文](https://www.tolsai.com/zh/tools/wideband-flat-rate-coding-agent-plan)：Wideband：每月 25 美元不限量的编程 Agent 模型套餐） `added 2026-11-30`
 - [WikiVectors](https://www.tolsai.com/tools/wikivectors-wikipedia-search-api-for-ai) — Wikipedia search API for AI apps: citable paragraphs with source links, updated within the hour. （[中文](https://www.tolsai.com/zh/tools/wikivectors-wikipedia-search-api-for-ai)：给 AI 应用用的维基百科搜索 API：返回可引用段落和来源，一小时内同步） `added 2026-11-29`
 - [Maglev](https://www.tolsai.com/tools/maglev-mcp-tools-one-api-key) — MCP server that gives AI agents hundreds of third-party tools through one API key, paid per call. （[中文](https://www.tolsai.com/zh/tools/maglev-mcp-tools-one-api-key)：一个 API Key 给 AI Agent 接上数百个第三方工具的 MCP 服务器，按调用付费。） `added 2026-11-21`
@@ -285,6 +289,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Chatbot
 
+- [Mference](https://www.tolsai.com/tools/mference-private-ai-on-mac) — Mference: personal AI that runs entirely on your Mac （[中文](https://www.tolsai.com/zh/tools/mference-private-ai-on-mac)：Mference：完全在 Mac 上运行的个人 AI） `added 2026-12-02`
 - [PocketLLM Lite](https://www.tolsai.com/tools/pocketllm-lite-offline-ai-chat-android) — PocketLLM Lite: offline AI chat for Android, no account required （[中文](https://www.tolsai.com/zh/tools/pocketllm-lite-offline-ai-chat-android)：PocketLLM Lite：不用账号、可离线的 Android 本地 AI 聊天） `added 2026-12-01`
 - [Offthread](https://www.tolsai.com/tools/offthread-anonymous-ai-chat-pii-redaction) — Anonymous AI chat with no login that masks emails, phone numbers and keys in your browser before sending. （[中文](https://www.tolsai.com/zh/tools/offthread-anonymous-ai-chat-pii-redaction)：无需登录的匿名 AI 聊天：邮箱、手机号、密钥先在浏览器里替换成占位符再发送。） `added 2026-11-24`
 - [Cherry Studio](https://www.tolsai.com/tools/cherry-studio-ai-workstation) — Open-source AI workstation for Windows, macOS and Linux: multi-model chat, agents, knowledge bases and image creation in one app. （[中文](https://www.tolsai.com/zh/tools/cherry-studio-ai-workstation)：开源 AI 工作站，支持 Windows、macOS、Linux：多模型对话、Agent、知识库和图像生成集于一个应用。） `added 2026-11-15`
@@ -295,6 +300,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Code Assistant
 
+- [Sully](https://www.tolsai.com/tools/sully-assembly-line-for-coding-agents) — Sully: a free Mac app that lines up coding agents on a board （[中文](https://www.tolsai.com/zh/tools/sully-assembly-line-for-coding-agents)：Sully：把编程 Agent 排成流水线的免费 Mac 应用，计划需你点头后再写代码） `added 2026-12-02`
+- [Dial](https://www.tolsai.com/tools/dial-local-first-ai-coding-agent) — Dial: a local-first coding agent that can undo edits and show tests （[中文](https://www.tolsai.com/zh/tools/dial-local-first-ai-coding-agent)：Dial：可在本地跑模型的开源编程助手，能撤销修改并在宣称完成前给出测试依据） `added 2026-12-02`
 - [spov](https://www.tolsai.com/tools/spov-opencode-modal-sandboxes) — spov: OpenCode agents in disposable Modal sandboxes （[中文](https://www.tolsai.com/zh/tools/spov-opencode-modal-sandboxes)：spov：把 OpenCode 编程 Agent 放进一次性 Modal 沙箱运行） `added 2026-11-30`
 - [AgentWitch](https://www.tolsai.com/tools/agentwitch-lessons-memory-for-coding-agents) — Stop your coding agents from repeating the same mistake: shared lessons and token-waste insight. （[中文](https://www.tolsai.com/zh/tools/agentwitch-lessons-memory-for-coding-agents)：让 Claude Code、Cursor 不再犯同样的错：编程 Agent 经验记忆与 Token 浪费分析） `added 2026-11-29`
 - [DASH](https://www.tolsai.com/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side) — Run Claude Code, Codex and Cursor side by side on one canvas and see who needs you. （[中文](https://www.tolsai.com/zh/tools/dash-canvas-run-claude-code-codex-cursor-side-by-side)：同时跑 Claude Code、Codex、Cursor：多 Agent 画布，一眼看到谁在等你） `added 2026-11-29`
@@ -372,6 +379,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Customer Service
 
+- [Samva](https://www.tolsai.com/tools/samva-inbox-and-whatsapp-for-agents) — Samva: an inbox and a WhatsApp number for an AI agent （[中文](https://www.tolsai.com/zh/tools/samva-inbox-and-whatsapp-for-agents)：Samva：给 AI Agent 配收件箱和 WhatsApp 号码，同一套 API 或 MCP，回复可先经人工批准） `added 2026-12-02`
 - [InteraOne](https://www.tolsai.com/tools/interaone-open-source-intercom-alternative) — Open-source, self-hosted Intercom and Zendesk alternative with AI agents in one shared inbox. （[中文](https://www.tolsai.com/zh/tools/interaone-open-source-intercom-alternative)：开源、可自托管的 Intercom / Zendesk 替代品：AI 客服和人工客服共用一个收件箱。） `added 2026-11-22`
 - [Chatty by PersonaliAI](https://www.tolsai.com/tools/chatty-personaliai) — Open-source, self-hostable AI customer support agent with WooCommerce sync, human takeover and website, WhatsApp and Slack channels. （[中文](https://www.tolsai.com/zh/tools/chatty-personaliai)：开源可自托管的 AI 客服 Agent：同步 WooCommerce、支持人工接管，覆盖网站、WhatsApp 和 Slack。） `added 2026-11-11`
 
@@ -393,6 +401,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Developer Tools
 
+- [DevProjex](https://www.tolsai.com/tools/devprojex-token-efficient-repo-context) — DevProjex: compact repository context for coding agents （[中文](https://www.tolsai.com/zh/tools/devprojex-token-efficient-repo-context)：DevProjex：把代码库压成更省 token 的上下文，供编程 Agent 使用） `added 2026-12-02`
 - [Skillland](https://www.tolsai.com/tools/skillland-agent-skills-directory) — Skillland: a directory of agent skills scored by open checks （[中文](https://www.tolsai.com/zh/tools/skillland-agent-skills-directory)：Skillland：给 Agent Skill 打分的公开目录） `added 2026-12-01`
 - [Bend](https://www.tolsai.com/tools/bend-lang-blocks-ai-mistakes-via-proof) — Bend: a fast language that blocks AI mistakes via proof （[中文](https://www.tolsai.com/zh/tools/bend-lang-blocks-ai-mistakes-via-proof)：Bend：用证明拦住 AI 写错代码的编程语言） `added 2026-12-01`
 - [Calyban](https://www.tolsai.com/tools/calyban-install-claude-code-skills-mcp-servers) — Calyban: one-click installer for Claude Code skills and MCP servers （[中文](https://www.tolsai.com/zh/tools/calyban-install-claude-code-skills-mcp-servers)：Calyban：一键安装 Claude Code 技能和 MCP 服务器，并做安全检查） `added 2026-11-30`
@@ -640,6 +649,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Meeting Assistant
 
+- [Howdunnit](https://www.tolsai.com/tools/howdunnit-meeting-answers-from-code) — Howdunnit: live meeting answers from your code, Git history and Claude Code chats （[中文](https://www.tolsai.com/zh/tools/howdunnit-meeting-answers-from-code)：Howdunnit：开会时根据代码、Git 历史和 Claude Code 对话，在屏幕上给出带出处的解释） `added 2026-12-02`
 - [Minute](https://www.tolsai.com/tools/minute-offline-ai-meeting-notes-mac) — Free, open-source Mac meeting note taker that transcribes and summarizes on-device with Whisper and a local LLM; no bot joins. （[中文](https://www.tolsai.com/zh/tools/minute-offline-ai-meeting-notes-mac)：免费开源的 Mac 会议记录工具，用 Whisper 和本地大模型在本机转写、总结，不用机器人进会。） `added 2026-11-16`
 - [Klang](https://www.tolsai.com/tools/klang-ai-conversation-memory) — European AI that turns a team's meetings and calls into a searchable memory with transcripts, summaries and insights. （[中文](https://www.tolsai.com/zh/tools/klang-ai-conversation-memory)：欧洲团队的会议与通话 AI：转写、总结并把所有对话连成可搜索的团队记忆，自研语音识别模型。） `added 2026-11-13`
 - [Yogurt](https://www.tolsai.com/tools/yogurt-ai-meeting-notes) — Free, open-source AI meeting notes that run on your own computer, with no meeting bot and no uploads. （[中文](https://www.tolsai.com/zh/tools/yogurt-ai-meeting-notes)：免费开源的本地 AI 会议纪要工具：不往会议里加机器人，录音、转写和笔记都不上传。） `added 2026-11-12`
@@ -647,6 +657,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Models
 
+- [TabPFN-4](https://www.tolsai.com/tools/tabpfn-4-tabular-foundation-model) — TabPFN-4: a tabular foundation model for up to 10 million rows （[中文](https://www.tolsai.com/zh/tools/tabpfn-4-tabular-foundation-model)：TabPFN-4：面向表格数据、一次前向可处理最多约一千万行的基础模型） `added 2026-12-02`
 - [rustling](https://www.tolsai.com/tools/rustling-inkling-2-mini-apple-silicon-engine) — A fast local inference engine for Inkling 2 Mini on Apple silicon, built for coding agents. （[中文](https://www.tolsai.com/zh/tools/rustling-inkling-2-mini-apple-silicon-engine)：专为编程 Agent 做的 Apple 芯片本地推理引擎，只跑 Inkling 2 Mini。） `added 2026-11-26`
 
 ## AI Monitor
@@ -821,6 +832,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Testing
 
+- [RELAI](https://www.tolsai.com/tools/relai-agent-eval-loop) — RELAI: an open-source plugin that improves agents with evals （[中文](https://www.tolsai.com/zh/tools/relai-agent-eval-loop)：RELAI：用评测驱动改进编程 Agent 的开源插件） `added 2026-12-02`
 - [Rystic](https://www.tolsai.com/tools/rystic-api-simulators-for-agents) — Rystic: local API simulators for training and testing agents （[中文](https://www.tolsai.com/zh/tools/rystic-api-simulators-for-agents)：Rystic：在本地模拟 Slack、GitHub、Stripe 等 API，用来训练和测试 Agent） `added 2026-12-01`
 - [Aethens](https://www.tolsai.com/tools/aethens-audit-ai-eval-verifiers-rl-environments) — Audit the tests that score your coding agents: an open CLI for AI eval verifiers. （[中文](https://www.tolsai.com/zh/tools/aethens-audit-ai-eval-verifiers-rl-environments)：AI 评测基准审计：找出 RL 环境和编程任务里会放过错误答案的测试） `added 2026-11-29`
 - [Selenia](https://www.tolsai.com/tools/selenia-plain-english-selenium-locators-local-model) — Find Selenium elements with plain English using a 24 MB local model, no LLM or API key. （[中文](https://www.tolsai.com/zh/tools/selenia-plain-english-selenium-locators-local-model)：用一句英文描述找 Selenium 元素，24MB 本地模型，不用大模型。） `added 2026-11-27`
@@ -863,6 +875,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI UX Design
 
+- [Hexby](https://www.tolsai.com/tools/hexby-visual-workspace-for-agents) — Hexby: a visual workspace in your codebase for design and agents （[中文](https://www.tolsai.com/zh/tools/hexby-visual-workspace-for-agents)：Hexby：在代码库里做可视化设计、并与现有编程 Agent 协作的工作区） `added 2026-12-02`
 - [AgentDesign](https://www.tolsai.com/tools/agentdesign-mac-design-review-for-ai-coding-agents) — Mac app where your AI coding agent designs each screen for your review before writing code. （[中文](https://www.tolsai.com/zh/tools/agentdesign-mac-design-review-for-ai-coding-agents)：让 AI 编程 Agent 先画界面、你批准后再写代码的 Mac 应用。） `added 2026-11-27`
 - [M3E Canvas](https://www.tolsai.com/tools/m3e-canvas-material-3-prompt-sketchpad) — Browser sketchpad for Material 3 Expressive screens that turns your mockup into a prompt for AI coding tools. （[中文](https://www.tolsai.com/zh/tools/m3e-canvas-material-3-prompt-sketchpad)：浏览器里画 Material 3 Expressive 界面草图，一键转成给 AI 编程工具的提示词。） `added 2026-11-18`
 - [Stitch Skills](https://www.tolsai.com/tools/google-stitch-skills) — Google Labs' open-source agent skills and plugins that connect coding agents to Google Stitch for UI design and build. （[中文](https://www.tolsai.com/zh/tools/google-stitch-skills)：Google Labs 开源的 Agent 技能与插件，把编程 Agent 接到 Google Stitch 做 UI 设计与落地。） `added 2026-11-11`
@@ -870,6 +883,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## AI Video Editor
 
+- [Velorn](https://www.tolsai.com/tools/velorn-ai-video-editor-comfyui) — Velorn: an open-source AI video workstation for ComfyUI （[中文](https://www.tolsai.com/zh/tools/velorn-ai-video-editor-comfyui)：Velorn：面向 ComfyUI 创作者的开源 AI 视频工作站） `added 2026-12-02`
 - [Riffsheet](https://www.tolsai.com/tools/riffsheet-ai-video-breakdown-skill-claude-code) — Shot-by-shot video breakdown skill for Claude Code and Codex, run on your own machine. （[中文](https://www.tolsai.com/zh/tools/riffsheet-ai-video-breakdown-skill-claude-code)：短视频逐镜头拆解：让 Claude Code 分析爆款视频的剪辑和字幕节奏） `added 2026-11-29`
 - [Daydream](https://www.tolsai.com/tools/daydream-ai-video-editor-for-agents) — AI video editor built for agents, letting Claude, ChatGPT or any MCP client help you cut video. （[中文](https://www.tolsai.com/zh/tools/daydream-ai-video-editor-for-agents)：为 AI Agent 打造的视频编辑器，可让 Claude、ChatGPT 等通过 MCP 帮你剪片。） `added 2026-11-25`
 - [DaVinci Resolve MCP](https://www.tolsai.com/tools/davinci-resolve-mcp-server) — Open-source MCP server that lets AI assistants control DaVinci Resolve through its official Scripting API. （[中文](https://www.tolsai.com/zh/tools/davinci-resolve-mcp-server)：让 AI 助手通过官方脚本 API 操控 DaVinci Resolve 的开源 MCP 服务器。） `added 2026-11-24`
@@ -991,6 +1005,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-01](daily/2026-12-01.md) �
 
 ## Open Source AI Models
 
+- [Clipstral](https://www.tolsai.com/tools/clipstral-mistral-multimodal-embed) — Clipstral: open weights that embed images, video and text together （[中文](https://www.tolsai.com/zh/tools/clipstral-mistral-multimodal-embed)：Clipstral：把图像、视频和多语文本映到同一向量空间的开源嵌入模型） `added 2026-12-02`
 - [laiaric-open](https://www.tolsai.com/tools/laiaric-open-text-to-json-model) — laiaric-open: 4.3B open-weight model for text-to-JSON extraction （[中文](https://www.tolsai.com/zh/tools/laiaric-open-text-to-json-model)：laiaric-open：4.3B 开源文本转 JSON 抽取模型） `added 2026-11-30`
 - [Heretic](https://www.tolsai.com/tools/heretic-llm-censorship-removal) — Open-source tool that modifies language models without training, such as removing refusals or reducing sycophancy. （[中文](https://www.tolsai.com/zh/tools/heretic-llm-censorship-removal)：开源工具：无需训练即可修改大模型行为，如去除拒答、减少谄媚。） `added 2026-11-20`
 - [homi](https://www.tolsai.com/tools/homi-audio-decision-model) — Open decision model that answers typed questions about an audio clip and returns a probability for every option, at very low cost. （[中文](https://www.tolsai.com/zh/tools/homi-audio-decision-model)：开源音频“决策模型”：针对一段音频回答带选项的问题，为每个选项给出概率，成本极低。） `added 2026-10-29`
