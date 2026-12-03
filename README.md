@@ -15,16 +15,17 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Velorn](https://www.tolsai.com/tools/velorn-ai-video-editor-comfyui) · [GitHub](https://github.com/VelornLabs/velorn) — Velorn: an open-source AI video workstation for ComfyUI
-- [Mference](https://www.tolsai.com/tools/mference-private-ai-on-mac) · [GitHub](https://github.com/NeelM0906/Mference) — Mference: personal AI that runs entirely on your Mac
-- [RELAI](https://www.tolsai.com/tools/relai-agent-eval-loop) · [GitHub](https://github.com/relai-ai/agent-eval-loop) — RELAI: an open-source plugin that improves agents with evals
+- [Resident](https://www.tolsai.com/tools/resident-fully-local-ai-agent) · [GitHub](https://github.com/jflick58/resident) — Resident: a fully local AI agent for iPhone
+- [Pine](https://www.tolsai.com/tools/pine-reactive-agent-harness) · [GitHub](https://github.com/pmndre/pine) — Pine: a harness for agents that react to events
+- [keypaste](https://www.tolsai.com/tools/keypaste) · [GitHub](https://keypaste.com) — keypaste: a KeePass vault that asks you before an agent gets a field
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
 - [AI 3D Model Generator](#ai-3d-model-generator)
 - [AI Agent](#ai-agent)
+- [Ai Analytics](#ai-analytics)
 - [AI Animation Generator](#ai-animation-generator)
 - [AI Anime Art](#ai-anime-art)
 - [AI API](#ai-api)
@@ -137,6 +138,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI Agent
 
+- [Pine](https://www.tolsai.com/tools/pine-reactive-agent-harness) — Pine: a harness for agents that react to events （[中文](https://www.tolsai.com/zh/tools/pine-reactive-agent-harness)：Pine：会响应事件、可持续运行的开源智能体环境） `added 2026-12-03`
+- [Resident](https://www.tolsai.com/tools/resident-fully-local-ai-agent) — Resident: a fully local AI agent for iPhone （[中文](https://www.tolsai.com/zh/tools/resident-fully-local-ai-agent)：Resident：在 iPhone 上本地运行的开源智能体） `added 2026-12-03`
+- [Pogon](https://www.tolsai.com/tools/pogon-software-factory-claude-codex) — Pogon: a software factory for Claude Code and Codex teams （[中文](https://www.tolsai.com/zh/tools/pogon-software-factory-claude-codex)：Pogon：给 Claude Code 和 Codex 团队用的软件工厂） `added 2026-12-03`
+- [Tierwyn](https://www.tolsai.com/tools/tierwyn-coding-agent-meta-harness) — Tierwyn: a meta harness for the coding agents you already run （[中文](https://www.tolsai.com/zh/tools/tierwyn-coding-agent-meta-harness)：Tierwyn：把多种编程智能体收进同一个浏览器界面） `added 2026-12-03`
 - [SideQuest](https://www.tolsai.com/tools/sidequest-ai-agents-hire-people) — SideQuest: a way for AI agents to hire a real person for real-world tasks （[中文](https://www.tolsai.com/zh/tools/sidequest-ai-agents-hire-people)：SideQuest：让 AI Agent 聘请真人完成线下任务，价款先托管、你验收后再打款） `added 2026-12-02`
 - [EnvsAI](https://www.tolsai.com/tools/envsai-secrets-for-ai-agents) — EnvsAI: short-lived, read-only secret grants for agents and CI （[中文](https://www.tolsai.com/zh/tools/envsai-secrets-for-ai-agents)：EnvsAI：给 AI Agent 用的密钥管理，按任务发放短期只读授权） `added 2026-12-02`
 - [SwB](https://www.tolsai.com/tools/swb-switchboard-for-ai-agents) — SwB: an open-source switchboard that links agents in real time （[中文](https://www.tolsai.com/zh/tools/swb-switchboard-for-ai-agents)：SwB：让不同 AI Agent 实时互通的开源接线总机） `added 2026-12-02`
@@ -235,6 +240,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 - [stablyai/orca](https://www.tolsai.com/tools/stablyai-orca) — Run and manage a fleet of coding agents with your own subscriptions — desktop, mobile and remote runtime. （[中文](https://www.tolsai.com/zh/tools/stablyai-orca)：用你自己的订阅同时运行和管理多个编程智能体，支持桌面、移动端和远程运行环境。） `added 2026-10-20`
 - [Ruflo](https://www.tolsai.com/tools/ruvnet-ruflo) — Open-source agent harness for multi-agent swarms and autonomous workflows, integrating Claude Code, Codex and more. （[中文](https://www.tolsai.com/zh/tools/ruvnet-ruflo)：开源智能体编排框架，支持多智能体集群与自主工作流，集成 Claude Code、Codex 等。） `added 2026-10-20`
 
+## Ai Analytics
+
+- [Regentis](https://www.tolsai.com/tools/regentis-operations-model) — Regentis: a self-learning model for your operations （[中文](https://www.tolsai.com/zh/tools/regentis-operations-model)：Regentis：会学习你如何运营的模型） `added 2026-12-03`
+
 ## AI Animation Generator
 
 - [Clayzo](https://www.tolsai.com/tools/clayzo) — Free animation engine built for coding agents: ask Claude Code, Codex or Cursor for motion graphics and it writes, frame-checks and ships them to the web or Swift. （[中文](https://www.tolsai.com/zh/tools/clayzo)：专为编程智能体打造的免费动画引擎：让 Claude Code、Codex 或 Cursor 生成动效，它会自己写代码、逐帧检查，并发布到网页或 Swift。） `added 2026-11-03`
@@ -246,6 +255,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI API
 
+- [Landbase](https://www.tolsai.com/tools/landbase-data-for-ai-agents) — Landbase: people and company data for AI agents （[中文](https://www.tolsai.com/zh/tools/landbase-data-for-ai-agents)：Landbase：给智能体用的人物与公司数据） `added 2026-12-03`
 - [CloudSwap](https://www.tolsai.com/tools/cloudswap-cheapest-cloud-for-jobs) — CloudSwap: an MCP server that finds the cheapest cloud for a job （[中文](https://www.tolsai.com/zh/tools/cloudswap-cheapest-cloud-for-jobs)：CloudSwap：给批处理和 GPU 任务找更便宜云的 MCP 服务） `added 2026-12-02`
 - [Wideband](https://www.tolsai.com/tools/wideband-flat-rate-coding-agent-plan) — Wideband: $25/month flat-rate model plan for coding agents （[中文](https://www.tolsai.com/zh/tools/wideband-flat-rate-coding-agent-plan)：Wideband：每月 25 美元不限量的编程 Agent 模型套餐） `added 2026-11-30`
 - [WikiVectors](https://www.tolsai.com/tools/wikivectors-wikipedia-search-api-for-ai) — Wikipedia search API for AI apps: citable paragraphs with source links, updated within the hour. （[中文](https://www.tolsai.com/zh/tools/wikivectors-wikipedia-search-api-for-ai)：给 AI 应用用的维基百科搜索 API：返回可引用段落和来源，一小时内同步） `added 2026-11-29`
@@ -401,6 +411,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI Developer Tools
 
+- [Agent Debugger](https://www.tolsai.com/tools/agent-debugger) — Agent Debugger: see what Claude Code, Codex or Copilot actually did （[中文](https://www.tolsai.com/zh/tools/agent-debugger)：Agent Debugger：查看 Claude Code、Codex 或 Copilot 实际做了什么） `added 2026-12-03`
 - [DevProjex](https://www.tolsai.com/tools/devprojex-token-efficient-repo-context) — DevProjex: compact repository context for coding agents （[中文](https://www.tolsai.com/zh/tools/devprojex-token-efficient-repo-context)：DevProjex：把代码库压成更省 token 的上下文，供编程 Agent 使用） `added 2026-12-02`
 - [Skillland](https://www.tolsai.com/tools/skillland-agent-skills-directory) — Skillland: a directory of agent skills scored by open checks （[中文](https://www.tolsai.com/zh/tools/skillland-agent-skills-directory)：Skillland：给 Agent Skill 打分的公开目录） `added 2026-12-01`
 - [Bend](https://www.tolsai.com/tools/bend-lang-blocks-ai-mistakes-via-proof) — Bend: a fast language that blocks AI mistakes via proof （[中文](https://www.tolsai.com/zh/tools/bend-lang-blocks-ai-mistakes-via-proof)：Bend：用证明拦住 AI 写错代码的编程语言） `added 2026-12-01`
@@ -696,6 +707,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI Presentation Generator
 
+- [Aulopolis](https://www.tolsai.com/tools/aulopolis-ai-presentations) — Aulopolis: turn a written idea into an editable AI presentation （[中文](https://www.tolsai.com/zh/tools/aulopolis-ai-presentations)：Aulopolis：用一句话生成可编辑的演示文稿） `added 2026-12-03`
 - [Oh My PPT](https://www.tolsai.com/tools/oh-my-ppt) — Local-first open-source AI slide maker that builds editable HTML decks with images and exports PPTX. （[中文](https://www.tolsai.com/zh/tools/oh-my-ppt)：本地优先的开源 AI PPT 工具：生成可编辑 HTML 幻灯片与配图，支持导出 PPTX。） `added 2026-11-09`
 
 ## AI Productivity Tools
@@ -746,6 +758,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI Security
 
+- [keypaste](https://www.tolsai.com/tools/keypaste) — keypaste: a KeePass vault that asks you before an agent gets a field （[中文](https://www.tolsai.com/zh/tools/keypaste)：keypaste：基于自有 KeePass 文件、先询问再放行的密码库） `added 2026-12-03`
 - [MergeLock](https://www.tolsai.com/tools/mergelock-pr-mcp-integrity-engine) — MergeLock: a deterministic PR and remote MCP integrity engine （[中文](https://www.tolsai.com/zh/tools/mergelock-pr-mcp-integrity-engine)：MergeLock：不用大模型、按规则检查拉取请求和远程 MCP） `added 2026-12-01`
 - [SIGSHIP](https://www.tolsai.com/tools/sigship-launch-check-for-ai-built-apps) — SIGSHIP: a local launch check for AI-built apps （[中文](https://www.tolsai.com/zh/tools/sigship-launch-check-for-ai-built-apps)：SIGSHIP：给 AI 搭出来的应用做上线前检查） `added 2026-12-01`
 - [Lockward](https://www.tolsai.com/tools/lockward-lockfile-for-ai-agent-skills-mcp-servers) — Lockfile and policy gate for the skills, MCP servers and hooks your AI coding agents load. （[中文](https://www.tolsai.com/zh/tools/lockward-lockfile-for-ai-agent-skills-mcp-servers)：给 AI 编程 Agent 加载的技能和 MCP 服务器上锁，变动就拦。） `added 2026-11-27`
@@ -768,6 +781,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI SEO Tools
 
+- [Wellows](https://www.tolsai.com/tools/wellows-ai-visibility-platform) — Wellows: an AI visibility platform for brands and agencies （[中文](https://www.tolsai.com/zh/tools/wellows-ai-visibility-platform)：Wellows：监测品牌在 ChatGPT 等 AI 回答里的可见度） `added 2026-12-03`
 - [CiteSieve](https://www.tolsai.com/tools/citesieve-ai-search-visibility-geo-tracker) — GEO tracker that shows which brands ChatGPT, Gemini and Google AI Mode name and cite. （[中文](https://www.tolsai.com/zh/tools/citesieve-ai-search-visibility-geo-tracker)：查 ChatGPT、Gemini 回答里提不提你的品牌、引用哪些网页。） `added 2026-11-27`
 - [Byname](https://www.tolsai.com/tools/byname-ai-answer-brand-tracker) — Open-source, self-hosted tool that checks whether ChatGPT, Google and Claude name your product. （[中文](https://www.tolsai.com/zh/tools/byname-ai-answer-brand-tracker)：开源自托管工具，查看 ChatGPT、Google、Claude 回答买家问题时是否提到你的产品。） `added 2026-11-25`
 - [Dageno AI](https://www.tolsai.com/tools/dageno-ai) — GEO and AEO platform that shows how AI search engines see your brand and why they recommend competitors. （[中文](https://www.tolsai.com/zh/tools/dageno-ai)：GEO/AEO 平台：看清 AI 搜索如何看待你的品牌，以及为什么推荐竞争对手。） `added 2026-11-10`
@@ -832,6 +846,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI Testing
 
+- [Phanera](https://www.tolsai.com/tools/phanera-ai-usability-testing) — Phanera: AI usability testing with synthetic user personas （[中文](https://www.tolsai.com/zh/tools/phanera-ai-usability-testing)：Phanera：用 AI 人物角色在真实浏览器里做可用性测试） `added 2026-12-03`
 - [RELAI](https://www.tolsai.com/tools/relai-agent-eval-loop) — RELAI: an open-source plugin that improves agents with evals （[中文](https://www.tolsai.com/zh/tools/relai-agent-eval-loop)：RELAI：用评测驱动改进编程 Agent 的开源插件） `added 2026-12-02`
 - [Rystic](https://www.tolsai.com/tools/rystic-api-simulators-for-agents) — Rystic: local API simulators for training and testing agents （[中文](https://www.tolsai.com/zh/tools/rystic-api-simulators-for-agents)：Rystic：在本地模拟 Slack、GitHub、Stripe 等 API，用来训练和测试 Agent） `added 2026-12-01`
 - [Aethens](https://www.tolsai.com/tools/aethens-audit-ai-eval-verifiers-rl-environments) — Audit the tests that score your coding agents: an open CLI for AI eval verifiers. （[中文](https://www.tolsai.com/zh/tools/aethens-audit-ai-eval-verifiers-rl-environments)：AI 评测基准审计：找出 RL 环境和编程任务里会放过错误答案的测试） `added 2026-11-29`
@@ -862,6 +877,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI Translate
 
+- [Localhero.ai](https://www.tolsai.com/tools/localhero-ai-translations) — Localhero.ai: AI translations that live in your pull requests （[中文](https://www.tolsai.com/zh/tools/localhero-ai-translations)：Localhero.ai：把 AI 翻译放进同一条 Pull Request） `added 2026-12-03`
 - [LingoMic](https://www.tolsai.com/tools/lingomic) — Live voice translation for Google Meet, Zoom and Teams that keeps your tone, plus bilingual captions and AI meeting notes; no bot joins. （[中文](https://www.tolsai.com/zh/tools/lingomic)：Google Meet、Zoom、Teams 实时语音翻译，保留你的语气，并提供双语字幕和 AI 会议纪要，不用拉机器人进会。） `added 2026-11-17`
 - [LibreTranslate](https://www.tolsai.com/tools/libretranslate-self-hosted-translation-api) — Free, open-source machine translation API you host yourself, offline capable and powered by Argos Translate. （[中文](https://www.tolsai.com/zh/tools/libretranslate-self-hosted-translation-api)：免费开源的机器翻译 API，可自行部署、支持离线，基于 Argos Translate。） `added 2026-11-15`
 - [Hy-MT2](https://www.tolsai.com/tools/tencent-hy-mt2-translation) — Tencent Hunyuan's open multilingual translation models (1.8B, 7B, 30B-A3B) for 33 languages, with an on-device 440 MB build. （[中文](https://www.tolsai.com/zh/tools/tencent-hy-mt2-translation)：腾讯混元开源多语言翻译模型 Hy-MT2（1.8B、7B、30B-A3B），支持 33 种语言互译，端侧版约 440MB。） `added 2026-11-14`
@@ -946,6 +962,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI Workflow
 
+- [Pump Up](https://www.tolsai.com/tools/pump-up-agentic-workflows) — Pump Up: turn a described process into an agentic workflow （[中文](https://www.tolsai.com/zh/tools/pump-up-agentic-workflows)：Pump Up：把你描述的流程变成可持续改进的智能体工作流） `added 2026-12-03`
 - [Agentic Signal](https://www.tolsai.com/tools/agentic-signal-visual-ai-workflow-local-models) — Agentic Signal: drag-and-drop AI workflows on local Ollama models （[中文](https://www.tolsai.com/zh/tools/agentic-signal-visual-ai-workflow-local-models)：Agentic Signal：拖拽节点搭 AI 工作流，可用本地 Ollama 模型） `added 2026-11-30`
 - [Windmill](https://www.tolsai.com/tools/windmill-ai-workflows) — Code-first platform for workflows, internal apps and AI agents on a fast self-hostable orchestrator. （[中文](https://www.tolsai.com/zh/tools/windmill-ai-workflows)：代码优先的工作流／内部应用／AI Agent 平台，可自托管的高速编排器。） `added 2026-11-07`
 - [AI-DLC](https://www.tolsai.com/tools/aidlc-workflows) — AWS Labs AI-Driven Development Life Cycle: harness-neutral workflows that turn coding assistants into structured, verifiable delivery. （[中文](https://www.tolsai.com/zh/tools/aidlc-workflows)：AWS Labs 的 AI 驱动开发生命周期：与具体 Agent 解耦的工作流，把编程助手变成可验证的交付流程。） `added 2026-11-06`
@@ -954,6 +971,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## AI Writing Assistants
 
+- [Timbre](https://www.tolsai.com/tools/timbre-ai-writing-voice) — Timbre: a profile that helps AI write in your voice （[中文](https://www.tolsai.com/zh/tools/timbre-ai-writing-voice)：Timbre：让常用 AI 学会按你的文风写） `added 2026-12-03`
 - [Semantic Zoom](https://www.tolsai.com/tools/semantic-zoom-mac-app-plain-english-rewriter) — Mac app that turns workplace English into plain English and makes your replies sound natural. （[中文](https://www.tolsai.com/zh/tools/semantic-zoom-mac-app-plain-english-rewriter)：Mac 英文邮件润色和翻译助手：把地道英文读懂，把中式英语改自然） `added 2026-11-29`
 - [Draftmux](https://www.tolsai.com/tools/draftmux-polish-agent-written-pr-descriptions-slack-updates) — Editor for polishing the PR descriptions, issues and Slack updates your coding agent writes. （[中文](https://www.tolsai.com/zh/tools/draftmux-polish-agent-written-pr-descriptions-slack-updates)：让编程 Agent 起草 PR 说明和 Slack 消息，边改边看效果。） `added 2026-11-27`
 - [SimpleEnglish](https://www.tolsai.com/tools/simpleenglish-agent-skill) — An open-source agent skill that makes LLMs write plain English with the discipline of ASD-STE100 Simplified Technical English. （[中文](https://www.tolsai.com/zh/tools/simpleenglish-agent-skill)：开源 Agent 技能：让大模型按 ASD-STE100 简化技术英语的规范写出直白、无歧义的英文。） `added 2026-11-12`
@@ -1005,6 +1023,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-02](daily/2026-12-02.md) �
 
 ## Open Source AI Models
 
+- [Amazon Ergo](https://www.tolsai.com/tools/amazon-ergo) — Amazon Ergo: an open-weights model for coding and agents （[中文](https://www.tolsai.com/zh/tools/amazon-ergo)：Amazon Ergo：亚马逊发布的开源权重编程与智能体模型） `added 2026-12-03`
 - [Clipstral](https://www.tolsai.com/tools/clipstral-mistral-multimodal-embed) — Clipstral: open weights that embed images, video and text together （[中文](https://www.tolsai.com/zh/tools/clipstral-mistral-multimodal-embed)：Clipstral：把图像、视频和多语文本映到同一向量空间的开源嵌入模型） `added 2026-12-02`
 - [laiaric-open](https://www.tolsai.com/tools/laiaric-open-text-to-json-model) — laiaric-open: 4.3B open-weight model for text-to-JSON extraction （[中文](https://www.tolsai.com/zh/tools/laiaric-open-text-to-json-model)：laiaric-open：4.3B 开源文本转 JSON 抽取模型） `added 2026-11-30`
 - [Heretic](https://www.tolsai.com/tools/heretic-llm-censorship-removal) — Open-source tool that modifies language models without training, such as removing refusals or reducing sycophancy. （[中文](https://www.tolsai.com/zh/tools/heretic-llm-censorship-removal)：开源工具：无需训练即可修改大模型行为，如去除拒答、减少谄媚。） `added 2026-11-20`
