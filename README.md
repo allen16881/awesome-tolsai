@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Resident](https://www.tolsai.com/tools/resident-fully-local-ai-agent) · [GitHub](https://github.com/jflick58/resident) — Resident: a fully local AI agent for iPhone
-- [Pine](https://www.tolsai.com/tools/pine-reactive-agent-harness) · [GitHub](https://github.com/pmndre/pine) — Pine: a harness for agents that react to events
-- [keypaste](https://www.tolsai.com/tools/keypaste) · [GitHub](https://keypaste.com) — keypaste: a KeePass vault that asks you before an agent gets a field
+- [CreateOS Sandbox](https://www.tolsai.com/tools/createos-sandbox) · [GitHub](https://github.com/NodeOps-app/createos-sandbox) — CreateOS Sandbox: open-source Firecracker microVM sandboxes for AI agents
+- [OpenLune](https://www.tolsai.com/tools/openlune) · [GitHub](https://github.com/dominikbraun/openlune) — OpenLune: declare an AI development environment once and apply it to your client
+- [Keynod](https://www.tolsai.com/tools/keynod) · [GitHub](https://github.com/OnurrUgur/keynod) — Keynod: approve API keys for your AI agent with Touch ID, without showing the secret
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-04](daily/2026-12-04.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -138,6 +138,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Agent
 
+- [CreateOS Sandbox](https://www.tolsai.com/tools/createos-sandbox) — CreateOS Sandbox: open-source Firecracker microVM sandboxes for AI agents （[中文](https://www.tolsai.com/zh/tools/createos-sandbox)：CreateOS Sandbox：为 AI 智能体提供的开源 Firecracker 微虚拟机沙箱） `added 2026-12-04`
+- [Backdrop](https://www.tolsai.com/tools/backdrop-ai-coworkers) — Backdrop: create AI coworkers for team workflows （[中文](https://www.tolsai.com/zh/tools/backdrop-ai-coworkers)：Backdrop：为团队工作流创建 AI 同事） `added 2026-12-04`
+- [Wiro AI](https://www.tolsai.com/tools/wiro-ai-agents) — Wiro AI: production agents with their own cloud computer, plus a model API （[中文](https://www.tolsai.com/zh/tools/wiro-ai-agents)：Wiro AI：带独立云电脑的生产级智能体与模型 API） `added 2026-12-04`
 - [Pine](https://www.tolsai.com/tools/pine-reactive-agent-harness) — Pine: a harness for agents that react to events （[中文](https://www.tolsai.com/zh/tools/pine-reactive-agent-harness)：Pine：会响应事件、可持续运行的开源智能体环境） `added 2026-12-03`
 - [Resident](https://www.tolsai.com/tools/resident-fully-local-ai-agent) — Resident: a fully local AI agent for iPhone （[中文](https://www.tolsai.com/zh/tools/resident-fully-local-ai-agent)：Resident：在 iPhone 上本地运行的开源智能体） `added 2026-12-03`
 - [Pogon](https://www.tolsai.com/tools/pogon-software-factory-claude-codex) — Pogon: a software factory for Claude Code and Codex teams （[中文](https://www.tolsai.com/zh/tools/pogon-software-factory-claude-codex)：Pogon：给 Claude Code 和 Codex 团队用的软件工厂） `added 2026-12-03`
@@ -255,6 +258,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI API
 
+- [SocialTap](https://www.tolsai.com/tools/socialtap) — SocialTap: a social media data API for developers and AI agents （[中文](https://www.tolsai.com/zh/tools/socialtap)：SocialTap：面向开发者和 AI 智能体的社交媒体数据 API） `added 2026-12-04`
 - [Landbase](https://www.tolsai.com/tools/landbase-data-for-ai-agents) — Landbase: people and company data for AI agents （[中文](https://www.tolsai.com/zh/tools/landbase-data-for-ai-agents)：Landbase：给智能体用的人物与公司数据） `added 2026-12-03`
 - [CloudSwap](https://www.tolsai.com/tools/cloudswap-cheapest-cloud-for-jobs) — CloudSwap: an MCP server that finds the cheapest cloud for a job （[中文](https://www.tolsai.com/zh/tools/cloudswap-cheapest-cloud-for-jobs)：CloudSwap：给批处理和 GPU 任务找更便宜云的 MCP 服务） `added 2026-12-02`
 - [Wideband](https://www.tolsai.com/tools/wideband-flat-rate-coding-agent-plan) — Wideband: $25/month flat-rate model plan for coding agents （[中文](https://www.tolsai.com/zh/tools/wideband-flat-rate-coding-agent-plan)：Wideband：每月 25 美元不限量的编程 Agent 模型套餐） `added 2026-11-30`
@@ -278,6 +282,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Assistant
 
+- [athletedata](https://www.tolsai.com/tools/athletedata-mcp) — athletedata: training data from Garmin, WHOOP and more, inside Claude or ChatGPT （[中文](https://www.tolsai.com/zh/tools/athletedata-mcp)：athletedata：把 Garmin、WHOOP 等训练数据接入 Claude 和 ChatGPT） `added 2026-12-04`
 - [xSquads](https://www.tolsai.com/tools/xsquads-personal-ai-assistant-for-work) — Desktop app that gives every knowledge worker a personal squad of AI teammates for research, drafts and reports. （[中文](https://www.tolsai.com/zh/tools/xsquads-personal-ai-assistant-for-work)：给每个职场人配一支 AI 小队的桌面应用：调研、起草、跟进和报告交给它。） `added 2026-11-21`
 - [QwenPaw](https://www.tolsai.com/tools/qwenpaw) — Open-source personal AI assistant from AgentScope that runs locally or in the cloud, with layered memory, skills and multi-channel chat. （[中文](https://www.tolsai.com/zh/tools/qwenpaw)：AgentScope 团队开源的个人 AI 助手，可本地或云端部署，带分层记忆、技能扩展和多渠道聊天接入。） `added 2026-10-30`
 - [Boba](https://www.tolsai.com/tools/boba-app) — Free AI assistant you text or add to group chats to plan, remind, research and coordinate. （[中文](https://www.tolsai.com/zh/tools/boba-app)：免费的 AI 助手：发短信或拉进群聊，就能帮你规划、提醒、调研和协调。） `added 2026-10-23`
@@ -310,6 +315,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Code Assistant
 
+- [Grok Build](https://www.tolsai.com/tools/grok-build) — Grok Build: the coding app formerly known as Cursor, with a companion terminal （[中文](https://www.tolsai.com/zh/tools/grok-build)：Grok Build：Cursor 现用的新名称，面向团队的编程智能体产品） `added 2026-12-04`
 - [Sully](https://www.tolsai.com/tools/sully-assembly-line-for-coding-agents) — Sully: a free Mac app that lines up coding agents on a board （[中文](https://www.tolsai.com/zh/tools/sully-assembly-line-for-coding-agents)：Sully：把编程 Agent 排成流水线的免费 Mac 应用，计划需你点头后再写代码） `added 2026-12-02`
 - [Dial](https://www.tolsai.com/tools/dial-local-first-ai-coding-agent) — Dial: a local-first coding agent that can undo edits and show tests （[中文](https://www.tolsai.com/zh/tools/dial-local-first-ai-coding-agent)：Dial：可在本地跑模型的开源编程助手，能撤销修改并在宣称完成前给出测试依据） `added 2026-12-02`
 - [spov](https://www.tolsai.com/tools/spov-opencode-modal-sandboxes) — spov: OpenCode agents in disposable Modal sandboxes （[中文](https://www.tolsai.com/zh/tools/spov-opencode-modal-sandboxes)：spov：把 OpenCode 编程 Agent 放进一次性 Modal 沙箱运行） `added 2026-11-30`
@@ -378,6 +384,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Course
 
+- [Eevi](https://www.tolsai.com/tools/eevi) — Eevi: an AI language tutor you talk with, including Apple CarPlay （[中文](https://www.tolsai.com/zh/tools/eevi)：Eevi：用对话练习外语的 AI 导师，可用 CarPlay） `added 2026-12-04`
 - [AI Infra in Depth (深入理解 AI Infra)](https://www.tolsai.com/tools/ai-infra-in-depth-open-book) — Free open-source book by Bojie Li on AI infrastructure: quantitative analysis of LLM inference and training system design. （[中文](https://www.tolsai.com/zh/tools/ai-infra-in-depth-open-book)：李博杰著开源书稿《深入理解 AI Infra》，从硬件约束和模型架构出发量化推导大模型推理与训练系统设计。） `added 2026-11-16`
 - [12-Factor Agents](https://www.tolsai.com/tools/12-factor-agents) — Free guide to 12 principles for building reliable, production-ready LLM agents, from HumanLayer. （[中文](https://www.tolsai.com/zh/tools/12-factor-agents)：HumanLayer 出品的免费指南：构建可靠、可上线的大模型 Agent 的 12 条原则。） `added 2026-11-09`
 - [OpenMAIC](https://www.tolsai.com/tools/openmaic) — Open Multi-Agent Interactive Classroom: turns any topic or document into an interactive class with AI teachers, classmates, slides and quizzes. （[中文](https://www.tolsai.com/zh/tools/openmaic)：开放式多智能体互动课堂：把任意主题或文档变成有 AI 老师、AI 同学、课件和测验的互动课。） `added 2026-11-01`
@@ -395,6 +402,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Design Assistant
 
+- [siliXon](https://www.tolsai.com/tools/silixon) — siliXon: design a circuit board in plain English, from ChatGPT or Claude （[中文](https://www.tolsai.com/zh/tools/silixon)：siliXon：用自然语言设计电路板，可在 ChatGPT 或 Claude 中使用） `added 2026-12-04`
 - [CadYam](https://www.tolsai.com/tools/codeyam-cadyam-describe-to-design-ai) — Desktop app for designing homes, gardens, furniture and 3D prints by describing them to your AI agent. （[中文](https://www.tolsai.com/zh/tools/codeyam-cadyam-describe-to-design-ai)：用对话描述来设计：把房子、花园、家具、3D 打印件说给 AI，得到精确图纸。） `added 2026-11-24`
 - [Antidraw](https://www.tolsai.com/tools/antidraw-ai-prototyping-canvas) — Open-source design canvas for coding agents where every frame is real React code from the component libraries you already use. （[中文](https://www.tolsai.com/zh/tools/antidraw-ai-prototyping-canvas)：开源的编程 Agent 设计画布：每个画框都是基于你现有组件库的真实 React 代码。） `added 2026-11-08`
 - [Astryx](https://www.tolsai.com/tools/meta-astryx-design-system) — Open-source design system from Meta built for people and coding agents working side by side (React 19 + StyleX). （[中文](https://www.tolsai.com/zh/tools/meta-astryx-design-system)：Meta 开源的设计系统，面向人与编程 Agent 一起协作（React 19 + StyleX）。） `added 2026-11-07`
@@ -411,6 +419,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Developer Tools
 
+- [OpenLune](https://www.tolsai.com/tools/openlune) — OpenLune: declare an AI development environment once and apply it to your client （[中文](https://www.tolsai.com/zh/tools/openlune)：OpenLune：用一份清单给不同 AI 编程客户端配置开发环境） `added 2026-12-04`
 - [Agent Debugger](https://www.tolsai.com/tools/agent-debugger) — Agent Debugger: see what Claude Code, Codex or Copilot actually did （[中文](https://www.tolsai.com/zh/tools/agent-debugger)：Agent Debugger：查看 Claude Code、Codex 或 Copilot 实际做了什么） `added 2026-12-03`
 - [DevProjex](https://www.tolsai.com/tools/devprojex-token-efficient-repo-context) — DevProjex: compact repository context for coding agents （[中文](https://www.tolsai.com/zh/tools/devprojex-token-efficient-repo-context)：DevProjex：把代码库压成更省 token 的上下文，供编程 Agent 使用） `added 2026-12-02`
 - [Skillland](https://www.tolsai.com/tools/skillland-agent-skills-directory) — Skillland: a directory of agent skills scored by open checks （[中文](https://www.tolsai.com/zh/tools/skillland-agent-skills-directory)：Skillland：给 Agent Skill 打分的公开目录） `added 2026-12-01`
@@ -660,6 +669,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Meeting Assistant
 
+- [Chui](https://www.tolsai.com/tools/chui-ai-meeting-notes) — Chui: meeting notes and a voice keyboard, without a bot in the call （[中文](https://www.tolsai.com/zh/tools/chui-ai-meeting-notes)：Chui：会议纪要与语音键盘，不必让机器人进会） `added 2026-12-04`
 - [Howdunnit](https://www.tolsai.com/tools/howdunnit-meeting-answers-from-code) — Howdunnit: live meeting answers from your code, Git history and Claude Code chats （[中文](https://www.tolsai.com/zh/tools/howdunnit-meeting-answers-from-code)：Howdunnit：开会时根据代码、Git 历史和 Claude Code 对话，在屏幕上给出带出处的解释） `added 2026-12-02`
 - [Minute](https://www.tolsai.com/tools/minute-offline-ai-meeting-notes-mac) — Free, open-source Mac meeting note taker that transcribes and summarizes on-device with Whisper and a local LLM; no bot joins. （[中文](https://www.tolsai.com/zh/tools/minute-offline-ai-meeting-notes-mac)：免费开源的 Mac 会议记录工具，用 Whisper 和本地大模型在本机转写、总结，不用机器人进会。） `added 2026-11-16`
 - [Klang](https://www.tolsai.com/tools/klang-ai-conversation-memory) — European AI that turns a team's meetings and calls into a searchable memory with transcripts, summaries and insights. （[中文](https://www.tolsai.com/zh/tools/klang-ai-conversation-memory)：欧洲团队的会议与通话 AI：转写、总结并把所有对话连成可搜索的团队记忆，自研语音识别模型。） `added 2026-11-13`
@@ -668,11 +678,13 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Models
 
+- [MAI Realtime 1](https://www.tolsai.com/tools/mai-realtime-1) — MAI Realtime 1: Microsoft's first speech-to-speech model, listed at $0.01 per audio minute （[中文](https://www.tolsai.com/zh/tools/mai-realtime-1)：MAI Realtime 1：微软首个语音到语音模型，标价每音频分钟 0.01 美元） `added 2026-12-04`
 - [TabPFN-4](https://www.tolsai.com/tools/tabpfn-4-tabular-foundation-model) — TabPFN-4: a tabular foundation model for up to 10 million rows （[中文](https://www.tolsai.com/zh/tools/tabpfn-4-tabular-foundation-model)：TabPFN-4：面向表格数据、一次前向可处理最多约一千万行的基础模型） `added 2026-12-02`
 - [rustling](https://www.tolsai.com/tools/rustling-inkling-2-mini-apple-silicon-engine) — A fast local inference engine for Inkling 2 Mini on Apple silicon, built for coding agents. （[中文](https://www.tolsai.com/zh/tools/rustling-inkling-2-mini-apple-silicon-engine)：专为编程 Agent 做的 Apple 芯片本地推理引擎，只跑 Inkling 2 Mini。） `added 2026-11-26`
 
 ## AI Monitor
 
+- [Lumio](https://www.tolsai.com/tools/lumio) — Lumio: a free Mac app that shows your AI coding agents in the notch （[中文](https://www.tolsai.com/zh/tools/lumio)：Lumio：在 Mac 刘海或桌面上查看编码智能体状态的免费应用） `added 2026-12-04`
 - [outages.live](https://www.tolsai.com/tools/outages-live) — Free live outage feed for AI agents that merges official provider status pages, with RSS, JSON API and MCP. （[中文](https://www.tolsai.com/zh/tools/outages-live)：免费的实时故障信息流，汇总各服务商官方状态页，提供 RSS、JSON API 和 MCP，方便 AI Agent 判断故障来源。） `added 2026-11-09`
 
 ## AI News
@@ -758,6 +770,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Security
 
+- [Keynod](https://www.tolsai.com/tools/keynod) — Keynod: approve API keys for your AI agent with Touch ID, without showing the secret （[中文](https://www.tolsai.com/zh/tools/keynod)：Keynod：用 Touch ID 批准智能体使用 API 密钥，密钥不进入对话） `added 2026-12-04`
 - [keypaste](https://www.tolsai.com/tools/keypaste) — keypaste: a KeePass vault that asks you before an agent gets a field （[中文](https://www.tolsai.com/zh/tools/keypaste)：keypaste：基于自有 KeePass 文件、先询问再放行的密码库） `added 2026-12-03`
 - [MergeLock](https://www.tolsai.com/tools/mergelock-pr-mcp-integrity-engine) — MergeLock: a deterministic PR and remote MCP integrity engine （[中文](https://www.tolsai.com/zh/tools/mergelock-pr-mcp-integrity-engine)：MergeLock：不用大模型、按规则检查拉取请求和远程 MCP） `added 2026-12-01`
 - [SIGSHIP](https://www.tolsai.com/tools/sigship-launch-check-for-ai-built-apps) — SIGSHIP: a local launch check for AI-built apps （[中文](https://www.tolsai.com/zh/tools/sigship-launch-check-for-ai-built-apps)：SIGSHIP：给 AI 搭出来的应用做上线前检查） `added 2026-12-01`
@@ -813,6 +826,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Speech-to-Text
 
+- [VoxFusion](https://www.tolsai.com/tools/voxfusion) — VoxFusion: free, open-source offline dictation for Mac and Windows （[中文](https://www.tolsai.com/zh/tools/voxfusion)：VoxFusion：免费开源的 Mac 与 Windows 本地听写） `added 2026-12-04`
 - [Lip Dictation](https://www.tolsai.com/tools/lip-dictation-silent-claude-code-lip-reading) — Silent dictation for Claude Code: mouth words at your webcam, local lip reading types them. （[中文](https://www.tolsai.com/zh/tools/lip-dictation-silent-claude-code-lip-reading)：对着摄像头默念，读唇模型把话打进 Claude Code。） `added 2026-11-27`
 - [FireVoice](https://www.tolsai.com/tools/firevoice-free-open-source-voice-dictation) — Free, open-source voice dictation that runs on your own computer. （[中文](https://www.tolsai.com/zh/tools/firevoice-free-open-source-voice-dictation)：免费开源的本机语音输入，在任何应用里说话就出干净、带标点的文字。） `added 2026-11-26`
 - [Starbright](https://www.tolsai.com/tools/starbright-private-browser-speech-to-text) — Private real-time speech-to-text in the browser: a 15 MB model, works offline, audio never leaves your device. （[中文](https://www.tolsai.com/zh/tools/starbright-private-browser-speech-to-text)：在浏览器里离线语音转文字：15MB 小模型，音频不出本机，无需账号。） `added 2026-11-21`
@@ -899,6 +913,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-03](daily/2026-12-03.md) �
 
 ## AI Video Editor
 
+- [InClipp](https://www.tolsai.com/tools/inclipp) — InClipp: a Mac video editor Claude can help drive, free up to three minutes （[中文](https://www.tolsai.com/zh/tools/inclipp)：InClipp：可让 Claude 协助剪辑的免费 Mac 视频编辑器（最长 3 分钟）） `added 2026-12-04`
+- [Dark Studio](https://www.tolsai.com/tools/dark-studio) — Dark Studio: a Mac video editor that Claude or Codex can drive over MCP （[中文](https://www.tolsai.com/zh/tools/dark-studio)：Dark Studio：让 Claude 或 Codex 在 Mac 上剪视频的编辑器） `added 2026-12-04`
 - [Velorn](https://www.tolsai.com/tools/velorn-ai-video-editor-comfyui) — Velorn: an open-source AI video workstation for ComfyUI （[中文](https://www.tolsai.com/zh/tools/velorn-ai-video-editor-comfyui)：Velorn：面向 ComfyUI 创作者的开源 AI 视频工作站） `added 2026-12-02`
 - [Riffsheet](https://www.tolsai.com/tools/riffsheet-ai-video-breakdown-skill-claude-code) — Shot-by-shot video breakdown skill for Claude Code and Codex, run on your own machine. （[中文](https://www.tolsai.com/zh/tools/riffsheet-ai-video-breakdown-skill-claude-code)：短视频逐镜头拆解：让 Claude Code 分析爆款视频的剪辑和字幕节奏） `added 2026-11-29`
 - [Daydream](https://www.tolsai.com/tools/daydream-ai-video-editor-for-agents) — AI video editor built for agents, letting Claude, ChatGPT or any MCP client help you cut video. （[中文](https://www.tolsai.com/zh/tools/daydream-ai-video-editor-for-agents)：为 AI Agent 打造的视频编辑器，可让 Claude、ChatGPT 等通过 MCP 帮你剪片。） `added 2026-11-25`
