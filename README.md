@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [CreateOS Sandbox](https://www.tolsai.com/tools/createos-sandbox) · [GitHub](https://github.com/NodeOps-app/createos-sandbox) — CreateOS Sandbox: open-source Firecracker microVM sandboxes for AI agents
-- [OpenLune](https://www.tolsai.com/tools/openlune) · [GitHub](https://github.com/dominikbraun/openlune) — OpenLune: declare an AI development environment once and apply it to your client
-- [Keynod](https://www.tolsai.com/tools/keynod) · [GitHub](https://github.com/OnurrUgur/keynod) — Keynod: approve API keys for your AI agent with Touch ID, without showing the secret
+- [Sellbird](https://www.tolsai.com/tools/sellbird) · [GitHub](https://github.com/ethanplusai/sellbird) — Sellbird: open-source outreach that runs on your Claude or ChatGPT plan
+- [botmux](https://www.tolsai.com/tools/botmux) · [GitHub](https://github.com/deepcoldy/botmux) — botmux: a Feishu and Lark bridge for Claude Code, Codex and other coding CLIs
+- [Weave Router](https://www.tolsai.com/tools/weave-router) · [GitHub](https://github.com/weave-os/router) — Weave Router: an open-source LLM router for Claude Code, Codex and other coding agents
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-04](daily/2026-12-04.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -138,6 +138,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-04](daily/2026-12-04.md) �
 
 ## AI Agent
 
+- [Pappkin](https://www.tolsai.com/tools/pappkin) — Pappkin: a store for small apps that run inside your own Claude （[中文](https://www.tolsai.com/zh/tools/pappkin)：Pappkin：在你自己的 Claude 里运行的小型应用商店） `added 2026-12-05`
+- [botmux](https://www.tolsai.com/tools/botmux) — botmux: a Feishu and Lark bridge for Claude Code, Codex and other coding CLIs （[中文](https://www.tolsai.com/zh/tools/botmux)：botmux：把 Claude Code、Codex 等编程命令行工具接到飞书的开源桥梁） `added 2026-12-05`
+- [Antumi](https://www.tolsai.com/tools/antumi) — Antumi: a desktop workbench that coordinates Claude Code, Codex and other local agents （[中文](https://www.tolsai.com/zh/tools/antumi)：Antumi（安图米）：可协调 Claude Code、Codex 等本地智能体的桌面工作台） `added 2026-12-05`
 - [CreateOS Sandbox](https://www.tolsai.com/tools/createos-sandbox) — CreateOS Sandbox: open-source Firecracker microVM sandboxes for AI agents （[中文](https://www.tolsai.com/zh/tools/createos-sandbox)：CreateOS Sandbox：为 AI 智能体提供的开源 Firecracker 微虚拟机沙箱） `added 2026-12-04`
 - [Backdrop](https://www.tolsai.com/tools/backdrop-ai-coworkers) — Backdrop: create AI coworkers for team workflows （[中文](https://www.tolsai.com/zh/tools/backdrop-ai-coworkers)：Backdrop：为团队工作流创建 AI 同事） `added 2026-12-04`
 - [Wiro AI](https://www.tolsai.com/tools/wiro-ai-agents) — Wiro AI: production agents with their own cloud computer, plus a model API （[中文](https://www.tolsai.com/zh/tools/wiro-ai-agents)：Wiro AI：带独立云电脑的生产级智能体与模型 API） `added 2026-12-04`
@@ -419,6 +422,12 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-04](daily/2026-12-04.md) �
 
 ## AI Developer Tools
 
+- [cc-skills-golang](https://www.tolsai.com/tools/cc-skills-golang) — cc-skills-golang: a pack of on-demand Go skills for Claude Code, Codex and other agents （[中文](https://www.tolsai.com/zh/tools/cc-skills-golang)：cc-skills-golang：可按需加载的 Go 技能包，适用于 Claude Code、Codex 等智能体） `added 2026-12-05`
+- [formal](https://www.tolsai.com/tools/formal-lean) — formal: a Lean 4 property checker that verifies proofs written by your coding agent （[中文](https://www.tolsai.com/zh/tools/formal-lean)：formal：用 Lean 4 检查由编程智能体撰写的性质与证明的工具） `added 2026-12-05`
+- [MCP Console](https://www.tolsai.com/tools/mcp-console) — MCP Console: a sandboxed R, Python and SQL workbench for AI agents, still in preview （[中文](https://www.tolsai.com/zh/tools/mcp-console)：MCP Console：给 AI 智能体用的、带沙箱的 R / Python / SQL 工作台，目前仍是预览版） `added 2026-12-05`
+- [stk](https://www.tolsai.com/tools/stkit) — stk: a Python framework that keeps apps built by coding agents in a checked loop （[中文](https://www.tolsai.com/zh/tools/stkit)：stk：让编程智能体做出来的应用保持可检查循环的 Python 框架） `added 2026-12-05`
+- [Weave Router](https://www.tolsai.com/tools/weave-router) — Weave Router: an open-source LLM router for Claude Code, Codex and other coding agents （[中文](https://www.tolsai.com/zh/tools/weave-router)：Weave Router：面向 Claude Code、Codex 等编程智能体的开源大模型路由器） `added 2026-12-05`
+- [UI UX Pro Max](https://www.tolsai.com/tools/ui-ux-pro-max-skill) — UI UX Pro Max: an AI skill and searchable design database for coding agents （[中文](https://www.tolsai.com/zh/tools/ui-ux-pro-max-skill)：UI UX Pro Max：面向编程智能体的 AI 技能与可检索设计资料库） `added 2026-12-05`
 - [OpenLune](https://www.tolsai.com/tools/openlune) — OpenLune: declare an AI development environment once and apply it to your client （[中文](https://www.tolsai.com/zh/tools/openlune)：OpenLune：用一份清单给不同 AI 编程客户端配置开发环境） `added 2026-12-04`
 - [Agent Debugger](https://www.tolsai.com/tools/agent-debugger) — Agent Debugger: see what Claude Code, Codex or Copilot actually did （[中文](https://www.tolsai.com/zh/tools/agent-debugger)：Agent Debugger：查看 Claude Code、Codex 或 Copilot 实际做了什么） `added 2026-12-03`
 - [DevProjex](https://www.tolsai.com/tools/devprojex-token-efficient-repo-context) — DevProjex: compact repository context for coding agents （[中文](https://www.tolsai.com/zh/tools/devprojex-token-efficient-repo-context)：DevProjex：把代码库压成更省 token 的上下文，供编程 Agent 使用） `added 2026-12-02`
@@ -707,6 +716,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-04](daily/2026-12-04.md) �
 
 ## AI OCR
 
+- [OfflaneAI](https://www.tolsai.com/tools/offlane-ai) — OfflaneAI: free in-browser AI tools that run on your device and do not upload files （[中文](https://www.tolsai.com/zh/tools/offlane-ai)：OfflaneAI：在浏览器里本地运行、不上传文件的免费 AI 工具集） `added 2026-12-05`
+- [PaddleOCR](https://www.tolsai.com/tools/paddleocr) — PaddleOCR: an open-source toolkit that turns PDFs and images into structured text for AI （[中文](https://www.tolsai.com/zh/tools/paddleocr)：PaddleOCR：把 PDF 和图片转成结构化文本、供 AI 使用的开源工具包） `added 2026-12-05`
 - [OCRia-nano-1](https://www.tolsai.com/tools/llamaindex-ocria-nano-1-cpu-document-ocr) — LlamaIndex's 8.1M-parameter CPU document OCR that parses PDFs into Markdown or JSON with bounding boxes. （[中文](https://www.tolsai.com/zh/tools/llamaindex-ocria-nano-1-cpu-document-ocr)：LlamaIndex 的 8.1M 参数 CPU 文档 OCR：把 PDF 解析成带坐标的 Markdown 或 JSON。） `added 2026-11-24`
 
 ## AI PDF
@@ -762,6 +773,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-04](daily/2026-12-04.md) �
 
 ## AI Sales
 
+- [Sellbird](https://www.tolsai.com/tools/sellbird) — Sellbird: open-source outreach that runs on your Claude or ChatGPT plan （[中文](https://www.tolsai.com/zh/tools/sellbird)：Sellbird：可在你已有的 Claude 或 ChatGPT 套餐上运行的开源外联工具） `added 2026-12-05`
 - [Harvey (AI Sales Agent)](https://www.tolsai.com/tools/harvey-ai-sales-agent) — Open-source autonomous sales agent that runs on your Claude Code or Codex subscription: finds prospects, writes cold email and works replies. （[中文](https://www.tolsai.com/zh/tools/harvey-ai-sales-agent)：开源的自主销售智能体，用你的 Claude Code 或 Codex 订阅运行：找潜在客户、写冷邮件、跟进回复。） `added 2026-11-01`
 
 ## AI Search Engine
@@ -770,6 +782,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-04](daily/2026-12-04.md) �
 
 ## AI Security
 
+- [Infisical](https://www.tolsai.com/tools/infisical) — Infisical: an open-source platform for secrets, certificates, access and AI agents （[中文](https://www.tolsai.com/zh/tools/infisical)：Infisical：用于密钥、证书、访问控制和 AI 智能体的开源安全平台） `added 2026-12-05`
 - [Keynod](https://www.tolsai.com/tools/keynod) — Keynod: approve API keys for your AI agent with Touch ID, without showing the secret （[中文](https://www.tolsai.com/zh/tools/keynod)：Keynod：用 Touch ID 批准智能体使用 API 密钥，密钥不进入对话） `added 2026-12-04`
 - [keypaste](https://www.tolsai.com/tools/keypaste) — keypaste: a KeePass vault that asks you before an agent gets a field （[中文](https://www.tolsai.com/zh/tools/keypaste)：keypaste：基于自有 KeePass 文件、先询问再放行的密码库） `added 2026-12-03`
 - [MergeLock](https://www.tolsai.com/tools/mergelock-pr-mcp-integrity-engine) — MergeLock: a deterministic PR and remote MCP integrity engine （[中文](https://www.tolsai.com/zh/tools/mergelock-pr-mcp-integrity-engine)：MergeLock：不用大模型、按规则检查拉取请求和远程 MCP） `added 2026-12-01`
