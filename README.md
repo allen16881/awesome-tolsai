@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Sellbird](https://www.tolsai.com/tools/sellbird) · [GitHub](https://github.com/ethanplusai/sellbird) — Sellbird: open-source outreach that runs on your Claude or ChatGPT plan
-- [botmux](https://www.tolsai.com/tools/botmux) · [GitHub](https://github.com/deepcoldy/botmux) — botmux: a Feishu and Lark bridge for Claude Code, Codex and other coding CLIs
-- [Weave Router](https://www.tolsai.com/tools/weave-router) · [GitHub](https://github.com/weave-os/router) — Weave Router: an open-source LLM router for Claude Code, Codex and other coding agents
+- [oMLX](https://www.tolsai.com/tools/omlx) · [GitHub](https://github.com/jundot/omlx) — oMLX: Apple Silicon Mac inference server
+- [llama.cpp](https://www.tolsai.com/tools/llama-cpp) · [GitHub](https://github.com/ggml-org/llama.cpp) — llama.cpp: local open-model inference library
+- [Trail Code](https://www.tolsai.com/tools/trail-code) · [GitHub](https://github.com/trailhq/Trail-Code) — Trail Code: shared context layer for coding agents
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -138,6 +138,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Agent
 
+- [Meetwing](https://www.tolsai.com/tools/meetwing) — Meetwing: agents that find meetups and RSVP for you （[中文](https://www.tolsai.com/zh/tools/meetwing)：Meetwing：让智能体帮你找活动、核对日程并报名） `added 2026-12-06`
+- [Gojent](https://www.tolsai.com/tools/gojent) — Gojent: typed agent runtime written as ordinary Go code （[中文](https://www.tolsai.com/zh/tools/gojent)：Gojent：用普通 Go 代码编写类型化智能体运行时） `added 2026-12-06`
 - [Pappkin](https://www.tolsai.com/tools/pappkin) — Pappkin: a store for small apps that run inside your own Claude （[中文](https://www.tolsai.com/zh/tools/pappkin)：Pappkin：在你自己的 Claude 里运行的小型应用商店） `added 2026-12-05`
 - [botmux](https://www.tolsai.com/tools/botmux) — botmux: a Feishu and Lark bridge for Claude Code, Codex and other coding CLIs （[中文](https://www.tolsai.com/zh/tools/botmux)：botmux：把 Claude Code、Codex 等编程命令行工具接到飞书的开源桥梁） `added 2026-12-05`
 - [Antumi](https://www.tolsai.com/tools/antumi) — Antumi: a desktop workbench that coordinates Claude Code, Codex and other local agents （[中文](https://www.tolsai.com/zh/tools/antumi)：Antumi（安图米）：可协调 Claude Code、Codex 等本地智能体的桌面工作台） `added 2026-12-05`
@@ -318,6 +320,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Code Assistant
 
+- [Kapelle](https://www.tolsai.com/tools/kapelle) — Kapelle: terminal workspace for a team of coding agents （[中文](https://www.tolsai.com/zh/tools/kapelle)：Kapelle：在终端里同时指挥一队编程智能体） `added 2026-12-06`
+- [Trail Code](https://www.tolsai.com/tools/trail-code) — Trail Code: shared context layer for coding agents （[中文](https://www.tolsai.com/zh/tools/trail-code)：Trail Code：给编程智能体用的可共享上下文层） `added 2026-12-06`
 - [Grok Build](https://www.tolsai.com/tools/grok-build) — Grok Build: the coding app formerly known as Cursor, with a companion terminal （[中文](https://www.tolsai.com/zh/tools/grok-build)：Grok Build：Cursor 现用的新名称，面向团队的编程智能体产品） `added 2026-12-04`
 - [Sully](https://www.tolsai.com/tools/sully-assembly-line-for-coding-agents) — Sully: a free Mac app that lines up coding agents on a board （[中文](https://www.tolsai.com/zh/tools/sully-assembly-line-for-coding-agents)：Sully：把编程 Agent 排成流水线的免费 Mac 应用，计划需你点头后再写代码） `added 2026-12-02`
 - [Dial](https://www.tolsai.com/tools/dial-local-first-ai-coding-agent) — Dial: a local-first coding agent that can undo edits and show tests （[中文](https://www.tolsai.com/zh/tools/dial-local-first-ai-coding-agent)：Dial：可在本地跑模型的开源编程助手，能撤销修改并在宣称完成前给出测试依据） `added 2026-12-02`
@@ -422,6 +426,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Developer Tools
 
+- [Leaf Ant](https://www.tolsai.com/tools/leaf-ant) — Leaf Ant: small CPU decision model for agent workflows （[中文](https://www.tolsai.com/zh/tools/leaf-ant)：Leaf Ant：给工作流做选择与打分的小型 CPU 决策模型） `added 2026-12-06`
+- [ContextZip](https://www.tolsai.com/tools/contextzip) — ContextZip: pack the right files for a free AI chat （[中文](https://www.tolsai.com/zh/tools/contextzip)：ContextZip：把关键代码打成 ZIP 交给免费 AI 对话） `added 2026-12-06`
+- [Pithio](https://www.tolsai.com/tools/pithio) — Pithio: local context compression for AI agents （[中文](https://www.tolsai.com/zh/tools/pithio)：Pithio：在本地压缩智能体所读上下文的工具） `added 2026-12-06`
 - [cc-skills-golang](https://www.tolsai.com/tools/cc-skills-golang) — cc-skills-golang: a pack of on-demand Go skills for Claude Code, Codex and other agents （[中文](https://www.tolsai.com/zh/tools/cc-skills-golang)：cc-skills-golang：可按需加载的 Go 技能包，适用于 Claude Code、Codex 等智能体） `added 2026-12-05`
 - [formal](https://www.tolsai.com/tools/formal-lean) — formal: a Lean 4 property checker that verifies proofs written by your coding agent （[中文](https://www.tolsai.com/zh/tools/formal-lean)：formal：用 Lean 4 检查由编程智能体撰写的性质与证明的工具） `added 2026-12-05`
 - [MCP Console](https://www.tolsai.com/tools/mcp-console) — MCP Console: a sandboxed R, Python and SQL workbench for AI agents, still in preview （[中文](https://www.tolsai.com/zh/tools/mcp-console)：MCP Console：给 AI 智能体用的、带沙箱的 R / Python / SQL 工作台，目前仍是预览版） `added 2026-12-05`
@@ -613,6 +620,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Inference
 
+- [TokenSpeed](https://www.tolsai.com/tools/tokenspeed) — TokenSpeed: inference engine for agent workloads （[中文](https://www.tolsai.com/zh/tools/tokenspeed)：TokenSpeed：面向智能体负载的开源大模型推理引擎） `added 2026-12-06`
+- [Strata](https://www.tolsai.com/tools/strata-local-ai) — Strata: local desktop app for running AI models （[中文](https://www.tolsai.com/zh/tools/strata-local-ai)：Strata：在自己电脑上运行大模型的开源桌面应用） `added 2026-12-06`
+- [llama.cpp](https://www.tolsai.com/tools/llama-cpp) — llama.cpp: local open-model inference library （[中文](https://www.tolsai.com/zh/tools/llama-cpp)：llama.cpp：在自己电脑上运行开源大模型的推理项目） `added 2026-12-06`
+- [oMLX](https://www.tolsai.com/tools/omlx) — oMLX: Apple Silicon Mac inference server （[中文](https://www.tolsai.com/zh/tools/omlx)：oMLX：面向苹果芯片的 Mac 本地大模型推理服务） `added 2026-12-06`
 - [Munito AI](https://www.tolsai.com/tools/munito-ai-eu-llm-inference) — Munito AI: an EU inference API for open models （[中文](https://www.tolsai.com/zh/tools/munito-ai-eu-llm-inference)：Munito AI：把开源模型放在欧洲跑的推理 API） `added 2026-12-01`
 - [ramgod](https://www.tolsai.com/tools/ramgod-run-moe-llm-bigger-than-ram-mac) — ramgod: MoE LLM runner for Macs with less RAM than the model （[中文](https://www.tolsai.com/zh/tools/ramgod-run-moe-llm-bigger-than-ram-mac)：ramgod：8GB 内存的 Mac 也能跑超过内存的 MoE 大模型） `added 2026-11-30`
 - [vLLM Ascend](https://www.tolsai.com/tools/vllm-ascend-huawei-npu-inference) — Community plugin that runs the vLLM inference engine on Huawei Ascend NPUs. （[中文](https://www.tolsai.com/zh/tools/vllm-ascend-huawei-npu-inference)：让 vLLM 推理引擎跑在华为昇腾 NPU 上的社区官方插件。） `added 2026-11-19`
@@ -648,6 +659,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Knowledge Management
 
+- [claude-obsidian](https://www.tolsai.com/tools/claude-obsidian) — claude-obsidian: open-source second brain for Obsidian （[中文](https://www.tolsai.com/zh/tools/claude-obsidian)：claude-obsidian：把资料整理进 Obsidian 的开源第二大脑） `added 2026-12-06`
 - [Relic](https://www.tolsai.com/tools/relic-ai-second-brain) — AI second brain that organises saved links, PDFs, notes and YouTube videos so you can find them again. （[中文](https://www.tolsai.com/zh/tools/relic-ai-second-brain)：AI 第二大脑：自动整理收藏的链接、PDF、笔记和 YouTube 视频，方便日后找回。） `added 2026-11-20`
 - [Karakeep](https://www.tolsai.com/tools/karakeep-ai-bookmark-manager) — Self-hostable bookmark-everything app with AI auto-tagging, summaries and semantic search; formerly Hoarder. （[中文](https://www.tolsai.com/zh/tools/karakeep-ai-bookmark-manager)：可自托管的稍后读与书签收藏工具：AI 自动打标签、生成摘要，支持语义搜索（原名 Hoarder）。） `added 2026-11-18`
 - [COG Second Brain](https://www.tolsai.com/tools/cog-agentic-second-brain) — Open-source agentic second brain built on Markdown, Obsidian and Git, with dozens of skills for Claude Code, Cursor and more. （[中文](https://www.tolsai.com/zh/tools/cog-agentic-second-brain)：基于 Markdown、Obsidian 和 Git 的开源 Agent 第二大脑，附几十个技能，可在 Claude Code、Cursor 等工具里运行。） `added 2026-11-16`
@@ -706,6 +718,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Observability
 
+- [Agento11y](https://www.tolsai.com/tools/agento11y) — Agento11y: Grafana tooling to observe production agents （[中文](https://www.tolsai.com/zh/tools/agento11y)：Agento11y：Grafana在生产环境观察大模型智能体） `added 2026-12-06`
 - [SlashObserve](https://www.tolsai.com/tools/slashobserve-observability-workspace-humans-agents) — Open-source, self-hosted observability workspace for humans and agents. （[中文](https://www.tolsai.com/zh/tools/slashobserve-observability-workspace-humans-agents)：给人和 Agent 共用的开源可观测性工作台，可自托管。） `added 2026-11-26`
 - [Agent Doctor](https://www.tolsai.com/tools/agent-doctor-ai-agent-debugging) — Debugging for AI agent pipelines: trace each step and let experts re-run with new prompts, no redeploy. （[中文](https://www.tolsai.com/zh/tools/agent-doctor-ai-agent-debugging)：AI Agent 流程调试：追踪每一步，让业务专家改提示词重跑，无需重新部署。） `added 2026-11-23`
 - [three.dev](https://www.tolsai.com/tools/three-dev-agent-failure-detection) — Scores your AI agent's live traffic, groups failures by root cause and compares before and after fixes. （[中文](https://www.tolsai.com/zh/tools/three-dev-agent-failure-detection)：给线上 AI Agent 的每次对话打分：自动发现问题、按根因归类失败模式，并对比修复前后效果。） `added 2026-11-13`
@@ -762,6 +775,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Research Tool
 
+- [X Algorithm](https://www.tolsai.com/tools/x-algorithm) — X Algorithm: open-source ranking code for X’s For You feed （[中文](https://www.tolsai.com/zh/tools/x-algorithm)：X Algorithm：X「为你推荐」信息流的开源排序代码） `added 2026-12-06`
 - [OpenNotebook](https://www.tolsai.com/tools/opennotebook-self-hosted-notebooklm-alternative) — Open-source NotebookLM alternative you host yourself: turn sources into narrated decks, audio overviews and mind maps. （[中文](https://www.tolsai.com/zh/tools/opennotebook-self-hosted-notebooklm-alternative)：开源自部署的 NotebookLM 替代品：把资料变成带讲解的幻灯片、音频概览和思维导图。） `added 2026-11-23`
 - [KradleBench](https://www.tolsai.com/tools/kradlebench-multi-agent-ai-benchmark) — Multi-agent AI benchmark in Minecraft comparing frontier models on collaboration, conflict and creativity. （[中文](https://www.tolsai.com/zh/tools/kradlebench-multi-agent-ai-benchmark)：在《我的世界》里测多智能体能力的 AI 基准：比较大模型的协作、冲突和创造力。） `added 2026-11-19`
 - [Academic Research Skills](https://www.tolsai.com/tools/academic-research-skills) — Claude Code skills for the full academic pipeline: research, write, review, revise and finalize a paper with you in control. （[中文](https://www.tolsai.com/zh/tools/academic-research-skills)：面向 Claude Code 的学术研究技能套件：从调研、写作、评审、修改到定稿，全程由你把关。） `added 2026-11-11`
@@ -839,6 +853,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Speech-to-Text
 
+- [Keyvo](https://www.tolsai.com/tools/keyvo) — Keyvo: speak, then get cleaned-up text in place （[中文](https://www.tolsai.com/zh/tools/keyvo)：Keyvo：按住快捷键说话、在当前输入框打出清理后的文字） `added 2026-12-06`
 - [VoxFusion](https://www.tolsai.com/tools/voxfusion) — VoxFusion: free, open-source offline dictation for Mac and Windows （[中文](https://www.tolsai.com/zh/tools/voxfusion)：VoxFusion：免费开源的 Mac 与 Windows 本地听写） `added 2026-12-04`
 - [Lip Dictation](https://www.tolsai.com/tools/lip-dictation-silent-claude-code-lip-reading) — Silent dictation for Claude Code: mouth words at your webcam, local lip reading types them. （[中文](https://www.tolsai.com/zh/tools/lip-dictation-silent-claude-code-lip-reading)：对着摄像头默念，读唇模型把话打进 Claude Code。） `added 2026-11-27`
 - [FireVoice](https://www.tolsai.com/tools/firevoice-free-open-source-voice-dictation) — Free, open-source voice dictation that runs on your own computer. （[中文](https://www.tolsai.com/zh/tools/firevoice-free-open-source-voice-dictation)：免费开源的本机语音输入，在任何应用里说话就出干净、带标点的文字。） `added 2026-11-26`
@@ -912,6 +927,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-05](daily/2026-12-05.md) �
 
 ## AI Tutorial
 
+- [Hello-Agents](https://www.tolsai.com/tools/hello-agents) — Hello-Agents: Datawhale’s open tutorial on building AI-native agents （[中文](https://www.tolsai.com/zh/tools/hello-agents)：Hello-Agents：Datawhale 从零讲解如何构建原生智能体的开源教程） `added 2026-12-06`
 - [Dive into LLMs (动手学大模型)](https://www.tolsai.com/tools/dive-into-llms) — Free hands-on LLM programming tutorials from Shanghai Jiao Tong University courses: fine-tuning, prompting, knowledge editing, reasoning and more. （[中文](https://www.tolsai.com/zh/tools/dive-into-llms)：上海交大课程拓展而来的免费大模型编程实践教程：微调部署、提示学习与思维链、知识编辑、数学推理等。） `added 2026-10-26`
 - [DeepTutor](https://www.tolsai.com/tools/deeptutor) — HKU Data Intelligence Lab's open-source, agent-native learning workspace for personalized tutoring, quizzes, research and practice. （[中文](https://www.tolsai.com/zh/tools/deeptutor)：香港大学数据智能实验室（HKUDS）开源的智能体式学习工作台：个性化辅导、出题、研究和练习一体化。） `added 2026-10-26`
 - [Claude How To](https://www.tolsai.com/tools/claude-howto) — Visual, example-driven open-source guide to Claude Code, from basics to agents, hooks, skills and MCP, with copy-paste templates. （[中文](https://www.tolsai.com/zh/tools/claude-howto)：图文并茂、以示例为主的开源 Claude Code 教程：从入门到子智能体、Hooks、技能和 MCP，附可复制模板。） `added 2026-10-25`
