@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [oMLX](https://www.tolsai.com/tools/omlx) · [GitHub](https://github.com/jundot/omlx) — oMLX: Apple Silicon Mac inference server
-- [llama.cpp](https://www.tolsai.com/tools/llama-cpp) · [GitHub](https://github.com/ggml-org/llama.cpp) — llama.cpp: local open-model inference library
-- [Trail Code](https://www.tolsai.com/tools/trail-code) · [GitHub](https://github.com/trailhq/Trail-Code) — Trail Code: shared context layer for coding agents
+- [MLX LM](https://www.tolsai.com/tools/mlx-lm) · [GitHub](https://github.com/ml-explore/mlx-lm) — MLX LM: Python package for running LLMs on Apple silicon
+- [Basalt](https://www.tolsai.com/tools/basalt) · [GitHub](https://github.com/jesdga95/basalt) — Basalt: local inference engine for NVIDIA Blackwell GPUs
+- [OpenCreator](https://www.tolsai.com/tools/opencreator) · [GitHub](https://github.com/krillinai/OpenCreator) — OpenCreator: open-source workspace for video translation and dubbing
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -138,6 +138,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Agent
 
+- [Mira](https://www.tolsai.com/tools/mira) — Mira: shared workspace for running Claude Code, Codex and other agents together （[中文](https://www.tolsai.com/zh/tools/mira)：Mira：在同一工作区并排运行 Claude Code 与 Codex 的多人编程空间） `added 2026-12-07`
+- [Brood Agent](https://www.tolsai.com/tools/brood-agent) — Brood Agent: Elixir harness for coding agents （[中文](https://www.tolsai.com/zh/tools/brood-agent)：Brood Agent：基于 Elixir 的编程智能体运行框架） `added 2026-12-07`
 - [Meetwing](https://www.tolsai.com/tools/meetwing) — Meetwing: agents that find meetups and RSVP for you （[中文](https://www.tolsai.com/zh/tools/meetwing)：Meetwing：让智能体帮你找活动、核对日程并报名） `added 2026-12-06`
 - [Gojent](https://www.tolsai.com/tools/gojent) — Gojent: typed agent runtime written as ordinary Go code （[中文](https://www.tolsai.com/zh/tools/gojent)：Gojent：用普通 Go 代码编写类型化智能体运行时） `added 2026-12-06`
 - [Pappkin](https://www.tolsai.com/tools/pappkin) — Pappkin: a store for small apps that run inside your own Claude （[中文](https://www.tolsai.com/zh/tools/pappkin)：Pappkin：在你自己的 Claude 里运行的小型应用商店） `added 2026-12-05`
@@ -263,6 +265,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI API
 
+- [dl.new](https://www.tolsai.com/tools/dl-new) — dl.new: flat-rate router that connects coding agents to open models （[中文](https://www.tolsai.com/zh/tools/dl-new)：dl.new：按月固定费用把编程智能体接到 DeepSeek 与 Kimi 等模型的路由） `added 2026-12-07`
 - [SocialTap](https://www.tolsai.com/tools/socialtap) — SocialTap: a social media data API for developers and AI agents （[中文](https://www.tolsai.com/zh/tools/socialtap)：SocialTap：面向开发者和 AI 智能体的社交媒体数据 API） `added 2026-12-04`
 - [Landbase](https://www.tolsai.com/tools/landbase-data-for-ai-agents) — Landbase: people and company data for AI agents （[中文](https://www.tolsai.com/zh/tools/landbase-data-for-ai-agents)：Landbase：给智能体用的人物与公司数据） `added 2026-12-03`
 - [CloudSwap](https://www.tolsai.com/tools/cloudswap-cheapest-cloud-for-jobs) — CloudSwap: an MCP server that finds the cheapest cloud for a job （[中文](https://www.tolsai.com/zh/tools/cloudswap-cheapest-cloud-for-jobs)：CloudSwap：给批处理和 GPU 任务找更便宜云的 MCP 服务） `added 2026-12-02`
@@ -287,6 +290,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Assistant
 
+- [Toat](https://www.tolsai.com/tools/toat) — Toat: personal assistant that works on a phone of its own （[中文](https://www.tolsai.com/zh/tools/toat)：Toat：拥有独立手机、可在常用应用里办事的个人助手） `added 2026-12-07`
+- [Opsh](https://www.tolsai.com/tools/opsh) — Opsh: terminal AI assistant for Linux servers over SSH （[中文](https://www.tolsai.com/zh/tools/opsh)：Opsh：通过 SSH 在 Linux 服务器上执行运维任务的终端助手） `added 2026-12-07`
 - [athletedata](https://www.tolsai.com/tools/athletedata-mcp) — athletedata: training data from Garmin, WHOOP and more, inside Claude or ChatGPT （[中文](https://www.tolsai.com/zh/tools/athletedata-mcp)：athletedata：把 Garmin、WHOOP 等训练数据接入 Claude 和 ChatGPT） `added 2026-12-04`
 - [xSquads](https://www.tolsai.com/tools/xsquads-personal-ai-assistant-for-work) — Desktop app that gives every knowledge worker a personal squad of AI teammates for research, drafts and reports. （[中文](https://www.tolsai.com/zh/tools/xsquads-personal-ai-assistant-for-work)：给每个职场人配一支 AI 小队的桌面应用：调研、起草、跟进和报告交给它。） `added 2026-11-21`
 - [QwenPaw](https://www.tolsai.com/tools/qwenpaw) — Open-source personal AI assistant from AgentScope that runs locally or in the cloud, with layered memory, skills and multi-channel chat. （[中文](https://www.tolsai.com/zh/tools/qwenpaw)：AgentScope 团队开源的个人 AI 助手，可本地或云端部署，带分层记忆、技能扩展和多渠道聊天接入。） `added 2026-10-30`
@@ -620,6 +625,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Inference
 
+- [Basalt](https://www.tolsai.com/tools/basalt) — Basalt: local inference engine for NVIDIA Blackwell GPUs （[中文](https://www.tolsai.com/zh/tools/basalt)：Basalt：面向 NVIDIA Blackwell 显卡的本地推理引擎） `added 2026-12-07`
+- [MLX LM](https://www.tolsai.com/tools/mlx-lm) — MLX LM: Python package for running LLMs on Apple silicon （[中文](https://www.tolsai.com/zh/tools/mlx-lm)：MLX LM：在苹果芯片上运行和微调大模型的 Python 包） `added 2026-12-07`
 - [TokenSpeed](https://www.tolsai.com/tools/tokenspeed) — TokenSpeed: inference engine for agent workloads （[中文](https://www.tolsai.com/zh/tools/tokenspeed)：TokenSpeed：面向智能体负载的开源大模型推理引擎） `added 2026-12-06`
 - [Strata](https://www.tolsai.com/tools/strata-local-ai) — Strata: local desktop app for running AI models （[中文](https://www.tolsai.com/zh/tools/strata-local-ai)：Strata：在自己电脑上运行大模型的开源桌面应用） `added 2026-12-06`
 - [llama.cpp](https://www.tolsai.com/tools/llama-cpp) — llama.cpp: local open-model inference library （[中文](https://www.tolsai.com/zh/tools/llama-cpp)：llama.cpp：在自己电脑上运行开源大模型的推理项目） `added 2026-12-06`
@@ -646,6 +653,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Knowledge Base
 
+- [Thren](https://www.tolsai.com/tools/thren) — Thren: shared company knowledge layer with sources, for people and AI agents （[中文](https://www.tolsai.com/zh/tools/thren)：Thren：为企业里的人和 AI 智能体提供带出处的共享知识层） `added 2026-12-07`
 - [AFFiNE](https://www.tolsai.com/tools/affine-open-source-ai-knowledge-base) — Open-source, privacy-first alternative to Notion and Miro with docs, whiteboard canvas and built-in AI. （[中文](https://www.tolsai.com/zh/tools/affine-open-source-ai-knowledge-base)：开源、注重隐私的 Notion + Miro 替代品：文档、白板、数据库一体，自带 AI。） `added 2026-11-21`
 - [RAG-Anything](https://www.tolsai.com/tools/rag-anything-multimodal-rag) — All-in-one multimodal RAG framework that retrieves across text, images, tables and equations in documents. （[中文](https://www.tolsai.com/zh/tools/rag-anything-multimodal-rag)：一站式多模态 RAG 框架，可同时检索文档中的文字、图片、表格和公式。） `added 2026-11-18`
 - [OfflineVault](https://www.tolsai.com/tools/offlinevault) — Open-source offline library and local AI assistant for Mac that answers emergency questions with sources. （[中文](https://www.tolsai.com/zh/tools/offlinevault)：开源离线知识库 + 本地 AI 助手（Mac），断网时也能回答应急问题并给出处。） `added 2026-11-09`
@@ -748,6 +756,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Productivity Tools
 
+- [NotchOne](https://www.tolsai.com/tools/notchone) — NotchOne: Mac notch app for Claude Code, Codex and other coding agents （[中文](https://www.tolsai.com/zh/tools/notchone)：NotchOne：把 Claude Code 与 Codex 等会话放到 Mac 刘海中的应用） `added 2026-12-07`
+- [Human Required](https://www.tolsai.com/tools/human-required) — Human Required: Mac focus app that blocks distractions when a coding agent is idle （[中文](https://www.tolsai.com/zh/tools/human-required)：Human Required：编程智能体空闲时自动屏蔽干扰的 Mac 专注应用） `added 2026-12-07`
+- [Nibbu](https://www.tolsai.com/tools/nibbu) — Nibbu: Dynamic Island for the Mac notch, including Claude Code （[中文](https://www.tolsai.com/zh/tools/nibbu)：Nibbu：把 Mac 刘海变成灵动岛、并可在其中回复 Claude Code 的应用） `added 2026-12-07`
 - [Carry](https://www.tolsai.com/tools/carry-ai-chat-backup-markdown) — Save every AI conversation as Markdown in a folder you own, then search and continue it anywhere. （[中文](https://www.tolsai.com/zh/tools/carry-ai-chat-backup-markdown)：把 ChatGPT、Claude、Gemini、Grok 的对话自动备份成本地 Markdown，可搜索、可续聊。） `added 2026-11-26`
 - [Cirkit](https://www.tolsai.com/tools/cirkit) — Schematic workspace for hardware teams: upload a schematic PDF to get BOM-aware parts, notes, live equations, trace maps and an AI that reads the page. （[中文](https://www.tolsai.com/zh/tools/cirkit)：面向硬件团队的原理图工作台：上传原理图 PDF，得到关联 BOM 的元件、批注、实时公式、走线图和能读懂图纸的 AI。） `added 2026-10-29`
 - [SkillScout](https://www.tolsai.com/tools/skillscout) — Ranks AI skills, plugins, MCP servers and apps by how you work—not by popularity—using a profile your AI writes. （[中文](https://www.tolsai.com/zh/tools/skillscout)：按「你怎么工作」而不是按热度，给 AI 技能、插件、MCP 与应用打分排序；画像由你的 AI 生成。） `added 2026-10-28`
@@ -796,6 +807,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Security
 
+- [CybeDefend](https://www.tolsai.com/tools/cybedefend) — CybeDefend: open-source app-security layer for coding agents （[中文](https://www.tolsai.com/zh/tools/cybedefend)：CybeDefend：面向编程智能体的开源应用安全与规则层） `added 2026-12-07`
 - [Infisical](https://www.tolsai.com/tools/infisical) — Infisical: an open-source platform for secrets, certificates, access and AI agents （[中文](https://www.tolsai.com/zh/tools/infisical)：Infisical：用于密钥、证书、访问控制和 AI 智能体的开源安全平台） `added 2026-12-05`
 - [Keynod](https://www.tolsai.com/tools/keynod) — Keynod: approve API keys for your AI agent with Touch ID, without showing the secret （[中文](https://www.tolsai.com/zh/tools/keynod)：Keynod：用 Touch ID 批准智能体使用 API 密钥，密钥不进入对话） `added 2026-12-04`
 - [keypaste](https://www.tolsai.com/tools/keypaste) — keypaste: a KeePass vault that asks you before an agent gets a field （[中文](https://www.tolsai.com/zh/tools/keypaste)：keypaste：基于自有 KeePass 文件、先询问再放行的密码库） `added 2026-12-03`
@@ -853,6 +865,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Speech-to-Text
 
+- [Wispr Flow](https://www.tolsai.com/tools/wispr-flow) — Wispr Flow: voice-to-text dictation that works in any app （[中文](https://www.tolsai.com/zh/tools/wispr-flow)：Wispr Flow：在任意应用中把口授转成清晰文字的语音输入工具） `added 2026-12-07`
 - [Keyvo](https://www.tolsai.com/tools/keyvo) — Keyvo: speak, then get cleaned-up text in place （[中文](https://www.tolsai.com/zh/tools/keyvo)：Keyvo：按住快捷键说话、在当前输入框打出清理后的文字） `added 2026-12-06`
 - [VoxFusion](https://www.tolsai.com/tools/voxfusion) — VoxFusion: free, open-source offline dictation for Mac and Windows （[中文](https://www.tolsai.com/zh/tools/voxfusion)：VoxFusion：免费开源的 Mac 与 Windows 本地听写） `added 2026-12-04`
 - [Lip Dictation](https://www.tolsai.com/tools/lip-dictation-silent-claude-code-lip-reading) — Silent dictation for Claude Code: mouth words at your webcam, local lip reading types them. （[中文](https://www.tolsai.com/zh/tools/lip-dictation-silent-claude-code-lip-reading)：对着摄像头默念，读唇模型把话打进 Claude Code。） `added 2026-11-27`
@@ -942,6 +955,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Video Editor
 
+- [Excalideo](https://www.tolsai.com/tools/excalideo) — Excalideo: free browser video editor for people and AI agents （[中文](https://www.tolsai.com/zh/tools/excalideo)：Excalideo：可在浏览器里使用、也可交给智能体剪辑的免费视频编辑器） `added 2026-12-07`
+- [OpenCreator](https://www.tolsai.com/tools/opencreator) — OpenCreator: open-source workspace for video translation and dubbing （[中文](https://www.tolsai.com/zh/tools/opencreator)：OpenCreator：开源的视频翻译、配音与字幕工作区） `added 2026-12-07`
 - [InClipp](https://www.tolsai.com/tools/inclipp) — InClipp: a Mac video editor Claude can help drive, free up to three minutes （[中文](https://www.tolsai.com/zh/tools/inclipp)：InClipp：可让 Claude 协助剪辑的免费 Mac 视频编辑器（最长 3 分钟）） `added 2026-12-04`
 - [Dark Studio](https://www.tolsai.com/tools/dark-studio) — Dark Studio: a Mac video editor that Claude or Codex can drive over MCP （[中文](https://www.tolsai.com/zh/tools/dark-studio)：Dark Studio：让 Claude 或 Codex 在 Mac 上剪视频的编辑器） `added 2026-12-04`
 - [Velorn](https://www.tolsai.com/tools/velorn-ai-video-editor-comfyui) — Velorn: an open-source AI video workstation for ComfyUI （[中文](https://www.tolsai.com/zh/tools/velorn-ai-video-editor-comfyui)：Velorn：面向 ComfyUI 创作者的开源 AI 视频工作站） `added 2026-12-02`
@@ -962,6 +977,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-06](daily/2026-12-06.md) �
 
 ## AI Video Generator
 
+- [Pictory](https://www.tolsai.com/tools/pictory) — Pictory: AI video agent that turns a script, URL or deck into a video （[中文](https://www.tolsai.com/zh/tools/pictory)：Pictory：可根据文字、链接或演示文稿生成并审阅视频的 AI 视频工具） `added 2026-12-07`
 - [TeaserKit](https://www.tolsai.com/tools/teaserkit-ai-launch-video-coding-agent) — Launch video maker for coding agents: Claude Code, Codex or Cursor directs a product film from your repo. （[中文](https://www.tolsai.com/zh/tools/teaserkit-ai-launch-video-coding-agent)：让编程 Agent 当导演做产品发布视频：Claude Code、Codex 或 Cursor 读你的代码库直接出片。） `added 2026-11-23`
 - [FreeVideo](https://www.tolsai.com/tools/freevideo-local-ai-video-comfyui) — Open-source local inference engine that runs MiniMax H3 video generation on consumer GPUs from 8 GB of VRAM. （[中文](https://www.tolsai.com/zh/tools/freevideo-local-ai-video-comfyui)：开源本地视频生成引擎：在消费级显卡上运行 MiniMax H3，最低 8GB 显存。） `added 2026-11-20`
 - [Pine Drama Studio](https://www.tolsai.com/tools/pine-drama-studio) — Open-source desktop studio for AI short dramas: agents turn a screenplay into characters, storyboards, shots and cuts you approve. （[中文](https://www.tolsai.com/zh/tools/pine-drama-studio)：开源的 AI 短剧桌面工作室：Agent 把剧本变成角色、分镜、镜头和成片，由你逐步审核。） `added 2026-11-17`
