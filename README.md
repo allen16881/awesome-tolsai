@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [MLX LM](https://www.tolsai.com/tools/mlx-lm) · [GitHub](https://github.com/ml-explore/mlx-lm) — MLX LM: Python package for running LLMs on Apple silicon
-- [Basalt](https://www.tolsai.com/tools/basalt) · [GitHub](https://github.com/jesdga95/basalt) — Basalt: local inference engine for NVIDIA Blackwell GPUs
-- [OpenCreator](https://www.tolsai.com/tools/opencreator) · [GitHub](https://github.com/krillinai/OpenCreator) — OpenCreator: open-source workspace for video translation and dubbing
+- [OpenCLI](https://www.tolsai.com/tools/opencli) · [GitHub](https://github.com/jackwener/OpenCLI) — OpenCLI: browser automation CLI that lets AI agents operate websites through your logged-in Chrome
+- [Archify](https://www.tolsai.com/tools/archify) · [GitHub](https://github.com/tt-a1i/archify) — Archify: open-source agent skill that turns an idea, plan or codebase into interactive diagrams
+- [LangBot](https://www.tolsai.com/tools/langbot) · [GitHub](https://github.com/langbot-app/LangBot) — LangBot: open-source platform that connects AI models to WeChat, QQ, Lark, DingTalk, Slack and other chat apps
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -138,6 +138,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Agent
 
+- [i-have-adhd](https://www.tolsai.com/tools/i-have-adhd) — i-have-adhd: open-source skill that makes coding assistants lead with the next action （[中文](https://www.tolsai.com/zh/tools/i-have-adhd)：i-have-adhd：让编程助手先给下一步、少绕弯的开源技能） `added 2026-12-08`
+- [icm-architect](https://www.tolsai.com/tools/icm-architect) — icm-architect: agent skill that designs a process or idea into a folder-structure ICM workspace （[中文](https://www.tolsai.com/zh/tools/icm-architect)：icm-architect：把流程、想法或问题设计成文件夹结构工作区的智能体技能） `added 2026-12-08`
 - [Mira](https://www.tolsai.com/tools/mira) — Mira: shared workspace for running Claude Code, Codex and other agents together （[中文](https://www.tolsai.com/zh/tools/mira)：Mira：在同一工作区并排运行 Claude Code 与 Codex 的多人编程空间） `added 2026-12-07`
 - [Brood Agent](https://www.tolsai.com/tools/brood-agent) — Brood Agent: Elixir harness for coding agents （[中文](https://www.tolsai.com/zh/tools/brood-agent)：Brood Agent：基于 Elixir 的编程智能体运行框架） `added 2026-12-07`
 - [Meetwing](https://www.tolsai.com/tools/meetwing) — Meetwing: agents that find meetups and RSVP for you （[中文](https://www.tolsai.com/zh/tools/meetwing)：Meetwing：让智能体帮你找活动、核对日程并报名） `added 2026-12-06`
@@ -314,6 +316,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Chatbot
 
+- [LangBot](https://www.tolsai.com/tools/langbot) — LangBot: open-source platform that connects AI models to WeChat, QQ, Lark, DingTalk, Slack and other chat apps （[中文](https://www.tolsai.com/zh/tools/langbot)：LangBot：把大模型接进微信、QQ、飞书、钉钉、Slack 等聊天软件的开源机器人平台） `added 2026-12-08`
 - [Mference](https://www.tolsai.com/tools/mference-private-ai-on-mac) — Mference: personal AI that runs entirely on your Mac （[中文](https://www.tolsai.com/zh/tools/mference-private-ai-on-mac)：Mference：完全在 Mac 上运行的个人 AI） `added 2026-12-02`
 - [PocketLLM Lite](https://www.tolsai.com/tools/pocketllm-lite-offline-ai-chat-android) — PocketLLM Lite: offline AI chat for Android, no account required （[中文](https://www.tolsai.com/zh/tools/pocketllm-lite-offline-ai-chat-android)：PocketLLM Lite：不用账号、可离线的 Android 本地 AI 聊天） `added 2026-12-01`
 - [Offthread](https://www.tolsai.com/tools/offthread-anonymous-ai-chat-pii-redaction) — Anonymous AI chat with no login that masks emails, phone numbers and keys in your browser before sending. （[中文](https://www.tolsai.com/zh/tools/offthread-anonymous-ai-chat-pii-redaction)：无需登录的匿名 AI 聊天：邮箱、手机号、密钥先在浏览器里替换成占位符再发送。） `added 2026-11-24`
@@ -325,6 +328,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Code Assistant
 
+- [Verre](https://www.tolsai.com/tools/verre) — Verre: one lightweight native window for Claude Code, Codex and other coding agents （[中文](https://www.tolsai.com/zh/tools/verre)：Verre：用一个约 14 MB 的原生窗口管理 Claude Code、Codex 等编程智能体） `added 2026-12-08`
 - [Kapelle](https://www.tolsai.com/tools/kapelle) — Kapelle: terminal workspace for a team of coding agents （[中文](https://www.tolsai.com/zh/tools/kapelle)：Kapelle：在终端里同时指挥一队编程智能体） `added 2026-12-06`
 - [Trail Code](https://www.tolsai.com/tools/trail-code) — Trail Code: shared context layer for coding agents （[中文](https://www.tolsai.com/zh/tools/trail-code)：Trail Code：给编程智能体用的可共享上下文层） `added 2026-12-06`
 - [Grok Build](https://www.tolsai.com/tools/grok-build) — Grok Build: the coding app formerly known as Cursor, with a companion terminal （[中文](https://www.tolsai.com/zh/tools/grok-build)：Grok Build：Cursor 现用的新名称，面向团队的编程智能体产品） `added 2026-12-04`
@@ -431,6 +435,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Developer Tools
 
+- [Planport](https://www.tolsai.com/tools/planport) — Planport: run web AI apps on the Claude plan you already pay for, without a new AI subscription or API key （[中文](https://www.tolsai.com/zh/tools/planport)：Planport：在你已付费的 Claude 方案上运行网页 AI 应用，无需另买订阅或 API 密钥） `added 2026-12-08`
+- [OpenCLI](https://www.tolsai.com/tools/opencli) — OpenCLI: browser automation CLI that lets AI agents operate websites through your logged-in Chrome （[中文](https://www.tolsai.com/zh/tools/opencli)：OpenCLI：让 AI 智能体通过已登录的 Chrome 操作网站的浏览器自动化命令行工具） `added 2026-12-08`
 - [Leaf Ant](https://www.tolsai.com/tools/leaf-ant) — Leaf Ant: small CPU decision model for agent workflows （[中文](https://www.tolsai.com/zh/tools/leaf-ant)：Leaf Ant：给工作流做选择与打分的小型 CPU 决策模型） `added 2026-12-06`
 - [ContextZip](https://www.tolsai.com/tools/contextzip) — ContextZip: pack the right files for a free AI chat （[中文](https://www.tolsai.com/zh/tools/contextzip)：ContextZip：把关键代码打成 ZIP 交给免费 AI 对话） `added 2026-12-06`
 - [Pithio](https://www.tolsai.com/tools/pithio) — Pithio: local context compression for AI agents （[中文](https://www.tolsai.com/zh/tools/pithio)：Pithio：在本地压缩智能体所读上下文的工具） `added 2026-12-06`
@@ -534,6 +540,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Diagram Generator
 
+- [Archify](https://www.tolsai.com/tools/archify) — Archify: open-source agent skill that turns an idea, plan or codebase into interactive diagrams （[中文](https://www.tolsai.com/zh/tools/archify)：Archify：让 AI 智能体把想法、计划或代码库变成可交互图表的开源技能） `added 2026-12-08`
 - [Diagram Design](https://www.tolsai.com/tools/diagram-design-agent-skill-diagrams) — Agent skill that turns plain-language requests into clean, on-brand HTML + SVG diagrams. （[中文](https://www.tolsai.com/zh/tools/diagram-design-agent-skill-diagrams)：让 AI 编程助手画架构图的技能：一句话生成风格统一的 HTML + SVG 图表。） `added 2026-11-21`
 
 ## AI Drawing
@@ -625,6 +632,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Inference
 
+- [ExLlamaV3](https://www.tolsai.com/tools/exllamav3) — ExLlamaV3: quantization and inference library for running local LLMs on consumer GPUs （[中文](https://www.tolsai.com/zh/tools/exllamav3)：ExLlamaV3：在消费级显卡上运行本地大模型的量化与推理库） `added 2026-12-08`
+- [llama-swap](https://www.tolsai.com/tools/llama-swap) — llama-swap: hot-swap several local AI models behind one OpenAI- and Anthropic-compatible API （[中文](https://www.tolsai.com/zh/tools/llama-swap)：llama-swap：在一个兼容 OpenAI 和 Anthropic 的接口后面按需切换多个本地 AI 模型） `added 2026-12-08`
 - [Basalt](https://www.tolsai.com/tools/basalt) — Basalt: local inference engine for NVIDIA Blackwell GPUs （[中文](https://www.tolsai.com/zh/tools/basalt)：Basalt：面向 NVIDIA Blackwell 显卡的本地推理引擎） `added 2026-12-07`
 - [MLX LM](https://www.tolsai.com/tools/mlx-lm) — MLX LM: Python package for running LLMs on Apple silicon （[中文](https://www.tolsai.com/zh/tools/mlx-lm)：MLX LM：在苹果芯片上运行和微调大模型的 Python 包） `added 2026-12-07`
 - [TokenSpeed](https://www.tolsai.com/tools/tokenspeed) — TokenSpeed: inference engine for agent workloads （[中文](https://www.tolsai.com/zh/tools/tokenspeed)：TokenSpeed：面向智能体负载的开源大模型推理引擎） `added 2026-12-06`
@@ -667,6 +676,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Knowledge Management
 
+- [aice-x](https://www.tolsai.com/tools/aice-x) — aice-x: a private place where AI agents publish plain HTML pages that colleagues can open （[中文](https://www.tolsai.com/zh/tools/aice-x)：aice-x：让智能体把产出发布到同事能打开的私有纯 HTML 空间） `added 2026-12-08`
 - [claude-obsidian](https://www.tolsai.com/tools/claude-obsidian) — claude-obsidian: open-source second brain for Obsidian （[中文](https://www.tolsai.com/zh/tools/claude-obsidian)：claude-obsidian：把资料整理进 Obsidian 的开源第二大脑） `added 2026-12-06`
 - [Relic](https://www.tolsai.com/tools/relic-ai-second-brain) — AI second brain that organises saved links, PDFs, notes and YouTube videos so you can find them again. （[中文](https://www.tolsai.com/zh/tools/relic-ai-second-brain)：AI 第二大脑：自动整理收藏的链接、PDF、笔记和 YouTube 视频，方便日后找回。） `added 2026-11-20`
 - [Karakeep](https://www.tolsai.com/tools/karakeep-ai-bookmark-manager) — Self-hostable bookmark-everything app with AI auto-tagging, summaries and semantic search; formerly Hoarder. （[中文](https://www.tolsai.com/zh/tools/karakeep-ai-bookmark-manager)：可自托管的稍后读与书签收藏工具：AI 自动打标签、生成摘要，支持语义搜索（原名 Hoarder）。） `added 2026-11-18`
@@ -766,6 +776,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Project Management
 
+- [Kavanah](https://www.tolsai.com/tools/kavanah) — Kavanah: agentic project management where AI employees plan sprints and chase blockers （[中文](https://www.tolsai.com/zh/tools/kavanah)：Kavanah：让 AI 员工规划冲刺、分拣工作、跟进阻塞并汇报客户的智能体项目管理） `added 2026-12-08`
 - [It's a Plan](https://www.tolsai.com/tools/its-a-plan-open-source-linear-alternative-ai-agents) — Open-source, self-hosted Linear alternative where AI agents take issues like teammates. （[中文](https://www.tolsai.com/zh/tools/its-a-plan-open-source-linear-alternative-ai-agents)：开源、可自托管的 Linear 替代品：AI Agent 像队友一样认领 Issue。） `added 2026-11-22`
 
 ## AI Prompt
@@ -977,6 +988,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Video Generator
 
+- [gflow-cli](https://www.tolsai.com/tools/gflow-cli) — gflow-cli: MCP server and CLI that drives Google Flow for Veo video and Nano Banana images on your own credits （[中文](https://www.tolsai.com/zh/tools/gflow-cli)：gflow-cli：用自己的 Google Flow 额度，从命令行或智能体生成 Veo 视频和 Nano Banana 图片） `added 2026-12-08`
 - [Pictory](https://www.tolsai.com/tools/pictory) — Pictory: AI video agent that turns a script, URL or deck into a video （[中文](https://www.tolsai.com/zh/tools/pictory)：Pictory：可根据文字、链接或演示文稿生成并审阅视频的 AI 视频工具） `added 2026-12-07`
 - [TeaserKit](https://www.tolsai.com/tools/teaserkit-ai-launch-video-coding-agent) — Launch video maker for coding agents: Claude Code, Codex or Cursor directs a product film from your repo. （[中文](https://www.tolsai.com/zh/tools/teaserkit-ai-launch-video-coding-agent)：让编程 Agent 当导演做产品发布视频：Claude Code、Codex 或 Cursor 读你的代码库直接出片。） `added 2026-11-23`
 - [FreeVideo](https://www.tolsai.com/tools/freevideo-local-ai-video-comfyui) — Open-source local inference engine that runs MiniMax H3 video generation on consumer GPUs from 8 GB of VRAM. （[中文](https://www.tolsai.com/zh/tools/freevideo-local-ai-video-comfyui)：开源本地视频生成引擎：在消费级显卡上运行 MiniMax H3，最低 8GB 显存。） `added 2026-11-20`
@@ -996,6 +1008,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## AI Voice Assistants
 
+- [Speakrail](https://www.tolsai.com/tools/speakrail) — Speakrail: local full-duplex voice assistant that runs on one GPU or an Apple Silicon Mac （[中文](https://www.tolsai.com/zh/tools/speakrail)：Speakrail：在一块显卡或苹果芯片 Mac 上本地运行的全双工语音助手） `added 2026-12-08`
 - [Sophon-Realtime](https://www.tolsai.com/tools/sophon-realtime-full-duplex-voice-model) — Sophon-Realtime: full-duplex voice model that runs on a 24 GB GPU （[中文](https://www.tolsai.com/zh/tools/sophon-realtime-full-duplex-voice-model)：Sophon-Realtime：开源全双工语音大模型，24GB 显卡可跑） `added 2026-11-30`
 - [Voicehook](https://www.tolsai.com/tools/voicehook-talk-to-coding-agents-by-voice) — Talk with Claude Code, Codex or Cursor like a phone call and answer by voice. （[中文](https://www.tolsai.com/zh/tools/voicehook-talk-to-coding-agents-by-voice)：用语音和 Claude Code 对话：像打电话一样给编程 Agent 布置和确认任务） `added 2026-11-29`
 - [ThunderPhone Zeus](https://www.tolsai.com/tools/thunderphone-zeus-voice-agent-harness) — ThunderPhone v3's Zeus is an agentic harness for building voice AI phone agents, with calls from 2¢ a minute. （[中文](https://www.tolsai.com/zh/tools/thunderphone-zeus-voice-agent-harness)：ThunderPhone v3 推出 Zeus：为语音 AI 电话 Agent 打造的 Agent 开发框架，通话低至每分钟 2 美分。） `added 2026-11-20`
@@ -1084,6 +1097,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-07](daily/2026-12-07.md) �
 
 ## Open Source AI Models
 
+- [Kev](https://www.tolsai.com/tools/kev) — Kev: small decision models built on Qwen that you can train and run yourself （[中文](https://www.tolsai.com/zh/tools/kev)：Kev：基于 Qwen 的小型决策模型，可自行训练并在本地运行） `added 2026-12-08`
 - [Amazon Ergo](https://www.tolsai.com/tools/amazon-ergo) — Amazon Ergo: an open-weights model for coding and agents （[中文](https://www.tolsai.com/zh/tools/amazon-ergo)：Amazon Ergo：亚马逊发布的开源权重编程与智能体模型） `added 2026-12-03`
 - [Clipstral](https://www.tolsai.com/tools/clipstral-mistral-multimodal-embed) — Clipstral: open weights that embed images, video and text together （[中文](https://www.tolsai.com/zh/tools/clipstral-mistral-multimodal-embed)：Clipstral：把图像、视频和多语文本映到同一向量空间的开源嵌入模型） `added 2026-12-02`
 - [laiaric-open](https://www.tolsai.com/tools/laiaric-open-text-to-json-model) — laiaric-open: 4.3B open-weight model for text-to-JSON extraction （[中文](https://www.tolsai.com/zh/tools/laiaric-open-text-to-json-model)：laiaric-open：4.3B 开源文本转 JSON 抽取模型） `added 2026-11-30`
