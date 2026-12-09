@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [OpenCLI](https://www.tolsai.com/tools/opencli) · [GitHub](https://github.com/jackwener/OpenCLI) — OpenCLI: browser automation CLI that lets AI agents operate websites through your logged-in Chrome
-- [Archify](https://www.tolsai.com/tools/archify) · [GitHub](https://github.com/tt-a1i/archify) — Archify: open-source agent skill that turns an idea, plan or codebase into interactive diagrams
-- [LangBot](https://www.tolsai.com/tools/langbot) · [GitHub](https://github.com/langbot-app/LangBot) — LangBot: open-source platform that connects AI models to WeChat, QQ, Lark, DingTalk, Slack and other chat apps
+- [Unlimited-SVG](https://www.tolsai.com/tools/unlimited-svg) · [GitHub](https://github.com/baidu/Unlimited-SVG) — Turn a raster image into editable SVG vector artwork with Baidu’s image-to-SVG model.
+- [PiChamber](https://www.tolsai.com/tools/pichamber) · [GitHub](https://github.com/RyderAsKing/PiChamber) — Manage Pi coding-agent sessions on a desktop and reconnect to the same host from a browser or phone.
+- [Freehand](https://www.tolsai.com/tools/microsoft-freehand) · [GitHub](https://github.com/microsoft/FreeHand) — Freehand: Microsoft's open-source agent harness that gives the model one bash tool and leaves the decisions to the model
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -138,6 +138,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) �
 
 ## AI Agent
 
+- [Amp](https://www.tolsai.com/tools/amp-coding-agent) — Work on a Git project with a coding agent in a remote Orb, then review the result from your browser, phone or terminal. （[中文](https://www.tolsai.com/zh/tools/amp-coding-agent)：让编程代理在独立的远程环境 Orb 中处理 Git 项目，再从浏览器、手机或终端查看进展。） `added 2026-12-09`
 - [i-have-adhd](https://www.tolsai.com/tools/i-have-adhd) — i-have-adhd: open-source skill that makes coding assistants lead with the next action （[中文](https://www.tolsai.com/zh/tools/i-have-adhd)：i-have-adhd：让编程助手先给下一步、少绕弯的开源技能） `added 2026-12-08`
 - [icm-architect](https://www.tolsai.com/tools/icm-architect) — icm-architect: agent skill that designs a process or idea into a folder-structure ICM workspace （[中文](https://www.tolsai.com/zh/tools/icm-architect)：icm-architect：把流程、想法或问题设计成文件夹结构工作区的智能体技能） `added 2026-12-08`
 - [Mira](https://www.tolsai.com/tools/mira) — Mira: shared workspace for running Claude Code, Codex and other agents together （[中文](https://www.tolsai.com/zh/tools/mira)：Mira：在同一工作区并排运行 Claude Code 与 Codex 的多人编程空间） `added 2026-12-07`
@@ -328,6 +329,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) �
 
 ## AI Code Assistant
 
+- [Freehand](https://www.tolsai.com/tools/microsoft-freehand) — Freehand: Microsoft's open-source agent harness that gives the model one bash tool and leaves the decisions to the model （[中文](https://www.tolsai.com/zh/tools/microsoft-freehand)：Freehand：微软开源的编程智能体运行框架，只给模型一个 bash 工具，把决策留给模型） `added 2026-12-09`
+- [PiChamber](https://www.tolsai.com/tools/pichamber) — Manage Pi coding-agent sessions on a desktop and reconnect to the same host from a browser or phone. （[中文](https://www.tolsai.com/zh/tools/pichamber)：在桌面集中处理 Pi 编程会话，也可从浏览器或受信任的手机接回同一主机。） `added 2026-12-09`
 - [Verre](https://www.tolsai.com/tools/verre) — Verre: one lightweight native window for Claude Code, Codex and other coding agents （[中文](https://www.tolsai.com/zh/tools/verre)：Verre：用一个约 14 MB 的原生窗口管理 Claude Code、Codex 等编程智能体） `added 2026-12-08`
 - [Kapelle](https://www.tolsai.com/tools/kapelle) — Kapelle: terminal workspace for a team of coding agents （[中文](https://www.tolsai.com/zh/tools/kapelle)：Kapelle：在终端里同时指挥一队编程智能体） `added 2026-12-06`
 - [Trail Code](https://www.tolsai.com/tools/trail-code) — Trail Code: shared context layer for coding agents （[中文](https://www.tolsai.com/zh/tools/trail-code)：Trail Code：给编程智能体用的可共享上下文层） `added 2026-12-06`
@@ -418,6 +421,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) �
 
 ## AI Design Assistant
 
+- [Unlimited-SVG](https://www.tolsai.com/tools/unlimited-svg) — Turn a raster image into editable SVG vector artwork with Baidu’s image-to-SVG model. （[中文](https://www.tolsai.com/zh/tools/unlimited-svg)：把位图转换成可编辑的 SVG 矢量图。） `added 2026-12-09`
 - [siliXon](https://www.tolsai.com/tools/silixon) — siliXon: design a circuit board in plain English, from ChatGPT or Claude （[中文](https://www.tolsai.com/zh/tools/silixon)：siliXon：用自然语言设计电路板，可在 ChatGPT 或 Claude 中使用） `added 2026-12-04`
 - [CadYam](https://www.tolsai.com/tools/codeyam-cadyam-describe-to-design-ai) — Desktop app for designing homes, gardens, furniture and 3D prints by describing them to your AI agent. （[中文](https://www.tolsai.com/zh/tools/codeyam-cadyam-describe-to-design-ai)：用对话描述来设计：把房子、花园、家具、3D 打印件说给 AI，得到精确图纸。） `added 2026-11-24`
 - [Antidraw](https://www.tolsai.com/tools/antidraw-ai-prototyping-canvas) — Open-source design canvas for coding agents where every frame is real React code from the component libraries you already use. （[中文](https://www.tolsai.com/zh/tools/antidraw-ai-prototyping-canvas)：开源的编程 Agent 设计画布：每个画框都是基于你现有组件库的真实 React 代码。） `added 2026-11-08`
@@ -435,6 +439,11 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) �
 
 ## AI Developer Tools
 
+- [Cactus](https://www.tolsai.com/tools/cactus-compute) — Cactus: one Python package to run small text, speech and vision models locally, with tool calling and structured extraction （[中文](https://www.tolsai.com/zh/tools/cactus-compute)：Cactus：用一个 Python 包在本地运行文本、语音和视觉小模型，支持工具调用和结构化抽取） `added 2026-12-09`
+- [Cruise](https://www.tolsai.com/tools/hot-sources-cruise-2d46bc5f75df) — Self-hosted AI agents that take a task from ticket to reviewed pull request with human approval at each phase. （[中文](https://www.tolsai.com/zh/tools/hot-sources-cruise-2d46bc5f75df)：可自托管的AI代理，将任务从工单推进到经审查的拉取请求，每个阶段由人审批。） `added 2026-12-09`
+- [canada-vigilance-mcp](https://www.tolsai.com/tools/hot-sources-canada-vigilance-mcp-7ff402d5e82d) — An MCP server giving AI agents report counts and trends from Health Canada's Canada Vigilance adverse reaction database. （[中文](https://www.tolsai.com/zh/tools/hot-sources-canada-vigilance-mcp-7ff402d5e82d)：一个 MCP 服务器，为 AI 代理提供加拿大卫生部药品不良反应数据库的报告计数与趋势查询。） `added 2026-12-09`
+- [specKitten](https://www.tolsai.com/tools/hot-sources-speckitten-a44b9295af77) — An unofficial Proton Lumo desktop edition for Linux with a sandboxed developer toolbox. （[中文](https://www.tolsai.com/zh/tools/hot-sources-speckitten-a44b9295af77)：面向 Linux 的非官方 Proton Lumo 桌面版，内置沙箱化开发工具箱。） `added 2026-12-09`
+- [LazyBooks](https://www.tolsai.com/tools/hot-sources-lazybooks-c9e8dea98fa6) — AI bookkeeping software that imports bank transactions, suggests categories, and connects to AI apps. （[中文](https://www.tolsai.com/zh/tools/hot-sources-lazybooks-c9e8dea98fa6)：LazyBooks 是一款 AI 记账软件，可导入银行交易、自动建议分类，并能连接 Claude、ChatGPT 等 AI 工具。） `added 2026-12-09`
 - [Planport](https://www.tolsai.com/tools/planport) — Planport: run web AI apps on the Claude plan you already pay for, without a new AI subscription or API key （[中文](https://www.tolsai.com/zh/tools/planport)：Planport：在你已付费的 Claude 方案上运行网页 AI 应用，无需另买订阅或 API 密钥） `added 2026-12-08`
 - [OpenCLI](https://www.tolsai.com/tools/opencli) — OpenCLI: browser automation CLI that lets AI agents operate websites through your logged-in Chrome （[中文](https://www.tolsai.com/zh/tools/opencli)：OpenCLI：让 AI 智能体通过已登录的 Chrome 操作网站的浏览器自动化命令行工具） `added 2026-12-08`
 - [Leaf Ant](https://www.tolsai.com/tools/leaf-ant) — Leaf Ant: small CPU decision model for agent workflows （[中文](https://www.tolsai.com/zh/tools/leaf-ant)：Leaf Ant：给工作流做选择与打分的小型 CPU 决策模型） `added 2026-12-06`
@@ -586,6 +595,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) �
 
 ## AI Game Generator
 
+- [OpenGame](https://www.tolsai.com/tools/opengame) — OpenGame: open-source game agent that turns Claude Code, Codex and other local coding agents into a studio for 3D and mini-games （[中文](https://www.tolsai.com/zh/tools/opengame)：OpenGame：开源游戏智能体，把 Claude Code、Codex 等本地编程智能体变成制作 3D 和迷你游戏的游戏工作室） `added 2026-12-09`
 - [OhMyGame](https://www.tolsai.com/tools/ohmygame) — Open-source AI game studio: describe a game and an agent designs it, makes assets, builds, playtests and publishes it. （[中文](https://www.tolsai.com/zh/tools/ohmygame)：开源 AI 游戏工作室：描述你的游戏，Agent 负责设计、做素材、写代码、试玩并发布。） `added 2026-11-11`
 - [Agent Sprite Forge](https://www.tolsai.com/tools/agent-sprite-forge) — Agent skills for Claude Code, Codex and Grok that turn one approved still into a game-ready set of animated 2D sprites and maps. （[中文](https://www.tolsai.com/zh/tools/agent-sprite-forge)：给 Claude Code、Codex、Grok 用的智能体技能：把一张确认过的角色图变成可直接进游戏的 2D 动画精灵和地图。） `added 2026-11-01`
 - [Claude Code Game Studios](https://www.tolsai.com/tools/claude-code-game-studios) — Open-source template that turns a Claude Code session into a structured game studio with 49 specialized agents and 70+ skills. （[中文](https://www.tolsai.com/zh/tools/claude-code-game-studios)：开源模板：把一个 Claude Code 会话变成有组织的游戏工作室，包含 49 个专职智能体和 70 多个技能。） `added 2026-10-30`
@@ -628,6 +638,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) �
 
 ## AI Image Upscaler
 
+- [Kandinsky ImageSR 2.0](https://www.tolsai.com/tools/kandinsky-imagesr-2) — Upscale still images with a single diffusion step using Kandinsky ImageSR 2.0. （[中文](https://www.tolsai.com/zh/tools/kandinsky-imagesr-2)：用单步扩散模型放大静态图片，可在浏览器中试用。） `added 2026-12-09`
 - [Upscayl](https://www.tolsai.com/tools/upscayl) — Free, open-source AI image upscaler for Linux, macOS and Windows that enlarges and sharpens low-resolution images on your own GPU. （[中文](https://www.tolsai.com/zh/tools/upscayl)：免费开源的 AI 图片放大工具，支持 Linux、macOS、Windows，在本机显卡上把低清图片放大并增强细节。） `added 2026-10-29`
 
 ## AI Inference
@@ -766,6 +777,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) �
 
 ## AI Productivity Tools
 
+- [minimail](https://www.tolsai.com/tools/minimail) — Manage Gmail accounts locally and use Claude to summarize messages and draft replies. （[中文](https://www.tolsai.com/zh/tools/minimail)：在本机管理多个 Gmail 收件箱，借助 Claude 摘要邮件和起草回复。） `added 2026-12-09`
 - [NotchOne](https://www.tolsai.com/tools/notchone) — NotchOne: Mac notch app for Claude Code, Codex and other coding agents （[中文](https://www.tolsai.com/zh/tools/notchone)：NotchOne：把 Claude Code 与 Codex 等会话放到 Mac 刘海中的应用） `added 2026-12-07`
 - [Human Required](https://www.tolsai.com/tools/human-required) — Human Required: Mac focus app that blocks distractions when a coding agent is idle （[中文](https://www.tolsai.com/zh/tools/human-required)：Human Required：编程智能体空闲时自动屏蔽干扰的 Mac 专注应用） `added 2026-12-07`
 - [Nibbu](https://www.tolsai.com/tools/nibbu) — Nibbu: Dynamic Island for the Mac notch, including Claude Code （[中文](https://www.tolsai.com/zh/tools/nibbu)：Nibbu：把 Mac 刘海变成灵动岛、并可在其中回复 Claude Code 的应用） `added 2026-12-07`
@@ -912,6 +924,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-08](daily/2026-12-08.md) �
 
 ## AI Testing
 
+- [Agnost AI](https://www.tolsai.com/tools/agnost-ai) — Trace AI-agent runs and turn recorded conversations into regression evaluations. （[中文](https://www.tolsai.com/zh/tools/agnost-ai)：收集 AI 代理的运行记录，把真实对话转为可重复运行的回归评测。） `added 2026-12-09`
+- [Harness Leaderboard](https://www.tolsai.com/tools/harness-leaderboard) — Compare coding-agent harnesses under the same model and reasoning settings. （[中文](https://www.tolsai.com/zh/tools/harness-leaderboard)：在模型和推理设置相同的条件下，比较不同编程代理运行框架的表现。） `added 2026-12-09`
 - [Phanera](https://www.tolsai.com/tools/phanera-ai-usability-testing) — Phanera: AI usability testing with synthetic user personas （[中文](https://www.tolsai.com/zh/tools/phanera-ai-usability-testing)：Phanera：用 AI 人物角色在真实浏览器里做可用性测试） `added 2026-12-03`
 - [RELAI](https://www.tolsai.com/tools/relai-agent-eval-loop) — RELAI: an open-source plugin that improves agents with evals （[中文](https://www.tolsai.com/zh/tools/relai-agent-eval-loop)：RELAI：用评测驱动改进编程 Agent 的开源插件） `added 2026-12-02`
 - [Rystic](https://www.tolsai.com/tools/rystic-api-simulators-for-agents) — Rystic: local API simulators for training and testing agents （[中文](https://www.tolsai.com/zh/tools/rystic-api-simulators-for-agents)：Rystic：在本地模拟 Slack、GitHub、Stripe 等 API，用来训练和测试 Agent） `added 2026-12-01`
