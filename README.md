@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Unlimited-SVG](https://www.tolsai.com/tools/unlimited-svg) · [GitHub](https://github.com/baidu/Unlimited-SVG) — Turn a raster image into editable SVG vector artwork with Baidu’s image-to-SVG model.
-- [PiChamber](https://www.tolsai.com/tools/pichamber) · [GitHub](https://github.com/RyderAsKing/PiChamber) — Manage Pi coding-agent sessions on a desktop and reconnect to the same host from a browser or phone.
-- [Freehand](https://www.tolsai.com/tools/microsoft-freehand) · [GitHub](https://github.com/microsoft/FreeHand) — Freehand: Microsoft's open-source agent harness that gives the model one bash tool and leaves the decisions to the model
+- [CodexHost](https://www.tolsai.com/tools/codexhost) · [GitHub](https://github.com/BytePioneer-AI/codex-host) — CodexHost: open-source multi-agent coding interface that brings Codex, Claude Code and 20+ coding agents into one place
+- [Monid](https://www.tolsai.com/tools/monid) · [GitHub](https://github.com/monid-ai/monid) — Monid: OpenRouter for agent tools, one base URL and one key to reach 2,000+ tools across 72+ providers
+- [Dossier](https://www.tolsai.com/tools/dossier-self-hosted-job-search) · [GitHub](https://github.com/AienTech/dossier) — Dossier: self-hosted job search and resume builder that writes a tailored resume and cover letter for every job from one profile
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-10](daily/2026-12-10.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -86,6 +86,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) �
 - [AI Reader](#ai-reader)
 - [AI Research Papers](#ai-research-papers)
 - [AI Research Tool](#ai-research-tool)
+- [AI Resume Builder](#ai-resume-builder)
 - [AI Sales](#ai-sales)
 - [AI Search Engine](#ai-search-engine)
 - [AI Security](#ai-security)
@@ -138,6 +139,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) �
 
 ## AI Agent
 
+- [Plasmite](https://www.tolsai.com/tools/plasmite) — Plasmite: open-source interprocess communication that connects programs, people and agents through disk-backed JSON message pools （[中文](https://www.tolsai.com/zh/tools/plasmite)：Plasmite：用保存在磁盘上的 JSON 消息池连接程序、人和智能体的开源进程间通信工具） `added 2026-12-10`
+- [Partite Mesh](https://www.tolsai.com/tools/partite-mesh) — Partite Mesh: open-source managed agent platform that embeds graphs of small agents in your application, hosted or self-hosted （[中文](https://www.tolsai.com/zh/tools/partite-mesh)：Partite Mesh：用小型智能体组成的图把智能体能力嵌入应用的开源托管智能体平台，可自托管） `added 2026-12-10`
+- [shmem](https://www.tolsai.com/tools/shmem) — shmem: local-first long-term memory that saves every coding-agent session and answers questions about past work with citations （[中文](https://www.tolsai.com/zh/tools/shmem)：shmem：为你和编程智能体保存每次会话的本地优先长期记忆，回答过去的问题时附上原始出处） `added 2026-12-10`
+- [Monid](https://www.tolsai.com/tools/monid) — Monid: OpenRouter for agent tools, one base URL and one key to reach 2,000+ tools across 72+ providers （[中文](https://www.tolsai.com/zh/tools/monid)：Monid：面向智能体工具的 OpenRouter，一个地址、一个密钥接入 72 多家服务商的 2000 多个工具） `added 2026-12-10`
 - [Amp](https://www.tolsai.com/tools/amp-coding-agent) — Work on a Git project with a coding agent in a remote Orb, then review the result from your browser, phone or terminal. （[中文](https://www.tolsai.com/zh/tools/amp-coding-agent)：让编程代理在独立的远程环境 Orb 中处理 Git 项目，再从浏览器、手机或终端查看进展。） `added 2026-12-09`
 - [i-have-adhd](https://www.tolsai.com/tools/i-have-adhd) — i-have-adhd: open-source skill that makes coding assistants lead with the next action （[中文](https://www.tolsai.com/zh/tools/i-have-adhd)：i-have-adhd：让编程助手先给下一步、少绕弯的开源技能） `added 2026-12-08`
 - [icm-architect](https://www.tolsai.com/tools/icm-architect) — icm-architect: agent skill that designs a process or idea into a folder-structure ICM workspace （[中文](https://www.tolsai.com/zh/tools/icm-architect)：icm-architect：把流程、想法或问题设计成文件夹结构工作区的智能体技能） `added 2026-12-08`
@@ -439,6 +444,12 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) �
 
 ## AI Developer Tools
 
+- [CodexHost](https://www.tolsai.com/tools/codexhost) — CodexHost: open-source multi-agent coding interface that brings Codex, Claude Code and 20+ coding agents into one place （[中文](https://www.tolsai.com/zh/tools/codexhost)：CodexHost：把 Codex、Claude Code 等 20 多个编程智能体放进同一个界面的开源多 Agent 协作工具） `added 2026-12-10`
+- [Opaline](https://www.tolsai.com/tools/hot-sources-opaline-39bdf4f83c37) — Local-first macOS and Linux desktop app that analyzes coding-agent sessions and exposes a built-in MCP. （[中文](https://www.tolsai.com/zh/tools/hot-sources-opaline-39bdf4f83c37)：Opaline 是一款本地优先的 macOS 与 Linux 桌面应用，用于分析编码代理会话并内置 MCP。） `added 2026-12-10`
+- [Cohere Transcribe 2](https://www.tolsai.com/tools/hot-sources-cohere-transcribe-2-05e24d2421a8) — Open-weight 2B speech recognition model for 14 languages with word timestamps and forced alignment. （[中文](https://www.tolsai.com/zh/tools/hot-sources-cohere-transcribe-2-05e24d2421a8)：开源 2B 参数语音识别模型，支持 14 种语言、词级时间戳与强制对齐。） `added 2026-12-10`
+- [@mcp-b/global](https://www.tolsai.com/tools/hot-sources-mcp-b-global-dc159b707eee) — npm packages bridging the Web Model Context API to a full MCP server for browser tools. （[中文](https://www.tolsai.com/zh/tools/hot-sources-mcp-b-global-dc159b707eee)：将 Web Model Context API 桥接为完整 MCP 服务器的 npm 包集合。） `added 2026-12-10`
+- [MiniMax-H3-Image](https://www.tolsai.com/tools/hot-sources-minimax-h3-image-7247e4654869) — Open image generation and editing model with API, app, and local deployment support. （[中文](https://www.tolsai.com/zh/tools/hot-sources-minimax-h3-image-7247e4654869)：MiniMax-H3-Image 是统一文生图与多图编辑的开源图像模型，支持 API、应用和本地部署。） `added 2026-12-10`
+- [Sparkiz](https://www.tolsai.com/tools/hot-sources-sparkiz-a2b8e692b536) — Sparkiz turns a business link into finished AI video and image ads with actors, voices and captions. （[中文](https://www.tolsai.com/zh/tools/hot-sources-sparkiz-a2b8e692b536)：Sparkiz 可将业务链接自动生成带 AI 演员、配音和字幕的成品视频或图片广告。） `added 2026-12-10`
 - [Cactus](https://www.tolsai.com/tools/cactus-compute) — Cactus: one Python package to run small text, speech and vision models locally, with tool calling and structured extraction （[中文](https://www.tolsai.com/zh/tools/cactus-compute)：Cactus：用一个 Python 包在本地运行文本、语音和视觉小模型，支持工具调用和结构化抽取） `added 2026-12-09`
 - [Cruise](https://www.tolsai.com/tools/hot-sources-cruise-2d46bc5f75df) — Self-hosted AI agents that take a task from ticket to reviewed pull request with human approval at each phase. （[中文](https://www.tolsai.com/zh/tools/hot-sources-cruise-2d46bc5f75df)：可自托管的AI代理，将任务从工单推进到经审查的拉取请求，每个阶段由人审批。） `added 2026-12-09`
 - [canada-vigilance-mcp](https://www.tolsai.com/tools/hot-sources-canada-vigilance-mcp-7ff402d5e82d) — An MCP server giving AI agents report counts and trends from Health Canada's Canada Vigilance adverse reaction database. （[中文](https://www.tolsai.com/zh/tools/hot-sources-canada-vigilance-mcp-7ff402d5e82d)：一个 MCP 服务器，为 AI 代理提供加拿大卫生部药品不良反应数据库的报告计数与趋势查询。） `added 2026-12-09`
@@ -549,6 +560,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) �
 
 ## AI Diagram Generator
 
+- [Celesketch](https://www.tolsai.com/tools/celesketch) — Celesketch: free Boot.dev web tool that lets your coding agent build a 3D map of a codebase's architecture （[中文](https://www.tolsai.com/zh/tools/celesketch)：Celesketch：Boot.dev 的免费网页工具，让编程智能体用 3D 地图画出代码库的架构和系统设计） `added 2026-12-10`
 - [Archify](https://www.tolsai.com/tools/archify) — Archify: open-source agent skill that turns an idea, plan or codebase into interactive diagrams （[中文](https://www.tolsai.com/zh/tools/archify)：Archify：让 AI 智能体把想法、计划或代码库变成可交互图表的开源技能） `added 2026-12-08`
 - [Diagram Design](https://www.tolsai.com/tools/diagram-design-agent-skill-diagrams) — Agent skill that turns plain-language requests into clean, on-brand HTML + SVG diagrams. （[中文](https://www.tolsai.com/zh/tools/diagram-design-agent-skill-diagrams)：让 AI 编程助手画架构图的技能：一句话生成风格统一的 HTML + SVG 图表。） `added 2026-11-21`
 
@@ -673,6 +685,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) �
 
 ## AI Knowledge Base
 
+- [OpenIntelligence](https://www.tolsai.com/tools/openintelligence) — OpenIntelligence: on-device document Q&A for iPhone, iPad and Mac that cites the source page of every answer （[中文](https://www.tolsai.com/zh/tools/openintelligence)：OpenIntelligence：在 iPhone、iPad 和 Mac 本机运行的文档问答应用，回答会引用出处并可在原文中查看） `added 2026-12-10`
 - [Thren](https://www.tolsai.com/tools/thren) — Thren: shared company knowledge layer with sources, for people and AI agents （[中文](https://www.tolsai.com/zh/tools/thren)：Thren：为企业里的人和 AI 智能体提供带出处的共享知识层） `added 2026-12-07`
 - [AFFiNE](https://www.tolsai.com/tools/affine-open-source-ai-knowledge-base) — Open-source, privacy-first alternative to Notion and Miro with docs, whiteboard canvas and built-in AI. （[中文](https://www.tolsai.com/zh/tools/affine-open-source-ai-knowledge-base)：开源、注重隐私的 Notion + Miro 替代品：文档、白板、数据库一体，自带 AI。） `added 2026-11-21`
 - [RAG-Anything](https://www.tolsai.com/tools/rag-anything-multimodal-rag) — All-in-one multimodal RAG framework that retrieves across text, images, tables and equations in documents. （[中文](https://www.tolsai.com/zh/tools/rag-anything-multimodal-rag)：一站式多模态 RAG 框架，可同时检索文档中的文字、图片、表格和公式。） `added 2026-11-18`
@@ -818,6 +831,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) �
 - [Open Notebook](https://www.tolsai.com/tools/open-notebook) — Self-hosted, privacy-focused open-source alternative to Google NotebookLM with 20+ AI providers and multi-speaker podcast generation. （[中文](https://www.tolsai.com/zh/tools/open-notebook)：可自建、注重隐私的开源 Google NotebookLM 替代品，支持 20+ 家 AI 模型服务和多人播客生成。） `added 2026-10-30`
 - [last30days](https://www.tolsai.com/tools/last30days-skill) — Open-source AI agent skill that researches any topic across Reddit, X, YouTube, Hacker News, Polymarket and the web from the last 30 days and synthesizes a briefing. （[中文](https://www.tolsai.com/zh/tools/last30days-skill)：开源 AI 智能体技能：跨 Reddit、X、YouTube、Hacker News、Polymarket 和网页调研任意话题近 30 天的动态，并写成综合简报。） `added 2026-10-27`
 - [Scientific Agent Skills](https://www.tolsai.com/tools/scientific-agent-skills) — K-Dense's MIT-licensed library of 177 validated agent skills and 100+ scientific databases that turns AI agents into AI scientists. （[中文](https://www.tolsai.com/zh/tools/scientific-agent-skills)：K-Dense 开源的科研智能体技能库：177 个经验证技能 + 100 多个科学数据库，把 AI 智能体变成“AI 科学家”。） `added 2026-10-24`
+
+## AI Resume Builder
+
+- [Dossier](https://www.tolsai.com/tools/dossier-self-hosted-job-search) — Dossier: self-hosted job search and resume builder that writes a tailored resume and cover letter for every job from one profile （[中文](https://www.tolsai.com/zh/tools/dossier-self-hosted-job-search)：Dossier：自托管的求职与简历工具，用一份个人档案为每个职位生成定制简历和求职信，并跟踪每次申请） `added 2026-12-10`
 
 ## AI Sales
 
@@ -1111,6 +1128,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-09](daily/2026-12-09.md) �
 
 ## Open Source AI Models
 
+- [Qwen4-35B-A3B](https://www.tolsai.com/tools/qwen4-35b-a3b) — Qwen4-35B-A3B: Qwen's open-weight model with 35B total and 3B activated parameters, a vision encoder and a native 1M-token context （[中文](https://www.tolsai.com/zh/tools/qwen4-35b-a3b)：Qwen4-35B-A3B：Qwen 开源权重模型，总参数 35B、激活 3B，带视觉编码器，原生支持约 100 万 token 上下文） `added 2026-12-10`
 - [Kev](https://www.tolsai.com/tools/kev) — Kev: small decision models built on Qwen that you can train and run yourself （[中文](https://www.tolsai.com/zh/tools/kev)：Kev：基于 Qwen 的小型决策模型，可自行训练并在本地运行） `added 2026-12-08`
 - [Amazon Ergo](https://www.tolsai.com/tools/amazon-ergo) — Amazon Ergo: an open-weights model for coding and agents （[中文](https://www.tolsai.com/zh/tools/amazon-ergo)：Amazon Ergo：亚马逊发布的开源权重编程与智能体模型） `added 2026-12-03`
 - [Clipstral](https://www.tolsai.com/tools/clipstral-mistral-multimodal-embed) — Clipstral: open weights that embed images, video and text together （[中文](https://www.tolsai.com/zh/tools/clipstral-mistral-multimodal-embed)：Clipstral：把图像、视频和多语文本映到同一向量空间的开源嵌入模型） `added 2026-12-02`
