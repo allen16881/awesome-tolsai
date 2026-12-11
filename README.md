@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [CodexHost](https://www.tolsai.com/tools/codexhost) · [GitHub](https://github.com/BytePioneer-AI/codex-host) — CodexHost: open-source multi-agent coding interface that brings Codex, Claude Code and 20+ coding agents into one place
-- [Monid](https://www.tolsai.com/tools/monid) · [GitHub](https://github.com/monid-ai/monid) — Monid: OpenRouter for agent tools, one base URL and one key to reach 2,000+ tools across 72+ providers
-- [Dossier](https://www.tolsai.com/tools/dossier-self-hosted-job-search) · [GitHub](https://github.com/AienTech/dossier) — Dossier: self-hosted job search and resume builder that writes a tailored resume and cover letter for every job from one profile
+- [MiniMax Code](https://www.tolsai.com/tools/minimax-code) · [GitHub](https://github.com/MiniMax-AI/minimax-code) — MiniMax Code: MiniMax's open-source coding agent harness with a terminal TUI, headless CLI, SDKs and ACP editor support
+- [ARTEMIS](https://www.tolsai.com/tools/artemis-android-automation) · [GitHub](https://github.com/google/artemis) — ARTEMIS: Google's open-source Android automation that runs tests and cross-app tasks on real devices from natural-language instructions
+- [obsidian-wiki](https://www.tolsai.com/tools/obsidian-wiki) · [GitHub](https://github.com/Ar9av/obsidian-wiki) — obsidian-wiki: skill framework that lets AI agents build and maintain a personal knowledge wiki in Obsidian
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-10](daily/2026-12-10.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -139,6 +139,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-10](daily/2026-12-10.md) �
 
 ## AI Agent
 
+- [FounderOS](https://www.tolsai.com/tools/founderos) — FounderOS: business command center for a one-person company, with clients, communications, finances and AI agents in one dashboard （[中文](https://www.tolsai.com/zh/tools/founderos)：FounderOS：面向一人公司的开源业务指挥中心，把客户、沟通、财务和 AI 智能体集中到一个仪表盘） `added 2026-12-11`
+- [OpenBot (nightly-labs)](https://www.tolsai.com/tools/openbot-ai-teammates) — OpenBot (nightly-labs): local-first desktop workspace that runs Codex, Claude Code and other coding agents as persistent AI teammates on your computer （[中文](https://www.tolsai.com/zh/tools/openbot-ai-teammates)：OpenBot (nightly-labs)：在自己电脑上把 Codex、Claude Code 等编程智能体当作长期 AI 队友运行的本地优先桌面工作区） `added 2026-12-11`
 - [Plasmite](https://www.tolsai.com/tools/plasmite) — Plasmite: open-source interprocess communication that connects programs, people and agents through disk-backed JSON message pools （[中文](https://www.tolsai.com/zh/tools/plasmite)：Plasmite：用保存在磁盘上的 JSON 消息池连接程序、人和智能体的开源进程间通信工具） `added 2026-12-10`
 - [Partite Mesh](https://www.tolsai.com/tools/partite-mesh) — Partite Mesh: open-source managed agent platform that embeds graphs of small agents in your application, hosted or self-hosted （[中文](https://www.tolsai.com/zh/tools/partite-mesh)：Partite Mesh：用小型智能体组成的图把智能体能力嵌入应用的开源托管智能体平台，可自托管） `added 2026-12-10`
 - [shmem](https://www.tolsai.com/tools/shmem) — shmem: local-first long-term memory that saves every coding-agent session and answers questions about past work with citations （[中文](https://www.tolsai.com/zh/tools/shmem)：shmem：为你和编程智能体保存每次会话的本地优先长期记忆，回答过去的问题时附上原始出处） `added 2026-12-10`
@@ -444,6 +446,13 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-10](daily/2026-12-10.md) �
 
 ## AI Developer Tools
 
+- [agentbook](https://www.tolsai.com/tools/agentbook) — agentbook: self-hosted feed-style workspace to follow and steer Claude Code, Codex and other coding agent sessions from one page （[中文](https://www.tolsai.com/zh/tools/agentbook)：agentbook：在一个自托管页面上跟进和操控 Claude Code、Codex 等编程智能体会话的信息流式工作区） `added 2026-12-11`
+- [Fennec](https://www.tolsai.com/tools/fennec) — Fennec: always-on home that keeps Codex, Claude Code and other coding agents working on a cloud computer after you close your laptop （[中文](https://www.tolsai.com/zh/tools/fennec)：Fennec：让 Codex、Claude Code 等编程智能体在常开的云端电脑上持续工作，合上笔记本也不中断） `added 2026-12-11`
+- [ARTEMIS](https://www.tolsai.com/tools/artemis-android-automation) — ARTEMIS: Google's open-source Android automation that runs tests and cross-app tasks on real devices from natural-language instructions （[中文](https://www.tolsai.com/zh/tools/artemis-android-automation)：ARTEMIS：Google 开源的安卓自动化工具，用自然语言指令在真机上执行测试和跨应用任务） `added 2026-12-11`
+- [MiniMax Code](https://www.tolsai.com/tools/minimax-code) — MiniMax Code: MiniMax's open-source coding agent harness with a terminal TUI, headless CLI, SDKs and ACP editor support （[中文](https://www.tolsai.com/zh/tools/minimax-code)：MiniMax Code：MiniMax 开源的编程智能体运行框架，提供终端界面、命令行、SDK 和 ACP 编辑器接入） `added 2026-12-11`
+- [Paddy](https://www.tolsai.com/tools/hot-sources-paddy-f7d4d5430b5a) — Self-hosted server that adds a touchscreen UI and AI camera-based print failure detection to Bambu Lab printers. （[中文](https://www.tolsai.com/zh/tools/hot-sources-paddy-f7d4d5430b5a)：Paddy 是一个自托管服务器，为 Bambu Lab 打印机提供触摸屏界面，并用 AI 分析摄像头画面检测打印失败。） `added 2026-12-11`
+- [BULX](https://www.tolsai.com/tools/hot-sources-bulx-2590de237e4e) — BULX is a behavioral AI simulation platform that runs crowds of AI agents to forecast markets and public reactions. （[中文](https://www.tolsai.com/zh/tools/hot-sources-bulx-2590de237e4e)：BULX 是一个行为 AI 模拟平台，通过大量 AI 智能体群体预测市场走势与公众反应。） `added 2026-12-11`
+- [Bricks](https://www.tolsai.com/tools/hot-sources-bricks-fe2b68b4c8a5) — Bricks is a Rust-built desktop coding agent that reads, edits, searches and runs commands in your project. （[中文](https://www.tolsai.com/zh/tools/hot-sources-bricks-fe2b68b4c8a5)：Bricks 是一款用 Rust 构建的桌面编程智能体，可在项目文件夹中读取、编辑、搜索代码并执行命令。） `added 2026-12-11`
 - [CodexHost](https://www.tolsai.com/tools/codexhost) — CodexHost: open-source multi-agent coding interface that brings Codex, Claude Code and 20+ coding agents into one place （[中文](https://www.tolsai.com/zh/tools/codexhost)：CodexHost：把 Codex、Claude Code 等 20 多个编程智能体放进同一个界面的开源多 Agent 协作工具） `added 2026-12-10`
 - [Opaline](https://www.tolsai.com/tools/hot-sources-opaline-39bdf4f83c37) — Local-first macOS and Linux desktop app that analyzes coding-agent sessions and exposes a built-in MCP. （[中文](https://www.tolsai.com/zh/tools/hot-sources-opaline-39bdf4f83c37)：Opaline 是一款本地优先的 macOS 与 Linux 桌面应用，用于分析编码代理会话并内置 MCP。） `added 2026-12-10`
 - [Cohere Transcribe 2](https://www.tolsai.com/tools/hot-sources-cohere-transcribe-2-05e24d2421a8) — Open-weight 2B speech recognition model for 14 languages with word timestamps and forced alignment. （[中文](https://www.tolsai.com/zh/tools/hot-sources-cohere-transcribe-2-05e24d2421a8)：开源 2B 参数语音识别模型，支持 14 种语言、词级时间戳与强制对齐。） `added 2026-12-10`
@@ -607,6 +616,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-10](daily/2026-12-10.md) �
 
 ## AI Game Generator
 
+- [Three.js Game Skills](https://www.tolsai.com/tools/threejs-game-skills) — Three.js Game Skills: skill pack that lets Codex, Claude Code and Antigravity build playable Three.js browser games （[中文](https://www.tolsai.com/zh/tools/threejs-game-skills)：Three.js Game Skills：让 Codex、Claude Code 和 Antigravity 制作可玩的 Three.js 浏览器游戏的开源技能包） `added 2026-12-11`
 - [OpenGame](https://www.tolsai.com/tools/opengame) — OpenGame: open-source game agent that turns Claude Code, Codex and other local coding agents into a studio for 3D and mini-games （[中文](https://www.tolsai.com/zh/tools/opengame)：OpenGame：开源游戏智能体，把 Claude Code、Codex 等本地编程智能体变成制作 3D 和迷你游戏的游戏工作室） `added 2026-12-09`
 - [OhMyGame](https://www.tolsai.com/tools/ohmygame) — Open-source AI game studio: describe a game and an agent designs it, makes assets, builds, playtests and publishes it. （[中文](https://www.tolsai.com/zh/tools/ohmygame)：开源 AI 游戏工作室：描述你的游戏，Agent 负责设计、做素材、写代码、试玩并发布。） `added 2026-11-11`
 - [Agent Sprite Forge](https://www.tolsai.com/tools/agent-sprite-forge) — Agent skills for Claude Code, Codex and Grok that turn one approved still into a game-ready set of animated 2D sprites and maps. （[中文](https://www.tolsai.com/zh/tools/agent-sprite-forge)：给 Claude Code、Codex、Grok 用的智能体技能：把一张确认过的角色图变成可直接进游戏的 2D 动画精灵和地图。） `added 2026-11-01`
@@ -636,6 +646,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-10](daily/2026-12-10.md) �
 
 ## AI Image Generator
 
+- [Midjourney V9](https://www.tolsai.com/tools/midjourney-v9) — Midjourney V9: Midjourney's next-generation image model, the default since December 9, 2026, with live preview, thinking mode and a 4K upscaler （[中文](https://www.tolsai.com/zh/tools/midjourney-v9)：Midjourney V9：Midjourney 的新一代图像模型，2026 年 12 月 9 日起成为默认版本，新增实时预览、思考模式和 4K 放大） `added 2026-12-11`
+- [Nano Banana 3](https://www.tolsai.com/tools/nano-banana-3) — Nano Banana 3: Google's image generation and editing model with precise object-level edits, transparent backgrounds and layer splitting （[中文](https://www.tolsai.com/zh/tools/nano-banana-3)：Nano Banana 3：Google 发布的图像生成与编辑模型，支持按对象精确修改、透明背景和图层拆分） `added 2026-12-11`
+- [Ideogram 4.6 Dev](https://www.tolsai.com/tools/ideogram-4-6-dev) — Ideogram 4.6 Dev: Ideogram's open-weights image editing model that makes one requested change and keeps the rest of the image （[中文](https://www.tolsai.com/zh/tools/ideogram-4-6-dev)：Ideogram 4.6 Dev：Ideogram 发布的开放权重图像编辑模型，用一句指令精确修改图片并保留其余部分） `added 2026-12-11`
 - [Openfal](https://www.tolsai.com/tools/openfal-local-fal-compatible-image-video-server) — Local image and video generation with a fal-compatible API and one-CLI setup. （[中文](https://www.tolsai.com/zh/tools/openfal-local-fal-compatible-image-video-server)：在自己的显卡上跑图像和视频生成，接口兼容 fal。） `added 2026-11-26`
 - [dsh-image-gen](https://www.tolsai.com/tools/dsh-image-gen-deepseek-harness) — Open-source DeepSeek Harness plugin for batch image generation, sketch-aware editing and a 500+ prompt library in chat. （[中文](https://www.tolsai.com/zh/tools/dsh-image-gen-deepseek-harness)：DeepSeek Harness 的开源生图插件：对话里批量出图、看懂草图圈选修改，内置 500+ 提示词灵感库。） `added 2026-11-13`
 - [ArtCraft Studio](https://www.tolsai.com/tools/artcraft-studio) — Open-source desktop IDE for crafting AI images and video with 2D/3D composition, posing and many models. （[中文](https://www.tolsai.com/zh/tools/artcraft-studio)：开源桌面 AI 图像/视频创作 IDE：2D/3D 构图、角色摆姿，可切换多种模型。） `added 2026-11-09`
@@ -685,6 +698,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-10](daily/2026-12-10.md) �
 
 ## AI Knowledge Base
 
+- [obsidian-wiki](https://www.tolsai.com/tools/obsidian-wiki) — obsidian-wiki: skill framework that lets AI agents build and maintain a personal knowledge wiki in Obsidian （[中文](https://www.tolsai.com/zh/tools/obsidian-wiki)：obsidian-wiki：让 AI 智能体在 Obsidian 中搭建并维护个人知识库的开源技能框架） `added 2026-12-11`
 - [OpenIntelligence](https://www.tolsai.com/tools/openintelligence) — OpenIntelligence: on-device document Q&A for iPhone, iPad and Mac that cites the source page of every answer （[中文](https://www.tolsai.com/zh/tools/openintelligence)：OpenIntelligence：在 iPhone、iPad 和 Mac 本机运行的文档问答应用，回答会引用出处并可在原文中查看） `added 2026-12-10`
 - [Thren](https://www.tolsai.com/tools/thren) — Thren: shared company knowledge layer with sources, for people and AI agents （[中文](https://www.tolsai.com/zh/tools/thren)：Thren：为企业里的人和 AI 智能体提供带出处的共享知识层） `added 2026-12-07`
 - [AFFiNE](https://www.tolsai.com/tools/affine-open-source-ai-knowledge-base) — Open-source, privacy-first alternative to Notion and Miro with docs, whiteboard canvas and built-in AI. （[中文](https://www.tolsai.com/zh/tools/affine-open-source-ai-knowledge-base)：开源、注重隐私的 Notion + Miro 替代品：文档、白板、数据库一体，自带 AI。） `added 2026-11-21`
@@ -997,6 +1011,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-10](daily/2026-12-10.md) �
 
 ## AI Video Editor
 
+- [Cine3](https://www.tolsai.com/tools/cine3) — Cine3: cinema post-production workspace for coding agents, covering editing from raw footage to archive （[中文](https://www.tolsai.com/zh/tools/cine3)：Cine3：给编程智能体使用的开源电影后期制作工作区，从原始素材剪辑到归档） `added 2026-12-11`
 - [Excalideo](https://www.tolsai.com/tools/excalideo) — Excalideo: free browser video editor for people and AI agents （[中文](https://www.tolsai.com/zh/tools/excalideo)：Excalideo：可在浏览器里使用、也可交给智能体剪辑的免费视频编辑器） `added 2026-12-07`
 - [OpenCreator](https://www.tolsai.com/tools/opencreator) — OpenCreator: open-source workspace for video translation and dubbing （[中文](https://www.tolsai.com/zh/tools/opencreator)：OpenCreator：开源的视频翻译、配音与字幕工作区） `added 2026-12-07`
 - [InClipp](https://www.tolsai.com/tools/inclipp) — InClipp: a Mac video editor Claude can help drive, free up to three minutes （[中文](https://www.tolsai.com/zh/tools/inclipp)：InClipp：可让 Claude 协助剪辑的免费 Mac 视频编辑器（最长 3 分钟）） `added 2026-12-04`
