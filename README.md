@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [MiniMax Code](https://www.tolsai.com/tools/minimax-code) · [GitHub](https://github.com/MiniMax-AI/minimax-code) — MiniMax Code: MiniMax's open-source coding agent harness with a terminal TUI, headless CLI, SDKs and ACP editor support
-- [ARTEMIS](https://www.tolsai.com/tools/artemis-android-automation) · [GitHub](https://github.com/google/artemis) — ARTEMIS: Google's open-source Android automation that runs tests and cross-app tasks on real devices from natural-language instructions
-- [obsidian-wiki](https://www.tolsai.com/tools/obsidian-wiki) · [GitHub](https://github.com/Ar9av/obsidian-wiki) — obsidian-wiki: skill framework that lets AI agents build and maintain a personal knowledge wiki in Obsidian
+- [LobsterAI](https://www.tolsai.com/tools/lobsterai-youdao-desktop-agent) · [GitHub](https://github.com/netease-youdao/LobsterAI) — LobsterAI: NetEase Youdao's open-source desktop agent that reads files, drives a browser and edits Office documents, with mobile companion apps
+- [Helix Foundry](https://www.tolsai.com/tools/helix-foundry-ai-knowledge-graph) · [GitHub](https://github.com/HelixDB/helix-foundry) — Helix Foundry: HelixDB's open-source AI knowledge graph builder that lets an agent draft an ontology from company data and loads it into a graph database
+- [Scion](https://www.tolsai.com/tools/google-scion-agent-orchestration) · [GitHub](https://github.com/GoogleCloudPlatform/scion) — Scion: Google's open-source orchestration platform for teams of AI agents that take roles, delegate tasks and work in parallel
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -102,6 +102,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) �
 - [AI Subtitle Generator](#ai-subtitle-generator)
 - [AI Task Management](#ai-task-management)
 - [AI Testing](#ai-testing)
+- [AI Text to Speech](#ai-text-to-speech)
 - [AI Text-to-Speech](#ai-text-to-speech)
 - [AI Tools Directory](#ai-tools-directory)
 - [AI Translate](#ai-translate)
@@ -139,6 +140,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) �
 
 ## AI Agent
 
+- [Scion](https://www.tolsai.com/tools/google-scion-agent-orchestration) — Scion: Google's open-source orchestration platform for teams of AI agents that take roles, delegate tasks and work in parallel （[中文](https://www.tolsai.com/zh/tools/google-scion-agent-orchestration)：Scion：Google 开源的多智能体协作编排平台，让多个 AI 智能体分工、委派任务并并行工作） `added 2026-12-12`
+- [LobsterAI](https://www.tolsai.com/tools/lobsterai-youdao-desktop-agent) — LobsterAI: NetEase Youdao's open-source desktop agent that reads files, drives a browser and edits Office documents, with mobile companion apps （[中文](https://www.tolsai.com/zh/tools/lobsterai-youdao-desktop-agent)：LobsterAI：网易有道开源的桌面办公智能体，能读文件、操作浏览器和编辑 Office 文档，并配有手机端） `added 2026-12-12`
 - [FounderOS](https://www.tolsai.com/tools/founderos) — FounderOS: business command center for a one-person company, with clients, communications, finances and AI agents in one dashboard （[中文](https://www.tolsai.com/zh/tools/founderos)：FounderOS：面向一人公司的开源业务指挥中心，把客户、沟通、财务和 AI 智能体集中到一个仪表盘） `added 2026-12-11`
 - [OpenBot (nightly-labs)](https://www.tolsai.com/tools/openbot-ai-teammates) — OpenBot (nightly-labs): local-first desktop workspace that runs Codex, Claude Code and other coding agents as persistent AI teammates on your computer （[中文](https://www.tolsai.com/zh/tools/openbot-ai-teammates)：OpenBot (nightly-labs)：在自己电脑上把 Codex、Claude Code 等编程智能体当作长期 AI 队友运行的本地优先桌面工作区） `added 2026-12-11`
 - [Plasmite](https://www.tolsai.com/tools/plasmite) — Plasmite: open-source interprocess communication that connects programs, people and agents through disk-backed JSON message pools （[中文](https://www.tolsai.com/zh/tools/plasmite)：Plasmite：用保存在磁盘上的 JSON 消息池连接程序、人和智能体的开源进程间通信工具） `added 2026-12-10`
@@ -300,6 +303,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) �
 
 ## AI Assistant
 
+- [Nico](https://www.tolsai.com/tools/nico-mac-ai-desktop-buddy) — Nico: an AI desktop buddy for Mac that sees your screen and talks with you by voice or text about what is on it （[中文](https://www.tolsai.com/zh/tools/nico-mac-ai-desktop-buddy)：Nico：Mac 上的 AI 桌面伙伴，能看到你的屏幕，用语音或文字和你聊屏幕上的内容） `added 2026-12-12`
 - [Toat](https://www.tolsai.com/tools/toat) — Toat: personal assistant that works on a phone of its own （[中文](https://www.tolsai.com/zh/tools/toat)：Toat：拥有独立手机、可在常用应用里办事的个人助手） `added 2026-12-07`
 - [Opsh](https://www.tolsai.com/tools/opsh) — Opsh: terminal AI assistant for Linux servers over SSH （[中文](https://www.tolsai.com/zh/tools/opsh)：Opsh：通过 SSH 在 Linux 服务器上执行运维任务的终端助手） `added 2026-12-07`
 - [athletedata](https://www.tolsai.com/tools/athletedata-mcp) — athletedata: training data from Garmin, WHOOP and more, inside Claude or ChatGPT （[中文](https://www.tolsai.com/zh/tools/athletedata-mcp)：athletedata：把 Garmin、WHOOP 等训练数据接入 Claude 和 ChatGPT） `added 2026-12-04`
@@ -336,6 +340,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) �
 
 ## AI Code Assistant
 
+- [Lumo Code](https://www.tolsai.com/tools/lumo-code-proton-coding-agent) — Lumo Code: Proton's open-source terminal coding agent that encrypts requests on your machine before sending them to servers in Switzerland and the EU （[中文](https://www.tolsai.com/zh/tools/lumo-code-proton-coding-agent)：Lumo Code：Proton 推出的开源终端编程智能体，请求在本机加密后发送到瑞士和欧盟的服务器） `added 2026-12-12`
+- [oh-my-pi](https://www.tolsai.com/tools/oh-my-pi-coding-agent) — oh-my-pi: Stencil Labs' open-source terminal coding agent with the IDE's LSP features built in and support for driving a real debugger （[中文](https://www.tolsai.com/zh/tools/oh-my-pi-coding-agent)：oh-my-pi：Stencil Labs 开源的终端编程智能体，内置 IDE 的 LSP 能力，还能驱动真实的调试器） `added 2026-12-12`
 - [Freehand](https://www.tolsai.com/tools/microsoft-freehand) — Freehand: Microsoft's open-source agent harness that gives the model one bash tool and leaves the decisions to the model （[中文](https://www.tolsai.com/zh/tools/microsoft-freehand)：Freehand：微软开源的编程智能体运行框架，只给模型一个 bash 工具，把决策留给模型） `added 2026-12-09`
 - [PiChamber](https://www.tolsai.com/tools/pichamber) — Manage Pi coding-agent sessions on a desktop and reconnect to the same host from a browser or phone. （[中文](https://www.tolsai.com/zh/tools/pichamber)：在桌面集中处理 Pi 编程会话，也可从浏览器或受信任的手机接回同一主机。） `added 2026-12-09`
 - [Verre](https://www.tolsai.com/tools/verre) — Verre: one lightweight native window for Claude Code, Codex and other coding agents （[中文](https://www.tolsai.com/zh/tools/verre)：Verre：用一个约 14 MB 的原生窗口管理 Claude Code、Codex 等编程智能体） `added 2026-12-08`
@@ -446,6 +452,14 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) �
 
 ## AI Developer Tools
 
+- [Open Bot Police](https://www.tolsai.com/tools/open-bot-police-agent-monitor) — Open Bot Police: open-source desktop monitor that checks Claude Code and Codex sessions in the background with a second model （[中文](https://www.tolsai.com/zh/tools/open-bot-police-agent-monitor)：Open Bot Police：在本机后台用第二个模型检查 Claude Code 和 Codex 会话的开源桌面监控工具） `added 2026-12-12`
+- [Hronika](https://www.tolsai.com/tools/hronika-agent-checkpoints) — Hronika: version control for AI agents that saves every inference and tool call as a checkpoint, with undo, redo and replay （[中文](https://www.tolsai.com/zh/tools/hronika-agent-checkpoints)：Hronika：面向 AI 智能体的版本控制，把每次推理和工具调用保存为检查点，可以撤销、重做和回放） `added 2026-12-12`
+- [Engram](https://www.tolsai.com/tools/engram-coding-agent-memory) — Engram: open-source persistent memory for AI coding agents, a Go binary with SQLite full-text search and MCP support （[中文](https://www.tolsai.com/zh/tools/engram-coding-agent-memory)：Engram：为编程智能体提供跨会话持久记忆的开源工具，基于 Go 和 SQLite 全文检索，支持 MCP） `added 2026-12-12`
+- [Lenz](https://www.tolsai.com/tools/hot-sources-lenz-6e6ddc2bef6b) — AI tool that verifies facts, figures, and citations in documents with evidence and reasoning. （[中文](https://www.tolsai.com/zh/tools/hot-sources-lenz-6e6ddc2bef6b)：Lenz 是一款核查文档中事实、数据与引用并给出证据和理由的 AI 工具。） `added 2026-12-12`
+- [n8n](https://www.tolsai.com/tools/hot-sources-n8n-88ed6a00f9e0) — n8n is a workflow automation platform combining AI agents with business process automation. （[中文](https://www.tolsai.com/zh/tools/hot-sources-n8n-88ed6a00f9e0)：n8n 是一个将 AI 代理与业务流程自动化结合的工作流自动化平台。） `added 2026-12-12`
+- [Epicenter](https://www.tolsai.com/tools/hot-sources-epicenter-cbdae76ec1f5) — A set of agent skills that keep AI coding agents focused on the core feature and park the rest. （[中文](https://www.tolsai.com/zh/tools/hot-sources-epicenter-cbdae76ec1f5)：一套让 AI 编码代理聚焦核心功能、搁置其余需求的 Agent 技能。） `added 2026-12-12`
+- [AmpUp Memory](https://www.tolsai.com/tools/hot-sources-ampup-memory-9cacd8447bc6) — Memory server and Claude Code plugin that learns advice from successful agent runs. （[中文](https://www.tolsai.com/zh/tools/hot-sources-ampup-memory-9cacd8447bc6)：一款可从成功代理运行中学习建议、并在下次任务前提供的记忆服务与Claude Code插件。） `added 2026-12-12`
+- [Plug](https://www.tolsai.com/tools/hot-sources-plug-9cf66f804ced) — A programmable typed coordination graph for humans and agents to organize multi-agent work. （[中文](https://www.tolsai.com/zh/tools/hot-sources-plug-9cf66f804ced)：Plug 是一个可编程的类型化协调图，用于协调人类与多智能体的工作。） `added 2026-12-12`
 - [agentbook](https://www.tolsai.com/tools/agentbook) — agentbook: self-hosted feed-style workspace to follow and steer Claude Code, Codex and other coding agent sessions from one page （[中文](https://www.tolsai.com/zh/tools/agentbook)：agentbook：在一个自托管页面上跟进和操控 Claude Code、Codex 等编程智能体会话的信息流式工作区） `added 2026-12-11`
 - [Fennec](https://www.tolsai.com/tools/fennec) — Fennec: always-on home that keeps Codex, Claude Code and other coding agents working on a cloud computer after you close your laptop （[中文](https://www.tolsai.com/zh/tools/fennec)：Fennec：让 Codex、Claude Code 等编程智能体在常开的云端电脑上持续工作，合上笔记本也不中断） `added 2026-12-11`
 - [ARTEMIS](https://www.tolsai.com/tools/artemis-android-automation) — ARTEMIS: Google's open-source Android automation that runs tests and cross-app tasks on real devices from natural-language instructions （[中文](https://www.tolsai.com/zh/tools/artemis-android-automation)：ARTEMIS：Google 开源的安卓自动化工具，用自然语言指令在真机上执行测试和跨应用任务） `added 2026-12-11`
@@ -668,6 +682,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) �
 
 ## AI Inference
 
+- [vLLM-Omni](https://www.tolsai.com/tools/vllm-omni-omni-modality-serving) — vLLM-Omni: open-source inference and serving framework from the vLLM community for omni-modality models with text, image, audio, video and action outputs （[中文](https://www.tolsai.com/zh/tools/vllm-omni-omni-modality-serving)：vLLM-Omni：vLLM 社区开源的全模态模型推理与服务框架，支持文本、图像、音频、视频和动作输出） `added 2026-12-12`
 - [ExLlamaV3](https://www.tolsai.com/tools/exllamav3) — ExLlamaV3: quantization and inference library for running local LLMs on consumer GPUs （[中文](https://www.tolsai.com/zh/tools/exllamav3)：ExLlamaV3：在消费级显卡上运行本地大模型的量化与推理库） `added 2026-12-08`
 - [llama-swap](https://www.tolsai.com/tools/llama-swap) — llama-swap: hot-swap several local AI models behind one OpenAI- and Anthropic-compatible API （[中文](https://www.tolsai.com/zh/tools/llama-swap)：llama-swap：在一个兼容 OpenAI 和 Anthropic 的接口后面按需切换多个本地 AI 模型） `added 2026-12-08`
 - [Basalt](https://www.tolsai.com/tools/basalt) — Basalt: local inference engine for NVIDIA Blackwell GPUs （[中文](https://www.tolsai.com/zh/tools/basalt)：Basalt：面向 NVIDIA Blackwell 显卡的本地推理引擎） `added 2026-12-07`
@@ -707,6 +722,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) �
 
 ## AI Knowledge Graph
 
+- [Helix Foundry](https://www.tolsai.com/tools/helix-foundry-ai-knowledge-graph) — Helix Foundry: HelixDB's open-source AI knowledge graph builder that lets an agent draft an ontology from company data and loads it into a graph database （[中文](https://www.tolsai.com/zh/tools/helix-foundry-ai-knowledge-graph)：Helix Foundry：HelixDB 开源的 AI 知识图谱构建工具，让智能体根据企业数据起草本体并载入图数据库） `added 2026-12-12`
 - [CodeGraph](https://www.tolsai.com/tools/codegraph-code-knowledge-graph) — Local code knowledge graph that gives Claude Code, Cursor and Codex precise codebase context. （[中文](https://www.tolsai.com/zh/tools/codegraph-code-knowledge-graph)：本地代码知识图谱：给 Claude Code、Cursor、Codex 提供精准的代码库上下文。） `added 2026-11-19`
 - [Omnigraph](https://www.tolsai.com/tools/omnigraph-agent-graph-database) — Open-source Rust graph database for AI agents, with typed ontology, branching and graph + vector + full-text retrieval. （[中文](https://www.tolsai.com/zh/tools/omnigraph-agent-graph-database)：面向 AI Agent 的开源 Rust 图数据库：强类型本体、分支合并，图遍历、向量与全文检索一次完成。） `added 2026-11-17`
 - [Glassbrain](https://www.tolsai.com/tools/glassbrain) — Open-source CLI to open, diff and review the knowledge graphs your AI agents write. （[中文](https://www.tolsai.com/zh/tools/glassbrain)：开源 CLI：打开、对比和审阅 AI Agent 写出的知识图谱。） `added 2026-11-10`
@@ -973,6 +989,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-11](daily/2026-12-11.md) �
 - [Shannon](https://www.tolsai.com/tools/shannon-ai-pentester) — Open-source autonomous AI pentester that reads your web app's source code, then runs real exploits to prove each vulnerability. （[中文](https://www.tolsai.com/zh/tools/shannon-ai-pentester)：开源的自主 AI 渗透测试工具：先读 Web 应用源码，再执行真实攻击来证明每个漏洞。） `added 2026-10-29`
 - [Triage by Chodeberg](https://www.tolsai.com/tools/triage-chodeberg) — Bug reports filed from customers' AI assistants that are replayed in clean sandboxes before reaching you. （[中文](https://www.tolsai.com/zh/tools/triage-chodeberg)：让用户用 AI 助手提交 Bug，并在干净沙箱中自动复现后再交给你。） `added 2026-10-22`
 - [Reticle](https://www.tolsai.com/tools/reticle) — Lets AI coding agents verify their work in the real running app and return pass / fail / cannot tell. （[中文](https://www.tolsai.com/zh/tools/reticle)：让 AI 编程智能体在真实运行的应用里验证自己的改动，并给出 通过/失败/无法判断。） `added 2026-10-21`
+
+## AI Text to Speech
+
+- [Koyal TTS](https://www.tolsai.com/tools/koyal-tts-plivo-voice-agents) — Koyal TTS: Plivo's text-to-speech model for voice agents, with about 200 ms to first audio and support for English accents and Indian languages （[中文](https://www.tolsai.com/zh/tools/koyal-tts-plivo-voice-agents)：Koyal TTS：Plivo 面向语音智能体的文字转语音模型，首个音频约 200 毫秒，支持英语口音和多种印度语言） `added 2026-12-12`
 
 ## AI Text-to-Speech
 
