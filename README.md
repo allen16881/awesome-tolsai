@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [LobsterAI](https://www.tolsai.com/tools/lobsterai-youdao-desktop-agent) · [GitHub](https://github.com/netease-youdao/LobsterAI) — LobsterAI: NetEase Youdao's open-source desktop agent that reads files, drives a browser and edits Office documents, with mobile companion apps
-- [Helix Foundry](https://www.tolsai.com/tools/helix-foundry-ai-knowledge-graph) · [GitHub](https://github.com/HelixDB/helix-foundry) — Helix Foundry: HelixDB's open-source AI knowledge graph builder that lets an agent draft an ontology from company data and loads it into a graph database
-- [Scion](https://www.tolsai.com/tools/google-scion-agent-orchestration) · [GitHub](https://github.com/GoogleCloudPlatform/scion) — Scion: Google's open-source orchestration platform for teams of AI agents that take roles, delegate tasks and work in parallel
+- [Khazix Skills](https://www.tolsai.com/tools/khazix-skills-agent-skills-collection) · [GitHub](https://github.com/KKKKhazix/khazix-skills) — Khazix Skills: seven practical Agent Skills for Claude Code, Codex and Cursor, including multi-model collaboration, goal setting and disk cleanup
+- [Cloudroom](https://www.tolsai.com/tools/cloudroom-cloud-coding-agents) · [GitHub](https://github.com/davidondrej/cloudroom) — Cloudroom: runs Claude Code, Codex, Pi and OpenCode in isolated cloud sandboxes, and moves running sessions between your computer and the cloud
+- [Memnos](https://www.tolsai.com/tools/memnos-shared-memory-coding-agents) · [GitHub](https://github.com/thameema/memnos) — Memnos: shared memory engine and live coordination bus for Claude Code, Codex, Cursor and other coding agents, self-hosted on PostgreSQL and pgvector
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -31,6 +31,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) �
 - [AI API](#ai-api)
 - [AI App Builder](#ai-app-builder)
 - [AI Assistant](#ai-assistant)
+- [AI Book Writing](#ai-book-writing)
 - [AI Browsers](#ai-browsers)
 - [AI Character](#ai-character)
 - [AI Chatbot](#ai-chatbot)
@@ -140,6 +141,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) �
 
 ## AI Agent
 
+- [SoloRiff](https://www.tolsai.com/tools/soloriff-ai-sales-agent) — SoloRiff: AI sales agent that finds leads from your website, sends outreach, runs live product demos and books meetings （[中文](https://www.tolsai.com/zh/tools/soloriff-ai-sales-agent)：SoloRiff：AI 销售智能体，根据你的网站寻找潜在客户、发送外联邮件、进行实时产品演示并预约会议） `added 2026-12-13`
+- [Roma](https://www.tolsai.com/tools/roma-todo-list-for-ai-agents) — Roma: to-do list for AI agents that gathers tasks given to ChatGPT, Claude and other agents in one list, with Mac and iOS apps （[中文](https://www.tolsai.com/zh/tools/roma-todo-list-for-ai-agents)：Roma：面向 AI 智能体的待办清单，把交给 ChatGPT、Claude 等智能体的任务集中在一个列表里，支持 Mac 和 iOS） `added 2026-12-13`
+- [Stageflow](https://www.tolsai.com/tools/stageflow-multi-stage-agent-workflows) — Stageflow: runtime for multi-stage agent workflows defined in YAML, with typed handoffs, human gates, MCP and CI support （[中文](https://www.tolsai.com/zh/tools/stageflow-multi-stage-agent-workflows)：Stageflow：用 YAML 配置多阶段智能体工作流的运行时，支持类型化交接、人工审批节点、MCP 和 CI） `added 2026-12-13`
+- [Cloudroom](https://www.tolsai.com/tools/cloudroom-cloud-coding-agents) — Cloudroom: runs Claude Code, Codex, Pi and OpenCode in isolated cloud sandboxes, and moves running sessions between your computer and the cloud （[中文](https://www.tolsai.com/zh/tools/cloudroom-cloud-coding-agents)：Cloudroom：在云端隔离沙箱中运行 Claude Code、Codex、Pi 和 OpenCode 等编程智能体，运行中的会话可在电脑与云端之间迁移） `added 2026-12-13`
 - [Scion](https://www.tolsai.com/tools/google-scion-agent-orchestration) — Scion: Google's open-source orchestration platform for teams of AI agents that take roles, delegate tasks and work in parallel （[中文](https://www.tolsai.com/zh/tools/google-scion-agent-orchestration)：Scion：Google 开源的多智能体协作编排平台，让多个 AI 智能体分工、委派任务并并行工作） `added 2026-12-12`
 - [LobsterAI](https://www.tolsai.com/tools/lobsterai-youdao-desktop-agent) — LobsterAI: NetEase Youdao's open-source desktop agent that reads files, drives a browser and edits Office documents, with mobile companion apps （[中文](https://www.tolsai.com/zh/tools/lobsterai-youdao-desktop-agent)：LobsterAI：网易有道开源的桌面办公智能体，能读文件、操作浏览器和编辑 Office 文档，并配有手机端） `added 2026-12-12`
 - [FounderOS](https://www.tolsai.com/tools/founderos) — FounderOS: business command center for a one-person company, with clients, communications, finances and AI agents in one dashboard （[中文](https://www.tolsai.com/zh/tools/founderos)：FounderOS：面向一人公司的开源业务指挥中心，把客户、沟通、财务和 AI 智能体集中到一个仪表盘） `added 2026-12-11`
@@ -278,6 +283,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) �
 
 ## AI API
 
+- [CLIProxyAPI](https://www.tolsai.com/tools/cliproxyapi-cli-model-proxy) — CLIProxyAPI: proxy server that wraps CLI accounts behind OpenAI-, Gemini- and Claude-compatible APIs, with support for multiple accounts （[中文](https://www.tolsai.com/zh/tools/cliproxyapi-cli-model-proxy)：CLIProxyAPI：把各类 CLI 账号包装成兼容 OpenAI、Gemini、Claude 接口的代理服务器，支持多账号接入） `added 2026-12-13`
 - [dl.new](https://www.tolsai.com/tools/dl-new) — dl.new: flat-rate router that connects coding agents to open models （[中文](https://www.tolsai.com/zh/tools/dl-new)：dl.new：按月固定费用把编程智能体接到 DeepSeek 与 Kimi 等模型的路由） `added 2026-12-07`
 - [SocialTap](https://www.tolsai.com/tools/socialtap) — SocialTap: a social media data API for developers and AI agents （[中文](https://www.tolsai.com/zh/tools/socialtap)：SocialTap：面向开发者和 AI 智能体的社交媒体数据 API） `added 2026-12-04`
 - [Landbase](https://www.tolsai.com/tools/landbase-data-for-ai-agents) — Landbase: people and company data for AI agents （[中文](https://www.tolsai.com/zh/tools/landbase-data-for-ai-agents)：Landbase：给智能体用的人物与公司数据） `added 2026-12-03`
@@ -312,6 +318,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) �
 - [Boba](https://www.tolsai.com/tools/boba-app) — Free AI assistant you text or add to group chats to plan, remind, research and coordinate. （[中文](https://www.tolsai.com/zh/tools/boba-app)：免费的 AI 助手：发短信或拉进群聊，就能帮你规划、提醒、调研和协调。） `added 2026-10-23`
 - [Doozy](https://www.tolsai.com/tools/doozy) — An AI coworker in Slack: mention @Doozy with a task and it does the work in your own tools. （[中文](https://www.tolsai.com/zh/tools/doozy)：Slack 里的 AI 同事：@Doozy 交代任务，它在你自己的工具里把活干完。） `added 2026-10-21`
 
+## AI Book Writing
+
+- [Pagekin](https://www.tolsai.com/tools/pagekin-ai-novel-writing-software) — Pagekin: AI novel writing software for Windows and macOS where the author stays in control, with local storage and your own models （[中文](https://www.tolsai.com/zh/tools/pagekin-ai-novel-writing-software)：Pagekin（书童）：作者主导的 AI 长篇小说写作软件，支持 Windows 和 macOS，作品存在本机，可接入自己的模型） `added 2026-12-13`
+
 ## AI Browsers
 
 - [WebBrain](https://www.tolsai.com/tools/webbrain-ai-browser-agent-local-llm) — WebBrain: AI browser agent for Chrome, Firefox and Edge （[中文](https://www.tolsai.com/zh/tools/webbrain-ai-browser-agent-local-llm)：WebBrain：开源 AI 浏览器助手，可接本地 Ollama 模型） `added 2026-11-30`
@@ -328,6 +338,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) �
 
 ## AI Chatbot
 
+- [GPT-6.3 Astra](https://www.tolsai.com/tools/gpt-6-3-astra) — GPT-6.3 Astra: OpenAI flagship model with stronger coding, visual design and professional work, native audio and video understanding, and a new persistent mode （[中文](https://www.tolsai.com/zh/tools/gpt-6-3-astra)：GPT-6.3 Astra：OpenAI 的旗舰模型，提升编程、视觉设计和专业工作能力，支持直接理解音频和视频，并新增可持续运行的 persistent mode） `added 2026-12-13`
 - [LangBot](https://www.tolsai.com/tools/langbot) — LangBot: open-source platform that connects AI models to WeChat, QQ, Lark, DingTalk, Slack and other chat apps （[中文](https://www.tolsai.com/zh/tools/langbot)：LangBot：把大模型接进微信、QQ、飞书、钉钉、Slack 等聊天软件的开源机器人平台） `added 2026-12-08`
 - [Mference](https://www.tolsai.com/tools/mference-private-ai-on-mac) — Mference: personal AI that runs entirely on your Mac （[中文](https://www.tolsai.com/zh/tools/mference-private-ai-on-mac)：Mference：完全在 Mac 上运行的个人 AI） `added 2026-12-02`
 - [PocketLLM Lite](https://www.tolsai.com/tools/pocketllm-lite-offline-ai-chat-android) — PocketLLM Lite: offline AI chat for Android, no account required （[中文](https://www.tolsai.com/zh/tools/pocketllm-lite-offline-ai-chat-android)：PocketLLM Lite：不用账号、可离线的 Android 本地 AI 聊天） `added 2026-12-01`
@@ -340,6 +351,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) �
 
 ## AI Code Assistant
 
+- [Memnos](https://www.tolsai.com/tools/memnos-shared-memory-coding-agents) — Memnos: shared memory engine and live coordination bus for Claude Code, Codex, Cursor and other coding agents, self-hosted on PostgreSQL and pgvector （[中文](https://www.tolsai.com/zh/tools/memnos-shared-memory-coding-agents)：Memnos：为 Claude Code、Codex、Cursor 等编程智能体提供共享记忆和实时协作总线，基于 PostgreSQL 与 pgvector 自托管） `added 2026-12-13`
+- [Khazix Skills](https://www.tolsai.com/tools/khazix-skills-agent-skills-collection) — Khazix Skills: seven practical Agent Skills for Claude Code, Codex and Cursor, including multi-model collaboration, goal setting and disk cleanup （[中文](https://www.tolsai.com/zh/tools/khazix-skills-agent-skills-collection)：Khazix Skills：数字生命卡兹克开源的 AI Skills 合集，包含多模型协作、目标定义、磁盘清理和研究报告等七个技能） `added 2026-12-13`
 - [Lumo Code](https://www.tolsai.com/tools/lumo-code-proton-coding-agent) — Lumo Code: Proton's open-source terminal coding agent that encrypts requests on your machine before sending them to servers in Switzerland and the EU （[中文](https://www.tolsai.com/zh/tools/lumo-code-proton-coding-agent)：Lumo Code：Proton 推出的开源终端编程智能体，请求在本机加密后发送到瑞士和欧盟的服务器） `added 2026-12-12`
 - [oh-my-pi](https://www.tolsai.com/tools/oh-my-pi-coding-agent) — oh-my-pi: Stencil Labs' open-source terminal coding agent with the IDE's LSP features built in and support for driving a real debugger （[中文](https://www.tolsai.com/zh/tools/oh-my-pi-coding-agent)：oh-my-pi：Stencil Labs 开源的终端编程智能体，内置 IDE 的 LSP 能力，还能驱动真实的调试器） `added 2026-12-12`
 - [Freehand](https://www.tolsai.com/tools/microsoft-freehand) — Freehand: Microsoft's open-source agent harness that gives the model one bash tool and leaves the decisions to the model （[中文](https://www.tolsai.com/zh/tools/microsoft-freehand)：Freehand：微软开源的编程智能体运行框架，只给模型一个 bash 工具，把决策留给模型） `added 2026-12-09`
@@ -452,6 +465,11 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-12](daily/2026-12-12.md) �
 
 ## AI Developer Tools
 
+- [SidePulse](https://www.tolsai.com/tools/sidepulse-macbook-agent-status-lights) — SidePulse: eight RGB status lights in the MacBook Pro SD card slot that show whether Claude Code, Codex or other coding agents are working （[中文](https://www.tolsai.com/zh/tools/sidepulse-macbook-agent-status-lights)：SidePulse：装在 MacBook Pro SD 卡槽里的 8 颗 RGB 状态灯，显示 Claude Code、Codex 等编程智能体的工作状态） `added 2026-12-13`
+- [adb-agent-kit](https://www.tolsai.com/tools/adb-agent-kit-android-mcp) — adb-agent-kit: MCP server that lets AI agents operate Android phone screens over ADB, with zero dependencies （[中文](https://www.tolsai.com/zh/tools/adb-agent-kit-android-mcp)：adb-agent-kit：让 AI 智能体通过 ADB 操作 Android 手机界面的 MCP 服务器，无需额外依赖） `added 2026-12-13`
+- [SAGARIS](https://www.tolsai.com/tools/hot-sources-sagaris-6a0c1ad82185) — SAGARIS is an AI CRM and sales platform for B2B teams with dialers, AI receptionist and outreach tools. （[中文](https://www.tolsai.com/zh/tools/hot-sources-sagaris-6a0c1ad82185)：SAGARIS 是面向 B2B 团队的 AI CRM 与销售平台，集拨号器、AI 接待员和外联工具于一体。） `added 2026-12-13`
+- [Substrate](https://www.tolsai.com/tools/hot-sources-substrate-5f4449740e46) — A shared workspace where teams and AI agents work from the same messages, docs, and tasks. （[中文](https://www.tolsai.com/zh/tools/hot-sources-substrate-5f4449740e46)：Substrate 是一个让团队与 AI 代理在同一消息、文档和任务中协作的工作空间。） `added 2026-12-13`
+- [ClangNotch](https://www.tolsai.com/tools/hot-sources-clangnotch-19475c77da2c) — A macOS notch app that monitors and lets you respond to Claude Code, Codex and Gemini coding agents. （[中文](https://www.tolsai.com/zh/tools/hot-sources-clangnotch-19475c77da2c)：一款在 Mac 刘海区域实时监控并交互 Claude Code、Codex、Gemini 编码代理的 macOS 应用。） `added 2026-12-13`
 - [Open Bot Police](https://www.tolsai.com/tools/open-bot-police-agent-monitor) — Open Bot Police: open-source desktop monitor that checks Claude Code and Codex sessions in the background with a second model （[中文](https://www.tolsai.com/zh/tools/open-bot-police-agent-monitor)：Open Bot Police：在本机后台用第二个模型检查 Claude Code 和 Codex 会话的开源桌面监控工具） `added 2026-12-12`
 - [Hronika](https://www.tolsai.com/tools/hronika-agent-checkpoints) — Hronika: version control for AI agents that saves every inference and tool call as a checkpoint, with undo, redo and replay （[中文](https://www.tolsai.com/zh/tools/hronika-agent-checkpoints)：Hronika：面向 AI 智能体的版本控制，把每次推理和工具调用保存为检查点，可以撤销、重做和回放） `added 2026-12-12`
 - [Engram](https://www.tolsai.com/tools/engram-coding-agent-memory) — Engram: open-source persistent memory for AI coding agents, a Go binary with SQLite full-text search and MCP support （[中文](https://www.tolsai.com/zh/tools/engram-coding-agent-memory)：Engram：为编程智能体提供跨会话持久记忆的开源工具，基于 Go 和 SQLite 全文检索，支持 MCP） `added 2026-12-12`
