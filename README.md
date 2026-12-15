@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Khazix Skills](https://www.tolsai.com/tools/khazix-skills-agent-skills-collection) · [GitHub](https://github.com/KKKKhazix/khazix-skills) — Khazix Skills: seven practical Agent Skills for Claude Code, Codex and Cursor, including multi-model collaboration, goal setting and disk cleanup
-- [Cloudroom](https://www.tolsai.com/tools/cloudroom-cloud-coding-agents) · [GitHub](https://github.com/davidondrej/cloudroom) — Cloudroom: runs Claude Code, Codex, Pi and OpenCode in isolated cloud sandboxes, and moves running sessions between your computer and the cloud
-- [Memnos](https://www.tolsai.com/tools/memnos-shared-memory-coding-agents) · [GitHub](https://github.com/thameema/memnos) — Memnos: shared memory engine and live coordination bus for Claude Code, Codex, Cursor and other coding agents, self-hosted on PostgreSQL and pgvector
+- [OmniVoice](https://www.tolsai.com/tools/omnivoice-multilingual-voice-cloning-tts) · [GitHub](https://github.com/k2-fsa/OmniVoice) — OmniVoice: multilingual zero-shot text-to-speech model for 600+ languages, with voice cloning and voice design for multilingual narration
+- [text-to-cad](https://www.tolsai.com/tools/text-to-cad-ai-cad-plugin-coding-agents) · [GitHub](https://github.com/earthtojake/text-to-cad) — text-to-cad: CAD plugin that lets Claude Code, Codex and other coding agents design 3D parts from text, export STEP or STL and run manufacturing checks
+- [Grad](https://www.tolsai.com/tools/grad-open-source-post-training-stack) · [GitHub](https://github.com/gradiated/grad) — Grad: post-training stack for developers to train, evaluate and ship small task-specific models from production traces
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -134,6 +134,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) �
 
 ## AI 3D Model Generator
 
+- [Blender Skills](https://www.tolsai.com/tools/blender-skills-agent-skills-for-blender) — Blender Skills: skill pack for Blender artists that lets Cursor, Claude Code and Codex model, shade and render through Blender MCP （[中文](https://www.tolsai.com/zh/tools/blender-skills-agent-skills-for-blender)：Blender Skills：面向 Blender 创作者的开源技能包，让 Cursor、Claude Code、Codex 通过 Blender MCP 完成建模、材质和渲染） `added 2026-12-15`
+- [text-to-cad](https://www.tolsai.com/tools/text-to-cad-ai-cad-plugin-coding-agents) — text-to-cad: CAD plugin that lets Claude Code, Codex and other coding agents design 3D parts from text, export STEP or STL and run manufacturing checks （[中文](https://www.tolsai.com/zh/tools/text-to-cad-ai-cad-plugin-coding-agents)：text-to-cad：让 Claude Code、Codex 等编程智能体按文字描述设计 3D 零件的开源 CAD 插件，可导出 STEP、STL 并做制造检查） `added 2026-12-15`
 - [torno](https://www.tolsai.com/tools/torno-ai-cad-workbench-claude-code-build123d) — Desktop workbench for making CAD parts with Claude Code and build123d. （[中文](https://www.tolsai.com/zh/tools/torno-ai-cad-workbench-claude-code-build123d)：用 Claude Code 写 build123d 代码画 CAD 零件的桌面工作台。） `added 2026-11-27`
 - [LexiCAD](https://www.tolsai.com/tools/lexicad) — Describe a part in plain language and an AI agent builds parametric, printable CAD, checks it against your spec, and exports STEP/STL/3MF. （[中文](https://www.tolsai.com/zh/tools/lexicad)：用自然语言描述零件，AI Agent 生成参数化、可打印的 CAD，自动对照需求校验，并导出 STEP/STL/3MF。） `added 2026-11-17`
 - [MCP for Blender](https://www.tolsai.com/tools/mcp-for-blender) — Open-source MCP server and Blender add-on that lets Claude or any LLM build, edit and render 3D scenes in Blender by prompt. （[中文](https://www.tolsai.com/zh/tools/mcp-for-blender)：开源 MCP 服务器 + Blender 插件：用自然语言让 Claude 等大模型在 Blender 里建模、改场景和渲染。） `added 2026-11-14`
@@ -141,6 +143,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) �
 
 ## AI Agent
 
+- [Enio](https://www.tolsai.com/tools/enio-local-ai-agent-mac) — Enio: local AI agent that runs a model on your own computer, with tools and memory across conversations, and can act in Mac apps after you approve a plan （[中文](https://www.tolsai.com/zh/tools/enio-local-ai-agent-mac)：Enio：在自己电脑上运行本地模型的开源 AI 智能体，带工具、跨对话记忆，在 Mac 上可在你确认计划后操作应用） `added 2026-12-15`
 - [SoloRiff](https://www.tolsai.com/tools/soloriff-ai-sales-agent) — SoloRiff: AI sales agent that finds leads from your website, sends outreach, runs live product demos and books meetings （[中文](https://www.tolsai.com/zh/tools/soloriff-ai-sales-agent)：SoloRiff：AI 销售智能体，根据你的网站寻找潜在客户、发送外联邮件、进行实时产品演示并预约会议） `added 2026-12-13`
 - [Roma](https://www.tolsai.com/tools/roma-todo-list-for-ai-agents) — Roma: to-do list for AI agents that gathers tasks given to ChatGPT, Claude and other agents in one list, with Mac and iOS apps （[中文](https://www.tolsai.com/zh/tools/roma-todo-list-for-ai-agents)：Roma：面向 AI 智能体的待办清单，把交给 ChatGPT、Claude 等智能体的任务集中在一个列表里，支持 Mac 和 iOS） `added 2026-12-13`
 - [Stageflow](https://www.tolsai.com/tools/stageflow-multi-stage-agent-workflows) — Stageflow: runtime for multi-stage agent workflows defined in YAML, with typed handoffs, human gates, MCP and CI support （[中文](https://www.tolsai.com/zh/tools/stageflow-multi-stage-agent-workflows)：Stageflow：用 YAML 配置多阶段智能体工作流的运行时，支持类型化交接、人工审批节点、MCP 和 CI） `added 2026-12-13`
@@ -351,6 +354,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) �
 
 ## AI Code Assistant
 
+- [cocomem](https://www.tolsai.com/tools/cocomem-agent-session-memory-search) — cocomem: indexes past session logs of Claude Code, Codex and other coding agents on your machine so the agent can search its own history （[中文](https://www.tolsai.com/zh/tools/cocomem-agent-session-memory-search)：cocomem：在本机为 Claude Code、Codex 等编程智能体的历史会话建立索引，让智能体自己搜索过去的对话记录） `added 2026-12-15`
+- [TokenEconomizer](https://www.tolsai.com/tools/tokeneconomizer-coding-agent-cost-control) — TokenEconomizer: Microsoft's open-source plugin that learns from past sessions to cut the cost of coding agents such as Claude Code and Codex （[中文](https://www.tolsai.com/zh/tools/tokeneconomizer-coding-agent-cost-control)：TokenEconomizer：微软开源的编程智能体成本控制插件，从历史会话中学习仓库经验，减少 Claude Code、Codex 等工具的重复消耗） `added 2026-12-15`
 - [Memnos](https://www.tolsai.com/tools/memnos-shared-memory-coding-agents) — Memnos: shared memory engine and live coordination bus for Claude Code, Codex, Cursor and other coding agents, self-hosted on PostgreSQL and pgvector （[中文](https://www.tolsai.com/zh/tools/memnos-shared-memory-coding-agents)：Memnos：为 Claude Code、Codex、Cursor 等编程智能体提供共享记忆和实时协作总线，基于 PostgreSQL 与 pgvector 自托管） `added 2026-12-13`
 - [Khazix Skills](https://www.tolsai.com/tools/khazix-skills-agent-skills-collection) — Khazix Skills: seven practical Agent Skills for Claude Code, Codex and Cursor, including multi-model collaboration, goal setting and disk cleanup （[中文](https://www.tolsai.com/zh/tools/khazix-skills-agent-skills-collection)：Khazix Skills：数字生命卡兹克开源的 AI Skills 合集，包含多模型协作、目标定义、磁盘清理和研究报告等七个技能） `added 2026-12-13`
 - [Lumo Code](https://www.tolsai.com/tools/lumo-code-proton-coding-agent) — Lumo Code: Proton's open-source terminal coding agent that encrypts requests on your machine before sending them to servers in Switzerland and the EU （[中文](https://www.tolsai.com/zh/tools/lumo-code-proton-coding-agent)：Lumo Code：Proton 推出的开源终端编程智能体，请求在本机加密后发送到瑞士和欧盟的服务器） `added 2026-12-12`
@@ -465,6 +470,13 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) �
 
 ## AI Developer Tools
 
+- [YouTube Agent Skill](https://www.tolsai.com/tools/youtube-agent-skill-claude-channel-skills) — YouTube Agent Skill: eleven free Claude skills that write YouTube scripts, check titles and thumbnails, analyze audience retention and find Shorts in long videos （[中文](https://www.tolsai.com/zh/tools/youtube-agent-skill-claude-channel-skills)：YouTube Agent Skill：11 个免费的 Claude 技能，帮你写 YouTube 脚本、检查标题和缩略图、分析观众留存，并找出长视频里的 Shorts） `added 2026-12-15`
+- [Grad](https://www.tolsai.com/tools/grad-open-source-post-training-stack) — Grad: post-training stack for developers to train, evaluate and ship small task-specific models from production traces （[中文](https://www.tolsai.com/zh/tools/grad-open-source-post-training-stack)：Grad：面向开发者的开源模型后训练工具，用生产环境的调用记录训练、评估并部署执行单一任务的小模型） `added 2026-12-15`
+- [Scribe Assistant](https://www.tolsai.com/tools/hot-sources-scribe-assistant-4dff79f4769a) — A Chrome side panel AI assistant for transcribing audio, analyzing screenshots, and answering questions over local documents. （[中文](https://www.tolsai.com/zh/tools/hot-sources-scribe-assistant-4dff79f4769a)：A Chrome side panel AI assistant for transcribing audio, analyzing screenshots, and answering questions over local documents.） `added 2026-12-15`
+- [unc](https://www.tolsai.com/tools/hot-sources-unc-baf1bde9ad50) — Self-hosted orchestrator for coding agents with shared project memory, workflows, and mobile review UI. （[中文](https://www.tolsai.com/zh/tools/hot-sources-unc-baf1bde9ad50)：Self-hosted orchestrator for coding agents with shared project memory, workflows, and mobile review UI.） `added 2026-12-15`
+- [CodeNomad](https://www.tolsai.com/tools/hot-sources-codenomad-3a4ce5785e0e) — CodeNomad is a desktop, browser, and mobile workspace for running and managing OpenCode AI coding sessions. （[中文](https://www.tolsai.com/zh/tools/hot-sources-codenomad-3a4ce5785e0e)：CodeNomad is a desktop, browser, and mobile workspace for running and managing OpenCode AI coding sessions.） `added 2026-12-15`
+- [Nodmate](https://www.tolsai.com/tools/hot-sources-nodmate-0bbfb396ade5) — Open-source agent desk for reviewing agent work and approving or rejecting agent drafts. （[中文](https://www.tolsai.com/zh/tools/hot-sources-nodmate-0bbfb396ade5)：Open-source agent desk for reviewing agent work and approving or rejecting agent drafts.） `added 2026-12-15`
+- [Quota Router](https://www.tolsai.com/tools/hot-sources-quota-router-55eaa6bfdfd1) — Open-source plugin and staged workflow that routes AI coding agent tasks across model tiers to cut token burn. （[中文](https://www.tolsai.com/zh/tools/hot-sources-quota-router-55eaa6bfdfd1)：Open-source plugin and staged workflow that routes AI coding agent tasks across model tiers to cut token burn.） `added 2026-12-15`
 - [SidePulse](https://www.tolsai.com/tools/sidepulse-macbook-agent-status-lights) — SidePulse: eight RGB status lights in the MacBook Pro SD card slot that show whether Claude Code, Codex or other coding agents are working （[中文](https://www.tolsai.com/zh/tools/sidepulse-macbook-agent-status-lights)：SidePulse：装在 MacBook Pro SD 卡槽里的 8 颗 RGB 状态灯，显示 Claude Code、Codex 等编程智能体的工作状态） `added 2026-12-13`
 - [adb-agent-kit](https://www.tolsai.com/tools/adb-agent-kit-android-mcp) — adb-agent-kit: MCP server that lets AI agents operate Android phone screens over ADB, with zero dependencies （[中文](https://www.tolsai.com/zh/tools/adb-agent-kit-android-mcp)：adb-agent-kit：让 AI 智能体通过 ADB 操作 Android 手机界面的 MCP 服务器，无需额外依赖） `added 2026-12-13`
 - [SAGARIS](https://www.tolsai.com/tools/hot-sources-sagaris-6a0c1ad82185) — SAGARIS is an AI CRM and sales platform for B2B teams with dialers, AI receptionist and outreach tools. （[中文](https://www.tolsai.com/zh/tools/hot-sources-sagaris-6a0c1ad82185)：SAGARIS 是面向 B2B 团队的 AI CRM 与销售平台，集拨号器、AI 接待员和外联工具于一体。） `added 2026-12-13`
@@ -789,6 +801,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) �
 
 ## AI Models
 
+- [PixVerse V7](https://www.tolsai.com/tools/pixverse-v7) — PixVerse V7: PixVerse flagship AI video model that generates video with native audio in one pass and supports timestamps in prompts for dialogue, camera moves and cuts （[中文](https://www.tolsai.com/zh/tools/pixverse-v7)：PixVerse V7：PixVerse 旗舰 AI 视频生成模型，单次生成带原生音频的视频，支持在提示词中加时间戳控制对白、运镜和转场） `added 2026-12-15`
 - [MAI Realtime 1](https://www.tolsai.com/tools/mai-realtime-1) — MAI Realtime 1: Microsoft's first speech-to-speech model, listed at $0.01 per audio minute （[中文](https://www.tolsai.com/zh/tools/mai-realtime-1)：MAI Realtime 1：微软首个语音到语音模型，标价每音频分钟 0.01 美元） `added 2026-12-04`
 - [TabPFN-4](https://www.tolsai.com/tools/tabpfn-4-tabular-foundation-model) — TabPFN-4: a tabular foundation model for up to 10 million rows （[中文](https://www.tolsai.com/zh/tools/tabpfn-4-tabular-foundation-model)：TabPFN-4：面向表格数据、一次前向可处理最多约一千万行的基础模型） `added 2026-12-02`
 - [rustling](https://www.tolsai.com/tools/rustling-inkling-2-mini-apple-silicon-engine) — A fast local inference engine for Inkling 2 Mini on Apple silicon, built for coding agents. （[中文](https://www.tolsai.com/zh/tools/rustling-inkling-2-mini-apple-silicon-engine)：专为编程 Agent 做的 Apple 芯片本地推理引擎，只跑 Inkling 2 Mini。） `added 2026-11-26`
@@ -953,6 +966,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) �
 
 ## AI Speech-to-Text
 
+- [VidBee](https://www.tolsai.com/tools/vidbee-local-transcription-video-library) — VidBee: free open-source desktop video and audio library that downloads from 1,000+ sites, transcribes locally with speaker labels, and summarizes or translates with AI （[中文](https://www.tolsai.com/zh/tools/vidbee-local-transcription-video-library)：VidBee：免费开源的桌面视频与音频库，支持从 1000 多个网站下载，在本机转写并标注说话人，再用 AI 总结、翻译或提问） `added 2026-12-15`
 - [Wispr Flow](https://www.tolsai.com/tools/wispr-flow) — Wispr Flow: voice-to-text dictation that works in any app （[中文](https://www.tolsai.com/zh/tools/wispr-flow)：Wispr Flow：在任意应用中把口授转成清晰文字的语音输入工具） `added 2026-12-07`
 - [Keyvo](https://www.tolsai.com/tools/keyvo) — Keyvo: speak, then get cleaned-up text in place （[中文](https://www.tolsai.com/zh/tools/keyvo)：Keyvo：按住快捷键说话、在当前输入框打出清理后的文字） `added 2026-12-06`
 - [VoxFusion](https://www.tolsai.com/tools/voxfusion) — VoxFusion: free, open-source offline dictation for Mac and Windows （[中文](https://www.tolsai.com/zh/tools/voxfusion)：VoxFusion：免费开源的 Mac 与 Windows 本地听写） `added 2026-12-04`
@@ -1014,6 +1028,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-13](daily/2026-12-13.md) �
 
 ## AI Text-to-Speech
 
+- [OmniVoice](https://www.tolsai.com/tools/omnivoice-multilingual-voice-cloning-tts) — OmniVoice: multilingual zero-shot text-to-speech model for 600+ languages, with voice cloning and voice design for multilingual narration （[中文](https://www.tolsai.com/zh/tools/omnivoice-multilingual-voice-cloning-tts)：OmniVoice：支持 600 多种语言的开源零样本语音合成模型，可克隆声音、设计音色，适合多语种配音与小语种语音） `added 2026-12-15`
 - [Reprise](https://www.tolsai.com/tools/reprise-read-later-ai-narration-app) — Read-later app for iPhone and Mac that reads web articles aloud with an on-device AI voice. （[中文](https://www.tolsai.com/zh/tools/reprise-read-later-ai-narration-app)：iPhone/Mac 稍后读 App：用端侧 AI 语音把网页文章读给你听。） `added 2026-11-19`
 - [nano-edge-tts](https://www.tolsai.com/tools/nano-edge-tts-kokoro-decoder) — 1.75M-parameter decoder for Kokoro-82M TTS: about 33x faster decoding on one CPU thread with a 7 MB weight file. （[中文](https://www.tolsai.com/zh/tools/nano-edge-tts-kokoro-decoder)：Kokoro-82M 语音合成的 175 万参数解码器，单 CPU 线程解码快约 33 倍，权重仅 7 MB。） `added 2026-11-16`
 - [VieNeu-TTS](https://www.tolsai.com/tools/vieneu-tts-vietnamese-voice-cloning) — On-device Vietnamese text-to-speech with instant voice cloning, 48 kHz audio and real-time CPU inference. （[中文](https://www.tolsai.com/zh/tools/vieneu-tts-vietnamese-voice-cloning)：本地运行的越南语语音合成，支持即时声音克隆、48 kHz 音质和 CPU 实时推理。） `added 2026-11-15`
