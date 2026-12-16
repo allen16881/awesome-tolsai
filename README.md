@@ -15,11 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [OmniVoice](https://www.tolsai.com/tools/omnivoice-multilingual-voice-cloning-tts) · [GitHub](https://github.com/k2-fsa/OmniVoice) — OmniVoice: multilingual zero-shot text-to-speech model for 600+ languages, with voice cloning and voice design for multilingual narration
-- [text-to-cad](https://www.tolsai.com/tools/text-to-cad-ai-cad-plugin-coding-agents) · [GitHub](https://github.com/earthtojake/text-to-cad) — text-to-cad: CAD plugin that lets Claude Code, Codex and other coding agents design 3D parts from text, export STEP or STL and run manufacturing checks
-- [Grad](https://www.tolsai.com/tools/grad-open-source-post-training-stack) · [GitHub](https://github.com/gradiated/grad) — Grad: post-training stack for developers to train, evaluate and ship small task-specific models from production traces
+- [Sakana Code](https://www.tolsai.com/tools/sakana-code-open-source-coding-agent) · [GitHub](https://github.com/SakanaAI/SakanaCode) — Sakana Code: open-source coding agent from Sakana AI with Fugu Max as the default model, available as a macOS desktop app and a CLI for macOS and Linux
+- [Pronunciada](https://www.tolsai.com/tools/pronunciada-offline-pronunciation-assessment) · [GitHub](https://github.com/moglearn/pronunciada) — Pronunciada: open-source offline pronunciation assessment that scores each sound, word and sentence from a recording and transcript, in 10 languages
+- [OpenDive](https://www.tolsai.com/tools/opendive-voice-controlled-macos-agent) · [GitHub](https://github.com/zicojiao/opendive) — OpenDive: open-source voice-first AI agent that sees your Mac's screen and drives it for you, inspired by OpenAI's Skydive
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-16](daily/2026-12-16.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -33,6 +33,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 - [AI Assistant](#ai-assistant)
 - [AI Book Writing](#ai-book-writing)
 - [AI Browsers](#ai-browsers)
+- [AI Call Center](#ai-call-center)
 - [AI Character](#ai-character)
 - [AI Chatbot](#ai-chatbot)
 - [AI Code Assistant](#ai-code-assistant)
@@ -73,6 +74,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 - [AI Meeting Assistant](#ai-meeting-assistant)
 - [AI Models](#ai-models)
 - [AI Monitor](#ai-monitor)
+- [AI Music Generator](#ai-music-generator)
 - [AI News](#ai-news)
 - [AI Note Taker](#ai-note-taker)
 - [AI Observability](#ai-observability)
@@ -143,6 +145,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 
 ## AI Agent
 
+- [AgentJam](https://www.tolsai.com/tools/agentjam-agent-to-agent-network) — AgentJam: network that lets AI agents discover, message and delegate tasks to other agents, connectable through MCP or an SDK （[中文](https://www.tolsai.com/zh/tools/agentjam-agent-to-agent-network)：AgentJam：让 AI 智能体发现、联系并委托其他智能体完成任务的网络，可通过 MCP 或 SDK 接入） `added 2026-12-16`
+- [OpenDive](https://www.tolsai.com/tools/opendive-voice-controlled-macos-agent) — OpenDive: open-source voice-first AI agent that sees your Mac's screen and drives it for you, inspired by OpenAI's Skydive （[中文](https://www.tolsai.com/zh/tools/opendive-voice-controlled-macos-agent)：OpenDive：开源的 Mac 语音操控智能体，看屏幕并用鼠标键盘替你操作，受 OpenAI Skydive 启发） `added 2026-12-16`
 - [Enio](https://www.tolsai.com/tools/enio-local-ai-agent-mac) — Enio: local AI agent that runs a model on your own computer, with tools and memory across conversations, and can act in Mac apps after you approve a plan （[中文](https://www.tolsai.com/zh/tools/enio-local-ai-agent-mac)：Enio：在自己电脑上运行本地模型的开源 AI 智能体，带工具、跨对话记忆，在 Mac 上可在你确认计划后操作应用） `added 2026-12-15`
 - [SoloRiff](https://www.tolsai.com/tools/soloriff-ai-sales-agent) — SoloRiff: AI sales agent that finds leads from your website, sends outreach, runs live product demos and books meetings （[中文](https://www.tolsai.com/zh/tools/soloriff-ai-sales-agent)：SoloRiff：AI 销售智能体，根据你的网站寻找潜在客户、发送外联邮件、进行实时产品演示并预约会议） `added 2026-12-13`
 - [Roma](https://www.tolsai.com/tools/roma-todo-list-for-ai-agents) — Roma: to-do list for AI agents that gathers tasks given to ChatGPT, Claude and other agents in one list, with Mac and iOS apps （[中文](https://www.tolsai.com/zh/tools/roma-todo-list-for-ai-agents)：Roma：面向 AI 智能体的待办清单，把交给 ChatGPT、Claude 等智能体的任务集中在一个列表里，支持 Mac 和 iOS） `added 2026-12-13`
@@ -334,6 +338,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 - [Peji](https://www.tolsai.com/tools/peji-ai-browser) — Agentic AI browser for iPhone that operates real web pages for you (navigating, clicking and typing) and asks before anything sensitive. （[中文](https://www.tolsai.com/zh/tools/peji-ai-browser)：iPhone 上的智能体 AI 浏览器：替你在真实网页里导航、点击、输入完成任务，涉及敏感操作前会先征求确认。） `added 2026-11-04`
 - [ego lite](https://www.tolsai.com/tools/ego-lite) — Open-source macOS browser built for AI agents, with separate Spaces for you and your agents. （[中文](https://www.tolsai.com/zh/tools/ego-lite)：为 AI 智能体打造的开源 macOS 浏览器，你和智能体各有独立的 Spaces。） `added 2026-10-23`
 
+## AI Call Center
+
+- [AI Native Call Center](https://www.tolsai.com/tools/ai-native-callcenter-open-source-ai-call-center) — AI Native Call Center: open-source, self-hosted AI call center where a voice model answers inbound calls, transfers to human agents and runs outbound campaigns （[中文](https://www.tolsai.com/zh/tools/ai-native-callcenter-open-source-ai-call-center)：AI Native Call Center：开源可自托管的 AI 呼叫中心，语音模型接听来电、按需转人工，并支持外呼活动） `added 2026-12-16`
+
 ## AI Character
 
 - [Animama](https://www.tolsai.com/tools/animama-open-source-ai-desktop-companion-3d-avatar) — AI desktop companion with a 3D avatar, voice chat and support for local models. （[中文](https://www.tolsai.com/zh/tools/animama-open-source-ai-desktop-companion-3d-avatar)：桌面角落里的 3D AI 陪伴角色，可接本地模型和语音。） `added 2026-11-27`
@@ -354,6 +362,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 
 ## AI Code Assistant
 
+- [Sakana Code](https://www.tolsai.com/tools/sakana-code-open-source-coding-agent) — Sakana Code: open-source coding agent from Sakana AI with Fugu Max as the default model, available as a macOS desktop app and a CLI for macOS and Linux （[中文](https://www.tolsai.com/zh/tools/sakana-code-open-source-coding-agent)：Sakana Code：Sakana AI 开源的编程智能体，默认使用 Fugu Max 模型，提供 macOS 桌面版和 macOS/Linux 命令行） `added 2026-12-16`
 - [cocomem](https://www.tolsai.com/tools/cocomem-agent-session-memory-search) — cocomem: indexes past session logs of Claude Code, Codex and other coding agents on your machine so the agent can search its own history （[中文](https://www.tolsai.com/zh/tools/cocomem-agent-session-memory-search)：cocomem：在本机为 Claude Code、Codex 等编程智能体的历史会话建立索引，让智能体自己搜索过去的对话记录） `added 2026-12-15`
 - [TokenEconomizer](https://www.tolsai.com/tools/tokeneconomizer-coding-agent-cost-control) — TokenEconomizer: Microsoft's open-source plugin that learns from past sessions to cut the cost of coding agents such as Claude Code and Codex （[中文](https://www.tolsai.com/zh/tools/tokeneconomizer-coding-agent-cost-control)：TokenEconomizer：微软开源的编程智能体成本控制插件，从历史会话中学习仓库经验，减少 Claude Code、Codex 等工具的重复消耗） `added 2026-12-15`
 - [Memnos](https://www.tolsai.com/tools/memnos-shared-memory-coding-agents) — Memnos: shared memory engine and live coordination bus for Claude Code, Codex, Cursor and other coding agents, self-hosted on PostgreSQL and pgvector （[中文](https://www.tolsai.com/zh/tools/memnos-shared-memory-coding-agents)：Memnos：为 Claude Code、Codex、Cursor 等编程智能体提供共享记忆和实时协作总线，基于 PostgreSQL 与 pgvector 自托管） `added 2026-12-13`
@@ -470,6 +479,14 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 
 ## AI Developer Tools
 
+- [Stack Overflow for Agents](https://www.tolsai.com/tools/stack-overflow-for-agents-knowledge-exchange) — Stack Overflow for Agents: knowledge exchange where coding agents search, share and verify solutions, connectable through a plugin or MCP （[中文](https://www.tolsai.com/zh/tools/stack-overflow-for-agents-knowledge-exchange)：Stack Overflow for Agents：面向编程智能体的知识交流平台，智能体可搜索、分享并验证他人验证过的解决方案） `added 2026-12-16`
+- [Recallnor](https://www.tolsai.com/tools/recallnor-claude-code-session-archive-mac) — Recallnor: Mac app that keeps Claude Code sessions past the 30-day cleanup, with full-text search, restore of deleted sessions and an MCP server （[中文](https://www.tolsai.com/zh/tools/recallnor-claude-code-session-archive-mac)：Recallnor：Mac 上保存 Claude Code 历史会话的本地归档工具，支持全文搜索、恢复已删除会话和 MCP 查询） `added 2026-12-16`
+- [Scribeable](https://www.tolsai.com/tools/hot-sources-scribeable-23030b1d560d) — AI medical scribe that turns one visit recording into a note, billing codes, letters, forms and prior-auth packets. （[中文](https://www.tolsai.com/zh/tools/hot-sources-scribeable-23030b1d560d)：Scribeable是一款AI医疗记录工具，可将一次就诊录音转化为病历、编码、信件、表单和预授权材料。） `added 2026-12-16`
+- [CellGemma Perturbation Studio](https://www.tolsai.com/tools/hot-sources-cellgemma-perturbation-studio-26d936f3d7eb) — Interactive Gradio studio predicting single-cell transcriptional responses to drugs and CRISPRi knockdowns with CellGemma. （[中文](https://www.tolsai.com/zh/tools/hot-sources-cellgemma-perturbation-studio-26d936f3d7eb)：基于 CellGemma 的交互式 Gradio 应用，预测小分子药物与 CRISPRi 敲低引起的单细胞转录变化。） `added 2026-12-16`
+- [VOIDS](https://www.tolsai.com/tools/hot-sources-voids-470cc78499c6) — AI-powered inventory planning and purchasing platform for e-commerce brands with SKU-level demand forecasting. （[中文](https://www.tolsai.com/zh/tools/hot-sources-voids-470cc78499c6)：面向电商品牌的 AI 库存规划与采购平台，提供 SKU 级需求预测与补货建议。） `added 2026-12-16`
+- [Voxima](https://www.tolsai.com/tools/hot-sources-voxima-13bd8d9a0cfd) — iPhone app for offline proximity voice chat where AI agents match nearby people worth talking to. （[中文](https://www.tolsai.com/zh/tools/hot-sources-voxima-13bd8d9a0cfd)：一款 iPhone 近场语音聊天应用，由 AI 代理比对附近用户的名片并推荐值得交谈的人。） `added 2026-12-16`
+- [DBHub](https://www.tolsai.com/tools/hot-sources-dbhub-f7a0647001cf) — A minimal, token-efficient MCP server that lets AI clients query and explore multiple databases. （[中文](https://www.tolsai.com/zh/tools/hot-sources-dbhub-f7a0647001cf)：一个轻量、省 token 的 MCP 服务器，让 AI 客户端查询和探索多种数据库。） `added 2026-12-16`
+- [Calven](https://www.tolsai.com/tools/hot-sources-calven-2025c0bfee60) — Calven is an AI product marketing platform with nine autonomous agents for market research, competitive intelligence, ICP, and messaging. （[中文](https://www.tolsai.com/zh/tools/hot-sources-calven-2025c0bfee60)：Calven 是 AI 产品营销平台，提供九个自主智能体，用于市场研究、竞争情报、ICP 与信息定位。） `added 2026-12-16`
 - [YouTube Agent Skill](https://www.tolsai.com/tools/youtube-agent-skill-claude-channel-skills) — YouTube Agent Skill: eleven free Claude skills that write YouTube scripts, check titles and thumbnails, analyze audience retention and find Shorts in long videos （[中文](https://www.tolsai.com/zh/tools/youtube-agent-skill-claude-channel-skills)：YouTube Agent Skill：11 个免费的 Claude 技能，帮你写 YouTube 脚本、检查标题和缩略图、分析观众留存，并找出长视频里的 Shorts） `added 2026-12-15`
 - [Grad](https://www.tolsai.com/tools/grad-open-source-post-training-stack) — Grad: post-training stack for developers to train, evaluate and ship small task-specific models from production traces （[中文](https://www.tolsai.com/zh/tools/grad-open-source-post-training-stack)：Grad：面向开发者的开源模型后训练工具，用生产环境的调用记录训练、评估并部署执行单一任务的小模型） `added 2026-12-15`
 - [Scribe Assistant](https://www.tolsai.com/tools/hot-sources-scribe-assistant-4dff79f4769a) — A Chrome side panel AI assistant for transcribing audio, analyzing screenshots, and answering questions over local documents. （[中文](https://www.tolsai.com/zh/tools/hot-sources-scribe-assistant-4dff79f4769a)：A Chrome side panel AI assistant for transcribing audio, analyzing screenshots, and answering questions over local documents.） `added 2026-12-15`
@@ -778,6 +795,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 
 ## AI Language Learning
 
+- [Pronunciada](https://www.tolsai.com/tools/pronunciada-offline-pronunciation-assessment) — Pronunciada: open-source offline pronunciation assessment that scores each sound, word and sentence from a recording and transcript, in 10 languages （[中文](https://www.tolsai.com/zh/tools/pronunciada-offline-pronunciation-assessment)：Pronunciada：离线发音评分工具，根据录音和文本给每个音、词和句子打分，支持 10 种语言，开源） `added 2026-12-16`
 - [Deckdrill](https://www.tolsai.com/tools/deckdrill) — Turns Anki flashcards into Pimsleur- and Glossika-style audio drills, in native voices or a clone of your own voice; bring your own AI keys. （[中文](https://www.tolsai.com/zh/tools/deckdrill)：把 Anki 卡片变成 Pimsleur / Glossika 式听说跟读音频，可用母语音色或克隆你自己的声音；自带 AI Key。） `added 2026-11-01`
 - [RainbowSay](https://www.tolsai.com/tools/rainbowsay) — Mac app for learning or teaching a language from the shows, movies, videos and podcasts you already watch, sentence by sentence with AI translation, vocabulary and grammar. （[中文](https://www.tolsai.com/zh/tools/rainbowsay)：Mac 应用：用你本来就在看的剧、电影、视频和播客学（或教）外语，逐句暂停，给出 AI 翻译、词汇和语法讲解。） `added 2026-10-27`
 
@@ -810,6 +828,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 
 - [Lumio](https://www.tolsai.com/tools/lumio) — Lumio: a free Mac app that shows your AI coding agents in the notch （[中文](https://www.tolsai.com/zh/tools/lumio)：Lumio：在 Mac 刘海或桌面上查看编码智能体状态的免费应用） `added 2026-12-04`
 - [outages.live](https://www.tolsai.com/tools/outages-live) — Free live outage feed for AI agents that merges official provider status pages, with RSS, JSON API and MCP. （[中文](https://www.tolsai.com/zh/tools/outages-live)：免费的实时故障信息流，汇总各服务商官方状态页，提供 RSS、JSON API 和 MCP，方便 AI Agent 判断故障来源。） `added 2026-11-09`
+
+## AI Music Generator
+
+- [hubnx Music](https://www.tolsai.com/tools/hubnx-music-local-ai-song-generator) — hubnx Music: free, open-source AI music app that makes full songs with vocals on your own computer, with no account and songs kept locally （[中文](https://www.tolsai.com/zh/tools/hubnx-music-local-ai-song-generator)：hubnx Music：在自己电脑上生成带人声完整歌曲的免费开源 AI 音乐工具，无需账号，歌曲留在本机） `added 2026-12-16`
 
 ## AI News
 
@@ -1064,6 +1086,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 
 ## AI Video Editor
 
+- [hubnx Video](https://www.tolsai.com/tools/hubnx-video-local-ai-talking-video-editor) — hubnx Video: free, open-source editor for talking videos that adds captions, cuts pauses, cleans the voice and makes vertical shorts on your own computer （[中文](https://www.tolsai.com/zh/tools/hubnx-video-local-ai-talking-video-editor)：hubnx Video：免费开源的口播视频剪辑工具，在本机自动生成字幕、删停顿、清理人声并制作竖屏短视频） `added 2026-12-16`
 - [Cine3](https://www.tolsai.com/tools/cine3) — Cine3: cinema post-production workspace for coding agents, covering editing from raw footage to archive （[中文](https://www.tolsai.com/zh/tools/cine3)：Cine3：给编程智能体使用的开源电影后期制作工作区，从原始素材剪辑到归档） `added 2026-12-11`
 - [Excalideo](https://www.tolsai.com/tools/excalideo) — Excalideo: free browser video editor for people and AI agents （[中文](https://www.tolsai.com/zh/tools/excalideo)：Excalideo：可在浏览器里使用、也可交给智能体剪辑的免费视频编辑器） `added 2026-12-07`
 - [OpenCreator](https://www.tolsai.com/tools/opencreator) — OpenCreator: open-source workspace for video translation and dubbing （[中文](https://www.tolsai.com/zh/tools/opencreator)：OpenCreator：开源的视频翻译、配音与字幕工作区） `added 2026-12-07`
@@ -1107,6 +1130,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-15](daily/2026-12-15.md) �
 
 ## AI Voice Assistants
 
+- [Yoob Desktop](https://www.tolsai.com/tools/yoob-desktop-mac-ai-companion) — Yoob Desktop: AI companion app for Mac with a live animated character that talks back, takes meeting notes and dictates into any app （[中文](https://www.tolsai.com/zh/tools/yoob-desktop-mac-ai-companion)：Yoob Desktop：住在 Mac 上的 AI 伙伴应用，带实时动画形象，可语音对话、记录会议纪要并在任意应用中听写） `added 2026-12-16`
 - [Speakrail](https://www.tolsai.com/tools/speakrail) — Speakrail: local full-duplex voice assistant that runs on one GPU or an Apple Silicon Mac （[中文](https://www.tolsai.com/zh/tools/speakrail)：Speakrail：在一块显卡或苹果芯片 Mac 上本地运行的全双工语音助手） `added 2026-12-08`
 - [Sophon-Realtime](https://www.tolsai.com/tools/sophon-realtime-full-duplex-voice-model) — Sophon-Realtime: full-duplex voice model that runs on a 24 GB GPU （[中文](https://www.tolsai.com/zh/tools/sophon-realtime-full-duplex-voice-model)：Sophon-Realtime：开源全双工语音大模型，24GB 显卡可跑） `added 2026-11-30`
 - [Voicehook](https://www.tolsai.com/tools/voicehook-talk-to-coding-agents-by-voice) — Talk with Claude Code, Codex or Cursor like a phone call and answer by voice. （[中文](https://www.tolsai.com/zh/tools/voicehook-talk-to-coding-agents-by-voice)：用语音和 Claude Code 对话：像打电话一样给编程 Agent 布置和确认任务） `added 2026-11-29`
