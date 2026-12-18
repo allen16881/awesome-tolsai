@@ -1253,3 +1253,4 @@ All daily lists: [daily/](daily/) Â· Latest: [2026-12-17](daily/2026-12-17.md) Â
 This list is updated from the TolsAI daily run. Information comes from each project's official site or README; please open an issue if something is out of date.
 
 License: CC0-1.0 for the list text.
+- [2026-12-18](daily/2026-12-18.md) (17 tools)
