@@ -1253,6 +1253,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-17](daily/2026-12-17.md) �
 This list is updated from the TolsAI daily run. Information comes from each project's official site or README; please open an issue if something is out of date.
 
 License: CC0-1.0 for the list text.
+- [2026-12-21](daily/2026-12-21.md) — 12 tools (Open-Source Picks: MRNote, Tokedex, Grad)
 - [2026-12-20](daily/2026-12-20.md) — 12 curated AI tools (Open-Source Picks: Zword, Omega, Baku)
 - [2026-12-19](daily/2026-12-19.md) — Freefall, DeskDive, OpenQodex, Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5 (+6 more)
 - [2026-12-18](daily/2026-12-18.md) (17 tools)
