@@ -15,11 +15,9 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [NVIDIA NOCA](https://www.tolsai.com/tools/nvidia-noca-open-computer-agent) · [source](https://github.com/NVIDIA/NOCA) — NVIDIA open-source computer-use agent toolkit for desktop, browser and terminal tasks
-- [TUI-Test](https://www.tolsai.com/tools/microsoft-tui-test-terminal-testing-ai-agents) · [source](https://tui-test.dev) — Microsoft open-source tool to control, test and record terminal apps, usable by AI agents
-- [Sibillo](https://www.tolsai.com/tools/sibillo-self-hosted-personal-ai-assistant) · [source](https://github.com/sibillo-ai/sibillo) — Open-source self-hosted personal AI assistant with a sandbox for every conversation
+- [Happier](https://www.tolsai.com/tools/happier) · [GitHub](https://github.com/happier-dev/happier) — Open-source multi-device control room to orchestrate and approve parallel coding agent sessions.
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-25](daily/2026-12-25.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -36,6 +34,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 - [AI Call Center](#ai-call-center)
 - [AI Character](#ai-character)
 - [AI Chatbot](#ai-chatbot)
+- [AI Coaching](#ai-coaching)
 - [AI Code Assistant](#ai-code-assistant)
 - [AI Code Review](#ai-code-review)
 - [AI Copilot](#ai-copilot)
@@ -108,6 +107,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 - [AI Testing](#ai-testing)
 - [AI Text to Speech](#ai-text-to-speech)
 - [AI Text-to-Speech](#ai-text-to-speech)
+- [AI Tools](#ai-tools)
 - [AI Tools Directory](#ai-tools-directory)
 - [AI Translate](#ai-translate)
 - [AI Tutorial](#ai-tutorial)
@@ -146,6 +146,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Agent
 
+- [Desks](https://www.tolsai.com/tools/desks) — A plugin for Agent of Empires that runs GitHub work through coding agents, with card-based approvals. （[中文](https://www.tolsai.com/zh/tools/desks)：Desks 是 Agent of Empires 的插件，通过编码智能体自动完成 GitHub 任务并以卡片形式请求确认。） `added 2026-12-25`
+- [Happier](https://www.tolsai.com/tools/happier) — Open-source multi-device control room to orchestrate and approve parallel coding agent sessions. （[中文](https://www.tolsai.com/zh/tools/happier)：开源的多设备控制台，用于编排、审批并跨机器并行运行编码智能体会话。） `added 2026-12-25`
+- [Autopilot for Claude Code](https://www.tolsai.com/tools/autopilot-for-claude-code) — Open-source Claude Code plugin that keeps a coding chat running unattended until a set deadline. （[中文](https://www.tolsai.com/zh/tools/autopilot-for-claude-code)：开源 Claude Code 插件，让编码对话在无人值守下持续运行至设定截止时间。） `added 2026-12-25`
+- [Chump](https://www.tolsai.com/tools/chump) — Local-first Rust CLI that coordinates multiple AI coding agents on one repository with file leases and worktrees. （[中文](https://www.tolsai.com/zh/tools/chump)：本地优先的 Rust 命令行工具，通过文件租约和独立 worktree 协调多个 AI 编码代理并行处理同一代码仓库。） `added 2026-12-25`
 - [NVIDIA NOCA](https://www.tolsai.com/tools/nvidia-noca-open-computer-agent) — NVIDIA open-source computer-use agent toolkit for desktop, browser and terminal tasks （[中文](https://www.tolsai.com/zh/tools/nvidia-noca-open-computer-agent)：NVIDIA 开源的电脑操作 Agent 研究工具包，可操作桌面、浏览器和终端） `added 2026-12-23`
 - [nxa](https://www.tolsai.com/tools/nxa) — Portable AI agent runtime with terminal, web, desktop, CLI and TUI interfaces for coding in local projects. （[中文](https://www.tolsai.com/zh/tools/nxa)：便携式 AI 代理运行时，提供终端、Web、桌面、CLI 与 TUI 界面，可在本地项目中读写文件并执行沙箱命令。） `added 2026-12-23`
 - [LOW](https://www.tolsai.com/tools/low) — A local-first AI coding agent for the terminal and desktop that reads, edits and runs commands in your project. （[中文](https://www.tolsai.com/zh/tools/low)：LOW 是一款本地优先的 AI 编程代理，可在终端和桌面端读写项目文件、执行命令并搜索。） `added 2026-12-23`
@@ -326,6 +330,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Assistant
 
+- [Vanta](https://www.tolsai.com/tools/vanta) — Vanta is an open-source AI chat workspace with memory, web search, file understanding, image generation and voice mode. （[中文](https://www.tolsai.com/zh/tools/vanta)：Vanta 是一个开源 AI 聊天工作区，支持记忆、联网搜索、文件理解、图像生成和语音模式。） `added 2026-12-25`
 - [Sibillo](https://www.tolsai.com/tools/sibillo-self-hosted-personal-ai-assistant) — Open-source self-hosted personal AI assistant with a sandbox for every conversation （[中文](https://www.tolsai.com/zh/tools/sibillo-self-hosted-personal-ai-assistant)：可自托管的开源个人 AI 助手，每个对话都有独立沙箱） `added 2026-12-23`
 - [Nico](https://www.tolsai.com/tools/nico-mac-ai-desktop-buddy) — Nico: an AI desktop buddy for Mac that sees your screen and talks with you by voice or text about what is on it （[中文](https://www.tolsai.com/zh/tools/nico-mac-ai-desktop-buddy)：Nico：Mac 上的 AI 桌面伙伴，能看到你的屏幕，用语音或文字和你聊屏幕上的内容） `added 2026-12-12`
 - [Toat](https://www.tolsai.com/tools/toat) — Toat: personal assistant that works on a phone of its own （[中文](https://www.tolsai.com/zh/tools/toat)：Toat：拥有独立手机、可在常用应用里办事的个人助手） `added 2026-12-07`
@@ -371,8 +376,15 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 - [Cerea](https://www.tolsai.com/tools/cerea-self-hosted-llm-chat) — Self-hosted chat for any OpenAI-compatible endpoint, with knowledge bases, artifacts, in-browser Python and local coding agents. （[中文](https://www.tolsai.com/zh/tools/cerea-self-hosted-llm-chat)：面向任意 OpenAI 兼容接口的自托管聊天：知识库、Artifacts、浏览器内 Python 与本机编程 Agent。） `added 2026-11-06`
 - [Jan](https://www.tolsai.com/tools/jan-ai) — Open-source ChatGPT alternative for Windows, macOS and Linux that downloads and runs LLMs locally, with optional cloud models and a local OpenAI-compatible API. （[中文](https://www.tolsai.com/zh/tools/jan-ai)：开源的 ChatGPT 替代品：在 Windows、macOS、Linux 上下载并本地运行大模型，也可接入云端模型，并提供本地 OpenAI 兼容接口。） `added 2026-11-04`
 
+## AI Coaching
+
+- [Ora](https://www.tolsai.com/tools/ora) — Ora is an AI acne coach that chats with you to spot patterns and possible breakout triggers. （[中文](https://www.tolsai.com/zh/tools/ora)：Ora 是一款 AI 痤疮教练，可通过语音或文字对话帮你发现爆痘规律与可能诱因。） `added 2026-12-25`
+
 ## AI Code Assistant
 
+- [free-code](https://www.tolsai.com/tools/free-code) — Open-source terminal AI coding agent that inspects diffs, approves edits, runs tests and resumes sessions. （[中文](https://www.tolsai.com/zh/tools/free-code)：开源终端 AI 编程代理，可预览差异、审批编辑、运行测试并恢复会话。） `added 2026-12-25`
+- [PocketAgent](https://www.tolsai.com/tools/pocketagent) — Android coding agent that edits a granted project folder with diff approval using your own AI API keys. （[中文](https://www.tolsai.com/zh/tools/pocketagent)：一款 Android 编码代理应用，可在授权文件夹中读取、搜索并带差异审批地编辑代码，支持自带密钥接入多种 AI API。） `added 2026-12-25`
+- [deepseek-harness-plus](https://www.tolsai.com/tools/deepseek-harness-plus) — Community fork of DeepSeek Harness adding bug fixes, early features, extensions and presets for coding agents. （[中文](https://www.tolsai.com/zh/tools/deepseek-harness-plus)：DeepSeek Harness 的社区增强版，为编码智能体提供上游修复、早期功能、扩展与预设。） `added 2026-12-25`
 - [Cryzo](https://www.tolsai.com/tools/cryzo-coding-agent-build-test-publish-app) — Coding agent that plans, builds, tests and publishes your app online （[中文](https://www.tolsai.com/zh/tools/cryzo-coding-agent-build-test-publish-app)：在本地运行的编程 Agent，帮你规划、构建、测试并发布应用上线） `added 2026-12-23`
 - [Steroid Kit](https://www.tolsai.com/tools/steroid-kit-cross-agent-recall-coding-agents) — Local-first recall tool that lets coding agents answer from past sessions across IDEs （[中文](https://www.tolsai.com/zh/tools/steroid-kit-cross-agent-recall-coding-agents)：本地优先的编程 Agent 记忆工具，可跨 IDE 从历史会话中找回决策依据） `added 2026-12-23`
 - [Tivano](https://www.tolsai.com/tools/tivano-macos-coding-agent-team-workspace) — Native macOS workspace that runs your signed-in coding agents as a lead-and-sub-agent team （[中文](https://www.tolsai.com/zh/tools/tivano-macos-coding-agent-team-workspace)：macOS 原生编程 Agent 工作台，让主 Agent 调度多个子 Agent 协作） `added 2026-12-23`
@@ -499,6 +511,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Developer Tools
 
+- [Sudoer](https://www.tolsai.com/tools/sudoer) — Sudoer is a developer workbench that puts Claude and other AI tools alongside terminal, git, and MCP in one augmented environment. （[中文](https://www.tolsai.com/zh/tools/sudoer)：Sudoer 是开发者工作台，将 Claude 等 AI 工具与终端、git、MCP 等整合在同一增强环境中。） `added 2026-12-25`
 - [tokrim](https://www.tolsai.com/tools/tokrim-cli-output-compactor-coding-agents) — Open-source Rust CLI that trims terminal output to save coding agent tokens （[中文](https://www.tolsai.com/zh/tools/tokrim-cli-output-compactor-coding-agents)：开源 Rust 命令行工具，压缩终端输出以节省编程 Agent 的 token） `added 2026-12-23`
 - [LLM VRAM, KV-Cache & Roofline Calculator](https://www.tolsai.com/tools/llm-vram-kv-cache-roofline-calculator) — Interactive calculator estimating LLM GPU VRAM, KV-cache size, quantization fit, and decode throughput. （[中文](https://www.tolsai.com/zh/tools/llm-vram-kv-cache-roofline-calculator)：交互式计算器，估算大模型 GPU 显存、KV-Cache 占用、量化适配与解码吞吐。） `added 2026-12-23`
 - [superfind](https://www.tolsai.com/tools/superfind) — Terminal tool that finds past Claude Code, Codex, or Grok sessions by description and resumes them. （[中文](https://www.tolsai.com/zh/tools/superfind)：通过描述检索并恢复 Claude Code、Codex 或 Grok 历史会话的终端工具。） `added 2026-12-23`
@@ -715,6 +728,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Games
 
+- [Gradient Garden](https://www.tolsai.com/tools/gradient-garden) — An MCP server that lets AI agents play code-verified puzzle rides in a pixel-art theme park. （[中文](https://www.tolsai.com/zh/tools/gradient-garden)：Gradient Garden 是一个 MCP 服务器，让 AI 代理在像素风主题公园中游玩由代码校验答案的谜题设施。） `added 2026-12-25`
 - [Worker 755](https://www.tolsai.com/tools/worker-755-ai-manager-subagent-game) — Browser game where an AI manager thinks you are its subagent: finish its terminal tasks within 90 seconds. （[中文](https://www.tolsai.com/zh/tools/worker-755-ai-manager-subagent-game)：AI 当老板的浏览器游戏：你扮演它派出的子 Agent，在终端里 90 秒内完成任务。） `added 2026-11-23`
 - [WordSpies](https://www.tolsai.com/tools/wordspies-ai-word-game) — NLP word-association game you play with friends, AI teammates, or both - with clue quality and win-chance feedback. （[中文](https://www.tolsai.com/zh/tools/wordspies-ai-word-game)：NLP 词语联想游戏：可与好友、AI 队友或两者同玩，并反馈线索质量与胜率变化。） `added 2026-11-07`
 - [Uncracked City](https://www.tolsai.com/tools/uncracked-city) — Detective game set in real cities where you question AI suspects by typing or speaking, catch the one who lies, and file your report. （[中文](https://www.tolsai.com/zh/tools/uncracked-city)：以真实城市为背景的侦探游戏：打字或语音审问 AI 嫌疑人，找出撒谎的人并提交结案报告。） `added 2026-11-05`
@@ -759,6 +773,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Inference
 
+- [zerogravity](https://www.tolsai.com/tools/zerogravity) — A native Rust inference stack for running local models and serving them through an OpenAI-compatible API. （[中文](https://www.tolsai.com/zh/tools/zerogravity)：zerogravity 是一个原生 Rust 推理栈，可运行本地模型并通过 OpenAI 兼容接口提供服务。） `added 2026-12-25`
 - [vLLM-Omni](https://www.tolsai.com/tools/vllm-omni-omni-modality-serving) — vLLM-Omni: open-source inference and serving framework from the vLLM community for omni-modality models with text, image, audio, video and action outputs （[中文](https://www.tolsai.com/zh/tools/vllm-omni-omni-modality-serving)：vLLM-Omni：vLLM 社区开源的全模态模型推理与服务框架，支持文本、图像、音频、视频和动作输出） `added 2026-12-12`
 - [ExLlamaV3](https://www.tolsai.com/tools/exllamav3) — ExLlamaV3: quantization and inference library for running local LLMs on consumer GPUs （[中文](https://www.tolsai.com/zh/tools/exllamav3)：ExLlamaV3：在消费级显卡上运行本地大模型的量化与推理库） `added 2026-12-08`
 - [llama-swap](https://www.tolsai.com/tools/llama-swap) — llama-swap: hot-swap several local AI models behind one OpenAI- and Anthropic-compatible API （[中文](https://www.tolsai.com/zh/tools/llama-swap)：llama-swap：在一个兼容 OpenAI 和 Anthropic 的接口后面按需切换多个本地 AI 模型） `added 2026-12-08`
@@ -841,6 +856,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Meeting Assistant
 
+- [Smooth AI](https://www.tolsai.com/tools/smooth-ai) — Real-time AI assistant for English meetings with live translation, reply suggestions, and post-meeting feedback. （[中文](https://www.tolsai.com/zh/tools/smooth-ai)：Smooth AI 是英语会议的实时 AI 助手，提供实时翻译、回复建议与会后反馈。） `added 2026-12-25`
 - [Willow Notetaker](https://www.tolsai.com/tools/willow-notetaker-ai-meeting-notes-mac) — AI meeting notetaker for Mac that records meetings without a meeting bot, creates summaries and answers questions about what was said （[中文](https://www.tolsai.com/zh/tools/willow-notetaker-ai-meeting-notes-mac)：Mac 上无需邀请会议机器人的 AI 会议记录工具，自动生成会议摘要，并可就会议内容提问） `added 2026-12-17`
 - [Chui](https://www.tolsai.com/tools/chui-ai-meeting-notes) — Chui: meeting notes and a voice keyboard, without a bot in the call （[中文](https://www.tolsai.com/zh/tools/chui-ai-meeting-notes)：Chui：会议纪要与语音键盘，不必让机器人进会） `added 2026-12-04`
 - [Howdunnit](https://www.tolsai.com/tools/howdunnit-meeting-answers-from-code) — Howdunnit: live meeting answers from your code, Git history and Claude Code chats （[中文](https://www.tolsai.com/zh/tools/howdunnit-meeting-answers-from-code)：Howdunnit：开会时根据代码、Git 历史和 Claude Code 对话，在屏幕上给出带出处的解释） `added 2026-12-02`
@@ -880,6 +896,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Observability
 
+- [aitopsy](https://www.tolsai.com/tools/aitopsy) — Local recorder that mirrors AI coding agent transcripts to Markdown and SQLite and flags unverified test claims. （[中文](https://www.tolsai.com/zh/tools/aitopsy)：本地记录 AI 编码代理会话并镜像到 Markdown 与 SQLite，同时标记未经验证的测试通过声明。） `added 2026-12-25`
 - [Agento11y](https://www.tolsai.com/tools/agento11y) — Agento11y: Grafana tooling to observe production agents （[中文](https://www.tolsai.com/zh/tools/agento11y)：Agento11y：Grafana在生产环境观察大模型智能体） `added 2026-12-06`
 - [SlashObserve](https://www.tolsai.com/tools/slashobserve-observability-workspace-humans-agents) — Open-source, self-hosted observability workspace for humans and agents. （[中文](https://www.tolsai.com/zh/tools/slashobserve-observability-workspace-humans-agents)：给人和 Agent 共用的开源可观测性工作台，可自托管。） `added 2026-11-26`
 - [Agent Doctor](https://www.tolsai.com/tools/agent-doctor-ai-agent-debugging) — Debugging for AI agent pipelines: trace each step and let experts re-run with new prompts, no redeploy. （[中文](https://www.tolsai.com/zh/tools/agent-doctor-ai-agent-debugging)：AI Agent 流程调试：追踪每一步，让业务专家改提示词重跑，无需重新部署。） `added 2026-11-23`
@@ -963,6 +980,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Search Engine
 
+- [Ateve](https://www.tolsai.com/tools/ateve) — Ateve is a search API that gives AI agents real-time, entity-level web data for grounding and verification. （[中文](https://www.tolsai.com/zh/tools/ateve)：Ateve 是面向 AI 代理的搜索 API，提供实时、实体级网页数据用于检索与验证。） `added 2026-12-25`
 - [Media Search](https://www.tolsai.com/tools/media-search-offline-semantic-search-android) — offline semantic search app for Android that indexes local photos, videos, audio and documents on the device （[中文](https://www.tolsai.com/zh/tools/media-search-offline-semantic-search-android)：安卓上的离线语义搜索应用，在设备本地为照片、视频、音频和文档建立索引，可按含义搜索） `added 2026-12-17`
 - [Vane](https://www.tolsai.com/tools/vane-ai-answering-engine) — Self-hosted, privacy-focused AI answering engine (formerly Perplexica) that searches the web via SearxNG and answers with cited sources, using local or cloud LLMs. （[中文](https://www.tolsai.com/zh/tools/vane-ai-answering-engine)：可自托管、注重隐私的 AI 问答搜索引擎（原名 Perplexica）：经 SearxNG 联网检索，用本地或云端大模型给出带引用来源的答案。） `added 2026-11-02`
 
@@ -1100,12 +1118,17 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 - [Narro](https://www.tolsai.com/tools/narro-ai-reader) — Open-source Chrome extension that reads web pages and Kindle Online Reader aloud with on-device AI voices or your own cloud TTS key. （[中文](https://www.tolsai.com/zh/tools/narro-ai-reader)：开源 Chrome 扩展：用本地运行的 AI 语音或你自己的云端 TTS Key 朗读网页和 Kindle 网页阅读器。） `added 2026-10-26`
 - [VoxCPM2](https://www.tolsai.com/tools/voxcpm2) — OpenBMB's open-source 2B tokenizer-free TTS model with 30 languages, voice design, controllable cloning and 48 kHz audio. （[中文](https://www.tolsai.com/zh/tools/voxcpm2)：面壁智能 OpenBMB 开源的 2B 无分词器语音合成模型，支持 30 种语言、声音设计、可控克隆和 48kHz 输出。） `added 2026-10-24`
 
+## AI Tools
+
+- [Sunchay MCP](https://www.tolsai.com/tools/sunchay-mcp) — MCP connector that lets Claude, ChatGPT, Cursor and VS Code search and save items in your Sunchay library. （[中文](https://www.tolsai.com/zh/tools/sunchay-mcp)：Sunchay MCP 让 Claude、ChatGPT、Cursor 和 VS Code 通过一次登录搜索并保存你的 Sunchay 收藏库内容。） `added 2026-12-25`
+
 ## AI Tools Directory
 
 - [MCPfolio](https://www.tolsai.com/tools/mcpfolio-mcp-server-directory) — Directory of MCP servers for Claude, Cursor and more, browsable by category with install instructions. （[中文](https://www.tolsai.com/zh/tools/mcpfolio-mcp-server-directory)：MCP 服务器目录：按分类查找并安装适用于 Claude、Cursor 等客户端的 MCP。） `added 2026-11-24`
 
 ## AI Translate
 
+- [KUMO](https://www.tolsai.com/tools/kumo) — Local-first AI translation studio for manga, manhwa and light novels with OCR, typesetting and PDF/CBZ/EPUB export. （[中文](https://www.tolsai.com/zh/tools/kumo)：本地优先的 AI 漫画、条漫与轻小说翻译工作室，支持 OCR、排版渲染及 PDF/CBZ/EPUB 导出。） `added 2026-12-25`
 - [Localhero.ai](https://www.tolsai.com/tools/localhero-ai-translations) — Localhero.ai: AI translations that live in your pull requests （[中文](https://www.tolsai.com/zh/tools/localhero-ai-translations)：Localhero.ai：把 AI 翻译放进同一条 Pull Request） `added 2026-12-03`
 - [LingoMic](https://www.tolsai.com/tools/lingomic) — Live voice translation for Google Meet, Zoom and Teams that keeps your tone, plus bilingual captions and AI meeting notes; no bot joins. （[中文](https://www.tolsai.com/zh/tools/lingomic)：Google Meet、Zoom、Teams 实时语音翻译，保留你的语气，并提供双语字幕和 AI 会议纪要，不用拉机器人进会。） `added 2026-11-17`
 - [LibreTranslate](https://www.tolsai.com/tools/libretranslate-self-hosted-translation-api) — Free, open-source machine translation API you host yourself, offline capable and powered by Argos Translate. （[中文](https://www.tolsai.com/zh/tools/libretranslate-self-hosted-translation-api)：免费开源的机器翻译 API，可自行部署、支持离线，基于 Argos Translate。） `added 2026-11-15`
@@ -1173,6 +1196,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-23](daily/2026-12-23.md) �
 
 ## AI Voice Assistants
 
+- [Niblings](https://www.tolsai.com/tools/niblings) — A $29 voice puck running a personal AI agent that draws pictures, writes small apps, and runs routines. （[中文](https://www.tolsai.com/zh/tools/niblings)：Niblings 是一款运行在圆形屏幕小设备上的语音 AI 代理，可实时对话、生成图片、编写小应用并执行例程。） `added 2026-12-25`
+- [Varys](https://www.tolsai.com/tools/varys) — Open-source voice interface that lets Claude Code, Codex and other AI agents act on your computer and home devices by speaking. （[中文](https://www.tolsai.com/zh/tools/varys)：开源语音界面，让 Claude Code、Codex 等 AI 代理通过语音在你的电脑和家庭设备上执行操作。） `added 2026-12-25`
 - [Yoob Desktop](https://www.tolsai.com/tools/yoob-desktop-mac-ai-companion) — Yoob Desktop: AI companion app for Mac with a live animated character that talks back, takes meeting notes and dictates into any app （[中文](https://www.tolsai.com/zh/tools/yoob-desktop-mac-ai-companion)：Yoob Desktop：住在 Mac 上的 AI 伙伴应用，带实时动画形象，可语音对话、记录会议纪要并在任意应用中听写） `added 2026-12-16`
 - [Speakrail](https://www.tolsai.com/tools/speakrail) — Speakrail: local full-duplex voice assistant that runs on one GPU or an Apple Silicon Mac （[中文](https://www.tolsai.com/zh/tools/speakrail)：Speakrail：在一块显卡或苹果芯片 Mac 上本地运行的全双工语音助手） `added 2026-12-08`
 - [Sophon-Realtime](https://www.tolsai.com/tools/sophon-realtime-full-duplex-voice-model) — Sophon-Realtime: full-duplex voice model that runs on a 24 GB GPU （[中文](https://www.tolsai.com/zh/tools/sophon-realtime-full-duplex-voice-model)：Sophon-Realtime：开源全双工语音大模型，24GB 显卡可跑） `added 2026-11-30`
