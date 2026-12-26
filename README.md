@@ -15,13 +15,17 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Happier](https://www.tolsai.com/tools/happier) · [GitHub](https://github.com/happier-dev/happier) — Open-source multi-device control room to orchestrate and approve parallel coding agent sessions.
+- [Vibe Assembly](https://www.tolsai.com/tools/vibe-assembly) · [GitHub](https://github.com/chukarai/vibe_assembly) — A pure-Rust multi-agent coding harness with desktop GUI, CLI, and MCP agent for building and maintaining software projects.
+- [DwarfStar](https://www.tolsai.com/tools/dwarfstar) · [GitHub](https://github.com/antirez/ds4) — DwarfStar is a native local inference engine for running DeepSeek, GLM, Mistral and Qwen models on consumer hardware.
+- [Knolo](https://www.tolsai.com/tools/knolo) · [GitHub](https://github.com/hiveforensics-ai/knolo-core) — Open framework for AI agents to package, pin, mount and verify portable knowledge images locally.
+- [NVIDIA PhysicsNeMo](https://www.tolsai.com/tools/nvidia-physicsnemo) · [GitHub](https://github.com/nvidia/physicsnemo) — Open-source PyTorch framework for building, training, and deploying physics-informed AI models.
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-25](daily/2026-12-25.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-26](daily/2026-12-26.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
 - [AI 3D Model Generator](#ai-3d-model-generator)
+- [AI 3D模型生成器](#ai-3d)
 - [AI Agent](#ai-agent)
 - [Ai Analytics](#ai-analytics)
 - [AI Animation Generator](#ai-animation-generator)
@@ -126,6 +130,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-25](daily/2026-12-25.md) �
 - [AI Writing Assistants](#ai-writing-assistants)
 - [AI YouTube](#ai-youtube)
 - [AI Youtube Summary](#ai-youtube-summary)
+- [AI 推理](#ai-)
+- [AI 智能体](#ai-)
+- [AI代码助手](#ai)
 - [Chord AI](#chord-ai)
 - [Google Ads AI](#google-ads-ai)
 - [Humanizer AI](#humanizer-ai)
@@ -134,6 +141,16 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-25](daily/2026-12-25.md) �
 - [Long Video To Short Video AI](#long-video-to-short-video-ai)
 - [Open Source AI Models](#open-source-ai-models)
 - [Prompt Engineering](#prompt-engineering)
+- [人工智能代码审查](#)
+- [人工智能助手](#)
+- [人工智能开发工具](#)
+- [人工智能文本转语音](#)
+- [人工智能用户体验设计](#)
+- [人工智能知识库](#)
+- [人工智能辅导](#)
+- [人工智能销售助理](#)
+- [人工智能阅读器](#)
+- [开源人工智能模型](#)
 
 ## AI 3D Model Generator
 
@@ -143,6 +160,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-25](daily/2026-12-25.md) �
 - [LexiCAD](https://www.tolsai.com/tools/lexicad) — Describe a part in plain language and an AI agent builds parametric, printable CAD, checks it against your spec, and exports STEP/STL/3MF. （[中文](https://www.tolsai.com/zh/tools/lexicad)：用自然语言描述零件，AI Agent 生成参数化、可打印的 CAD，自动对照需求校验，并导出 STEP/STL/3MF。） `added 2026-11-17`
 - [MCP for Blender](https://www.tolsai.com/tools/mcp-for-blender) — Open-source MCP server and Blender add-on that lets Claude or any LLM build, edit and render 3D scenes in Blender by prompt. （[中文](https://www.tolsai.com/zh/tools/mcp-for-blender)：开源 MCP 服务器 + Blender 插件：用自然语言让 Claude 等大模型在 Blender 里建模、改场景和渲染。） `added 2026-11-14`
 - [Geop](https://www.tolsai.com/tools/geop-cad) — Open-source parametric CAD on an exact NURBS kernel in Rust that AI agents like Claude Code and Codex can drive through MCP or a JSON part format. （[中文](https://www.tolsai.com/zh/tools/geop-cad)：开源参数化 CAD，基于 Rust 编写的精确 NURBS 内核；Claude Code、Codex 等 AI 智能体可通过 MCP 或 JSON 零件格式直接建模。） `added 2026-11-02`
+
+## AI 3D模型生成器
+
+- [ActionMeshV2](https://www.tolsai.com/tools/actionmeshv2) — Generates animated 4D meshes and 3D Gaussians from video or existing 3D assets. （[中文](https://www.tolsai.com/zh/tools/actionmeshv2)：根据视频或已有 3D 资产生成可动画的 4D 网格与高斯点模型。） `added 2026-12-26`
 
 ## AI Agent
 
@@ -1250,6 +1271,23 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-25](daily/2026-12-25.md) �
 
 - [FrameCap](https://www.tolsai.com/tools/framecap) — Free Chrome extension that lets ChatGPT, Claude, Gemini or Perplexity 'watch' a YouTube video by capturing its transcript plus timestamped frames. （[中文](https://www.tolsai.com/zh/tools/framecap)：免费 Chrome 插件：抓取 YouTube 视频的字幕和带时间戳的画面，让 ChatGPT、Claude、Gemini、Perplexity 能“看”视频。） `added 2026-10-24`
 
+## AI 推理
+
+- [DwarfStar](https://www.tolsai.com/tools/dwarfstar) — DwarfStar is a native local inference engine for running DeepSeek, GLM, Mistral and Qwen models on consumer hardware. （[中文](https://www.tolsai.com/zh/tools/dwarfstar)：DwarfStar 是一个原生本地推理引擎，可在消费级硬件上运行 DeepSeek、GLM、Mistral 和 Qwen 等大模型。） `added 2026-12-26`
+
+## AI 智能体
+
+- [Wairu](https://www.tolsai.com/tools/wairu) — Open-source AI agent harness for software development, code review, research and workflow automation. （[中文](https://www.tolsai.com/zh/tools/wairu)：开源通用 AI 智能体框架，用于软件开发、代码审查、研究与工作流自动化。） `added 2026-12-26`
+- [Vela](https://www.tolsai.com/tools/vela) — Self-hosted AI coworker and multi-agent workbench with CLI, SDK, and desktop app for coding agents. （[中文](https://www.tolsai.com/zh/tools/vela)：自托管的 AI 协作代理与多代理工作台，提供 CLI、SDK 和桌面应用来驱动编码代理。） `added 2026-12-26`
+- [Vespin](https://www.tolsai.com/tools/vespin) — Vespin is a unified workspace where teams create persistent coding agents that take on engineering tasks and report back. （[中文](https://www.tolsai.com/zh/tools/vespin)：Vespin 是一个统一工作空间，团队可创建常驻的编码智能体来承接工程任务并汇报进展。） `added 2026-12-26`
+- [Synapse](https://www.tolsai.com/tools/synapse) — A self-contained Windows harness that drives multi-role coding agents to plan, build and review software projects. （[中文](https://www.tolsai.com/zh/tools/synapse)：一款自包含的 Windows 工具，驱动多角色编码智能体完成软件规划、构建与审查。） `added 2026-12-26`
+- [Ema](https://www.tolsai.com/tools/ema) — Ema provides enterprise AI Employees that automate HR, IT and finance workflows end to end across existing systems. （[中文](https://www.tolsai.com/zh/tools/ema)：Ema 提供面向 HR、IT 与财务的企业级 AI 员工，可在现有系统中端到端自动完成业务流程。） `added 2026-12-26`
+
+## AI代码助手
+
+- [Localix CLI](https://www.tolsai.com/tools/localix-cli) — A lightweight Rust coding agent for the terminal, editor and CI that reads code, applies patches and runs checks. （[中文](https://www.tolsai.com/zh/tools/localix-cli)：轻量级 Rust 编码代理，可在终端、编辑器和 CI 中读取代码、应用补丁并运行检查。） `added 2026-12-26`
+- [Vibe Assembly](https://www.tolsai.com/tools/vibe-assembly) — A pure-Rust multi-agent coding harness with desktop GUI, CLI, and MCP agent for building and maintaining software projects. （[中文](https://www.tolsai.com/zh/tools/vibe-assembly)：纯 Rust 多智能体编码工具，提供桌面 GUI、CLI 与 MCP 代理，用于构建和维护软件项目。） `added 2026-12-26`
+
 ## Chord AI
 
 - [FlexChords](https://www.tolsai.com/tools/flexchords) — AI chord detection for any YouTube song or audio track, with play-along, transpose and MIDI export. （[中文](https://www.tolsai.com/zh/tools/flexchords)：AI 识别任意 YouTube 歌曲或音频的和弦，支持跟弹、移调和导出 MIDI。） `added 2026-10-21`
@@ -1299,6 +1337,46 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-25](daily/2026-12-25.md) �
 ## Prompt Engineering
 
 - [Karpathy-Inspired Claude Code Guidelines](https://www.tolsai.com/tools/andrej-karpathy-skills) — A single CLAUDE.md file with four principles, derived from Andrej Karpathy's observations, to stop Claude Code from over-assuming and overcomplicating. （[中文](https://www.tolsai.com/zh/tools/andrej-karpathy-skills)：一个 CLAUDE.md 文件、四条原则：根据 Andrej Karpathy 的观察，减少 Claude Code 乱假设、过度设计的问题。） `added 2026-10-26`
+
+## 人工智能代码审查
+
+- [truediff](https://www.tolsai.com/tools/truediff) — truediff gives AI agents the full dependency-update diff to review pull requests for breaking changes and malicious code. （[中文](https://www.tolsai.com/zh/tools/truediff)：truediff 将依赖更新的完整 diff 交给 AI 代理，审查破坏性变更与恶意代码并在 PR 上给出评审结论。） `added 2026-12-26`
+
+## 人工智能助手
+
+- [Sanctuary: Offline AI](https://www.tolsai.com/tools/sanctuary-offline-ai) — An offline AI confidant app that runs language models locally on iPhone and iPad. （[中文](https://www.tolsai.com/zh/tools/sanctuary-offline-ai)：一款在 iPhone 和 iPad 本地运行语言模型的离线 AI 私人对话应用。） `added 2026-12-26`
+
+## 人工智能开发工具
+
+- [MikroTik MCP](https://www.tolsai.com/tools/mikrotik-mcp) — MCP server for MikroTik RouterOS that traces slow connections and previews network changes before approval. （[中文](https://www.tolsai.com/zh/tools/mikrotik-mcp)：面向 MikroTik RouterOS 的 MCP 工具，可追踪慢连接并在批准前预览网络变更。） `added 2026-12-26`
+
+## 人工智能文本转语音
+
+- [Chotu TTS](https://www.tolsai.com/tools/chotu-tts) — Chotu TTS is an ultra-compact neural text-to-speech engine that runs entirely in the browser via WebAssembly SIMD. （[中文](https://www.tolsai.com/zh/tools/chotu-tts)：Chotu TTS 是一款超紧凑的神经文本转语音引擎，通过 WebAssembly SIMD 完全在浏览器中运行。） `added 2026-12-26`
+
+## 人工智能用户体验设计
+
+- [Drento](https://www.tolsai.com/tools/drento) — AI UI design tool that turns a plain-language app idea into consistent, downloadable screens. （[中文](https://www.tolsai.com/zh/tools/drento)：Drento 是一款 AI UI 设计工具，可将自然语言描述的应用想法转化为风格统一、可下载的成品界面。） `added 2026-12-26`
+
+## 人工智能知识库
+
+- [Knolo](https://www.tolsai.com/tools/knolo) — Open framework for AI agents to package, pin, mount and verify portable knowledge images locally. （[中文](https://www.tolsai.com/zh/tools/knolo)：Knolo 是让 AI 智能体打包、固定摘要并本地挂载可验证知识镜像的开源框架。） `added 2026-12-26`
+
+## 人工智能辅导
+
+- [chess-coach](https://www.tolsai.com/tools/chess-coach) — Browser-based chess analysis app with Stockfish and an evidence-bound AI coach that explains mistakes. （[中文](https://www.tolsai.com/zh/tools/chess-coach)：基于浏览器的国际象棋分析应用，结合 Stockfish 与依据报告证据解释失误的 AI 教练。） `added 2026-12-26`
+
+## 人工智能销售助理
+
+- [AI Public Procurement](https://www.tolsai.com/tools/ai-public-procurement) — AI procurement portal whose agents match public tenders, draft bid documents and review bids for suppliers. （[中文](https://www.tolsai.com/zh/tools/ai-public-procurement)：面向欧盟和美国公共招标的AI采购门户，AI代理可匹配招标、起草投标文件并审查投标。） `added 2026-12-26`
+
+## 人工智能阅读器
+
+- [Read Together](https://www.tolsai.com/tools/read-together) — An open-source shared reading room where people and AI read the same library, keep separate progress, and exchange margin notes. （[中文](https://www.tolsai.com/zh/tools/read-together)：一个开源共享阅读书房，人和 AI 共读同一书库、各自保留进度，并在页边交流批注。） `added 2026-12-26`
+
+## 开源人工智能模型
+
+- [NVIDIA PhysicsNeMo](https://www.tolsai.com/tools/nvidia-physicsnemo) — Open-source PyTorch framework for building, training, and deploying physics-informed AI models. （[中文](https://www.tolsai.com/zh/tools/nvidia-physicsnemo)：用于构建、训练和部署物理信息 AI 模型的开源 PyTorch 框架。） `added 2026-12-26`
 
 ## About
 
