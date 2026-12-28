@@ -15,12 +15,12 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Touchdown](https://www.tolsai.com/tools/touchdown) · [GitHub](https://github.com/deepvariance/touchdown) — Open-source terminal coding agent that reads your project, writes code, runs tests, and fixes failures until they pass.
-- [nib](https://www.tolsai.com/tools/nib) · [GitHub](https://github.com/getnib/nib) — A minimal Rust coding-agent harness: one binary, a bash tool, editable transcripts, and a cost meter.
-- [taintwall](https://www.tolsai.com/tools/taintwall) · [GitHub](https://github.com/avinashgaurav/taintwall) — A TypeScript guard layer that gates AI agent tool calls with taint tracking, human approvals, budgets and redaction.
-- [nyxar](https://www.tolsai.com/tools/nyxar) · [GitHub](https://github.com/user110611/nyxar) — Agentic coding CLI in Rust that reads and edits files, runs commands, and works with any LLM provider.
+- [MinerU](https://www.tolsai.com/tools/mineru-pdf-office-to-markdown) · [GitHub](https://github.com/opendatalab/MinerU) — Turns complex PDFs, scans and Office documents into Markdown or JSON that AI models can use
+- [Pi Web](https://www.tolsai.com/tools/pi-web-browser-ui-for-pi-coding-agent) · [GitHub](https://github.com/agegr/pi-web) — Local browser UI for the pi coding agent to browse sessions, run turns and manage models
+- [Future AGI](https://www.tolsai.com/tools/future-agi) · [GitHub](https://github.com/future-agi/future-agi) — Open-source platform for tracing, evaluating, and improving LLM and AI agent applications.
+- [Gemini DemoLab](https://www.tolsai.com/tools/gemini-demolab) · [GitHub](https://github.com/google-gemini/demolab) — Installable agent skills from the Gemini team for frontend design, deep research, and research visuals.
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -131,11 +131,13 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) �
 - [AI YouTube](#ai-youtube)
 - [AI Youtube Summary](#ai-youtube-summary)
 - [AI 分析](#ai-)
+- [AI 可观测性](#ai-)
 - [AI 安全](#ai-)
 - [AI 推理](#ai-)
 - [AI 智能体](#ai-)
 - [AI 茎分割器](#ai-)
 - [AI代码助手](#ai)
+- [AI文档提取](#ai)
 - [AI服装生成器](#ai)
 - [Chord AI](#chord-ai)
 - [Google Ads AI](#google-ads-ai)
@@ -152,11 +154,14 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) �
 - [人工智能潜在客户开发](#)
 - [人工智能用户体验设计](#)
 - [人工智能知识库](#)
+- [人工智能社交媒体帖子生成器](#)
 - [人工智能聊天生成器](#)
+- [人工智能视频编辑器](#)
 - [人工智能设计助理](#)
 - [人工智能辅导](#)
 - [人工智能销售助理](#)
 - [人工智能阅读器](#)
+- [人工智能音乐生成器](#)
 - [开源人工智能模型](#)
 - [脚本到视频 AI 生成器](#-ai-)
 
@@ -1283,6 +1288,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) �
 
 - [AnswerIndex](https://www.tolsai.com/tools/answerindex) — A free browser-based workspace for tracking and comparing how AI search engines answer buyer questions about a brand. （[中文](https://www.tolsai.com/zh/tools/answerindex)：一个免费的浏览器端工作区，用于追踪并对比 AI 搜索引擎对品牌买家问题的回答表现。） `added 2026-12-27`
 
+## AI 可观测性
+
+- [Future AGI](https://www.tolsai.com/tools/future-agi) — Open-source platform for tracing, evaluating, and improving LLM and AI agent applications. （[中文](https://www.tolsai.com/zh/tools/future-agi)：开源平台，用于追踪、评估和改进 LLM 与 AI Agent 应用。） `added 2026-12-28`
+
 ## AI 安全
 
 - [taintwall](https://www.tolsai.com/tools/taintwall) — A TypeScript guard layer that gates AI agent tool calls with taint tracking, human approvals, budgets and redaction. （[中文](https://www.tolsai.com/zh/tools/taintwall)：taintwall 是位于 AI 智能体与工具之间的 TypeScript 安全防护层，通过污点追踪、人工审批、预算限制和脱敏来约束智能体行为。） `added 2026-12-27`
@@ -1293,6 +1302,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) �
 
 ## AI 智能体
 
+- [Heym](https://www.tolsai.com/tools/heym) — Self-hosted runtime for building, orchestrating, observing and controlling multi-agent workflows with MCP tools and human review. （[中文](https://www.tolsai.com/zh/tools/heym)：可自托管的智能体运行时，用于可视化构建、编排、观测和控制多智能体工作流。） `added 2026-12-28`
+- [Orchestrator](https://www.tolsai.com/tools/orchestrator) — An orchestrator that splits a coding goal into milestones and tasks, runs coding agents, tests, reviews and commits the results. （[中文](https://www.tolsai.com/zh/tools/orchestrator)：一个把编码目标拆分为里程碑与任务、调度编码代理执行并自动测试、审查和提交的编排工具。） `added 2026-12-28`
+- [Lusor](https://www.tolsai.com/tools/lusor-ai-agents-on-real-iphone-android-apps) — Lets AI agents operate real iPhone and Android apps on your own phone or a cloud phone （[中文](https://www.tolsai.com/zh/tools/lusor-ai-agents-on-real-iphone-android-apps)：让 AI 代理操作真实的 iPhone 和 Android 应用，可用自己的手机或云手机） `added 2026-12-28`
+- [Gas City](https://www.tolsai.com/tools/gas-city-coding-agent-software-factory) — Runs teams of coding agents on your repositories, splitting work into tasks and gating each step on review （[中文](https://www.tolsai.com/zh/tools/gas-city-coding-agent-software-factory)：在代码仓库上调度多个编程代理团队，拆分任务并在每一步进行审查） `added 2026-12-28`
 - [game-assets](https://www.tolsai.com/tools/game-assets) — An MCP server that lets AI agents find, preview, and place licensed free game assets into a project. （[中文](https://www.tolsai.com/zh/tools/game-assets)：一个 MCP 服务器，让 AI 代理按项目风格搜索、预览并放置带许可记录的游戏素材。） `added 2026-12-27`
 - [Wairu](https://www.tolsai.com/tools/wairu) — Open-source AI agent harness for software development, code review, research and workflow automation. （[中文](https://www.tolsai.com/zh/tools/wairu)：开源通用 AI 智能体框架，用于软件开发、代码审查、研究与工作流自动化。） `added 2026-12-26`
 - [Vela](https://www.tolsai.com/tools/vela) — Self-hosted AI coworker and multi-agent workbench with CLI, SDK, and desktop app for coding agents. （[中文](https://www.tolsai.com/zh/tools/vela)：自托管的 AI 协作代理与多代理工作台，提供 CLI、SDK 和桌面应用来驱动编码代理。） `added 2026-12-26`
@@ -1306,12 +1319,22 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) �
 
 ## AI代码助手
 
+- [Stabia](https://www.tolsai.com/tools/stabia) — Stabia is a local-first Rust coding agent with swarms, memory, MCP tools and a VS Code extension. （[中文](https://www.tolsai.com/zh/tools/stabia)：Stabia 是一个本地优先的 Rust 编码智能体，支持多智能体协作、记忆、MCP 工具和 VS Code 扩展。） `added 2026-12-28`
+- [Skills](https://www.tolsai.com/tools/skills) — Open-source agent skills that guide Codex, Claude Code and Cursor to build 3D scenes, games and web pages. （[中文](https://www.tolsai.com/zh/tools/skills)：面向 Codex、Claude Code 与 Cursor 的开源代理技能集合，用于构建 3D 场景、游戏与网页。） `added 2026-12-28`
+- [0G FACTORY](https://www.tolsai.com/tools/0g-factory) — A human-gated AI coding plugin for Antigravity and Android Studio that plans, builds, reviews, and tests software. （[中文](https://www.tolsai.com/zh/tools/0g-factory)：面向 Antigravity 与 Android Studio 的人工把关 AI 编码插件，可规划、构建、审查并测试软件。） `added 2026-12-28`
+- [Gemini DemoLab](https://www.tolsai.com/tools/gemini-demolab) — Installable agent skills from the Gemini team for frontend design, deep research, and research visuals. （[中文](https://www.tolsai.com/zh/tools/gemini-demolab)：Gemini 团队推出的可安装 agent 技能库，用于前端设计、深度研究与研究可视化。） `added 2026-12-28`
+- [Pi Web](https://www.tolsai.com/tools/pi-web-browser-ui-for-pi-coding-agent) — Local browser UI for the pi coding agent to browse sessions, run turns and manage models （[中文](https://www.tolsai.com/zh/tools/pi-web-browser-ui-for-pi-coding-agent)：pi 编码代理的本地浏览器界面，可浏览会话、运行任务并管理模型） `added 2026-12-28`
+- [funes](https://www.tolsai.com/tools/funes-memory-for-ai-coding-agents) — Memory for AI coding agents that indexes past sessions so agents can recall earlier decisions （[中文](https://www.tolsai.com/zh/tools/funes-memory-for-ai-coding-agents)：AI 编程代理的记忆工具，索引历史会话，让代理回忆之前的决策和结论） `added 2026-12-28`
 - [nyxar](https://www.tolsai.com/tools/nyxar) — Agentic coding CLI in Rust that reads and edits files, runs commands, and works with any LLM provider. （[中文](https://www.tolsai.com/zh/tools/nyxar)：用 Rust 编写的终端编程代理，可读写文件、执行命令并接入任意大模型。） `added 2026-12-27`
 - [rex-chat](https://www.tolsai.com/tools/rex-chat) — Chat mode for Rex that shows Claude Code, Codex and Antigravity agent panes as a plain conversation with code hidden. （[中文](https://www.tolsai.com/zh/tools/rex-chat)：rex-chat 是 Rex 终端的聊天模式，将 Claude Code、Codex 和 Antigravity 代理面板显示为隐藏代码的纯对话界面。） `added 2026-12-27`
 - [nib](https://www.tolsai.com/tools/nib) — A minimal Rust coding-agent harness: one binary, a bash tool, editable transcripts, and a cost meter. （[中文](https://www.tolsai.com/zh/tools/nib)：nib 是一个极简 Rust 编码智能体框架，单一二进制、bash 工具、可编辑对话记录与成本计量。） `added 2026-12-27`
 - [Touchdown](https://www.tolsai.com/tools/touchdown) — Open-source terminal coding agent that reads your project, writes code, runs tests, and fixes failures until they pass. （[中文](https://www.tolsai.com/zh/tools/touchdown)：开源终端编码代理，可读取项目、编写代码、运行测试并持续修复直至通过。） `added 2026-12-27`
 - [Localix CLI](https://www.tolsai.com/tools/localix-cli) — A lightweight Rust coding agent for the terminal, editor and CI that reads code, applies patches and runs checks. （[中文](https://www.tolsai.com/zh/tools/localix-cli)：轻量级 Rust 编码代理，可在终端、编辑器和 CI 中读取代码、应用补丁并运行检查。） `added 2026-12-26`
 - [Vibe Assembly](https://www.tolsai.com/tools/vibe-assembly) — A pure-Rust multi-agent coding harness with desktop GUI, CLI, and MCP agent for building and maintaining software projects. （[中文](https://www.tolsai.com/zh/tools/vibe-assembly)：纯 Rust 多智能体编码工具，提供桌面 GUI、CLI 与 MCP 代理，用于构建和维护软件项目。） `added 2026-12-26`
+
+## AI文档提取
+
+- [MinerU](https://www.tolsai.com/tools/mineru-pdf-office-to-markdown) — Turns complex PDFs, scans and Office documents into Markdown or JSON that AI models can use （[中文](https://www.tolsai.com/zh/tools/mineru-pdf-office-to-markdown)：把复杂的 PDF、扫描件和 Office 文档转换成 AI 可用的 Markdown 或 JSON） `added 2026-12-28`
 
 ## AI服装生成器
 
@@ -1369,10 +1392,12 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) �
 
 ## 人工智能代码审查
 
+- [DiffOwl](https://www.tolsai.com/tools/diffowl) — Local CLI that reviews Git changes with a chosen AI model and tracks findings across reviews. （[中文](https://www.tolsai.com/zh/tools/diffowl)：本地命令行工具，用自选 AI 模型审查 Git 变更并跨次记录审查发现。） `added 2026-12-28`
 - [truediff](https://www.tolsai.com/tools/truediff) — truediff gives AI agents the full dependency-update diff to review pull requests for breaking changes and malicious code. （[中文](https://www.tolsai.com/zh/tools/truediff)：truediff 将依赖更新的完整 diff 交给 AI 代理，审查破坏性变更与恶意代码并在 PR 上给出评审结论。） `added 2026-12-26`
 
 ## 人工智能助手
 
+- [LocaLM](https://www.tolsai.com/tools/localm) — LocaLM runs local LLMs offline for chat, coding, image, music, video and document Q&A with a GUI, CLI and compatible API. （[中文](https://www.tolsai.com/zh/tools/localm)：LocaLM 是一款可在本地离线运行大模型的程序，支持聊天、编码代理、图像音乐视频生成与文档问答，并提供 GUI、CLI 及兼容 API。） `added 2026-12-28`
 - [Sanctuary: Offline AI](https://www.tolsai.com/tools/sanctuary-offline-ai) — An offline AI confidant app that runs language models locally on iPhone and iPad. （[中文](https://www.tolsai.com/zh/tools/sanctuary-offline-ai)：一款在 iPhone 和 iPad 本地运行语言模型的离线 AI 私人对话应用。） `added 2026-12-26`
 
 ## 人工智能开发工具
@@ -1396,9 +1421,17 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) �
 
 - [Knolo](https://www.tolsai.com/tools/knolo) — Open framework for AI agents to package, pin, mount and verify portable knowledge images locally. （[中文](https://www.tolsai.com/zh/tools/knolo)：Knolo 是让 AI 智能体打包、固定摘要并本地挂载可验证知识镜像的开源框架。） `added 2026-12-26`
 
+## 人工智能社交媒体帖子生成器
+
+- [LinkedIn Skills](https://www.tolsai.com/tools/linkedin-skills-claude-code-codex) — 12 Claude Code and Codex skills that draft LinkedIn posts, comments and replies in your voice （[中文](https://www.tolsai.com/zh/tools/linkedin-skills-claude-code-codex)：12 个 Claude Code 和 Codex 技能，用你的语气起草 LinkedIn 帖子、评论和回复） `added 2026-12-28`
+
 ## 人工智能聊天生成器
 
 - [NVIDIA Nemotron Cascade-3 Studio](https://www.tolsai.com/tools/nvidia-nemotron-cascade-3-studio) — A running ZeroGPU chat studio and workflow for interacting with the Nemotron Cascade-3 model. （[中文](https://www.tolsai.com/zh/tools/nvidia-nemotron-cascade-3-studio)：一个运行中的 ZeroGPU 聊天工作室与工作流，用于交互使用 Nemotron Cascade-3 模型。） `added 2026-12-27`
+
+## 人工智能视频编辑器
+
+- [DuoCut](https://www.tolsai.com/tools/duocut) — Open-source Rust video editor that lets connected AI assistants edit screen and face recordings by natural-language commands. （[中文](https://www.tolsai.com/zh/tools/duocut)：开源 Rust 视频编辑器，可连接 AI 助手用自然语言完成剪辑、字幕与导出。） `added 2026-12-28`
 
 ## 人工智能设计助理
 
@@ -1417,6 +1450,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-27](daily/2026-12-27.md) �
 ## 人工智能阅读器
 
 - [Read Together](https://www.tolsai.com/tools/read-together) — An open-source shared reading room where people and AI read the same library, keep separate progress, and exchange margin notes. （[中文](https://www.tolsai.com/zh/tools/read-together)：一个开源共享阅读书房，人和 AI 共读同一书库、各自保留进度，并在页边交流批注。） `added 2026-12-26`
+
+## 人工智能音乐生成器
+
+- [Yeufonic](https://www.tolsai.com/tools/yeufonic-local-ai-music-studio) — Local AI music studio built on YuE2 that writes songs from a prompt and edits the score （[中文](https://www.tolsai.com/zh/tools/yeufonic-local-ai-music-studio)：基于 YuE2 的本地 AI 音乐工作室，可按提示词写歌并编辑乐谱） `added 2026-12-28`
 
 ## 开源人工智能模型
 
