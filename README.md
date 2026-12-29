@@ -15,12 +15,12 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [MinerU](https://www.tolsai.com/tools/mineru-pdf-office-to-markdown) · [GitHub](https://github.com/opendatalab/MinerU) — Turns complex PDFs, scans and Office documents into Markdown or JSON that AI models can use
-- [Pi Web](https://www.tolsai.com/tools/pi-web-browser-ui-for-pi-coding-agent) · [GitHub](https://github.com/agegr/pi-web) — Local browser UI for the pi coding agent to browse sessions, run turns and manage models
-- [Future AGI](https://www.tolsai.com/tools/future-agi) · [GitHub](https://github.com/future-agi/future-agi) — Open-source platform for tracing, evaluating, and improving LLM and AI agent applications.
-- [Gemini DemoLab](https://www.tolsai.com/tools/gemini-demolab) · [GitHub](https://github.com/google-gemini/demolab) — Installable agent skills from the Gemini team for frontend design, deep research, and research visuals.
+- [visiongrep](https://www.tolsai.com/tools/visiongrep-cli-semantic-image-search) · [GitHub](https://github.com/udayj/visiongrep) — Agent-first private semantic image search CLI powered by CLIP in a single Rust binary
+- [Kalino](https://www.tolsai.com/tools/kalino-full-duplex-voice-computer-use-agent) · [GitHub](https://github.com/anycua/kalino) — Lightweight open-source full-duplex voice agent that clicks, types, and controls your desktop
+- [Stem Fission](https://www.tolsai.com/tools/stem-fission-music-source-separation) · [GitHub](https://github.com/facebookresearch/stem-fission) — Meta FAIR open-source music source separation model splitting songs into vocals, bass, drums, and instruments
+- [SolidCraft](https://www.tolsai.com/tools/solidcraft-open-source-3d-cad-mcp) · [GitHub](https://github.com/tangency-labs/solidcraft) — Open-source parametric 3D CAD built in Rust with MCP automation for coding agents
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -139,6 +139,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 - [AI代码助手](#ai)
 - [AI文档提取](#ai)
 - [AI服装生成器](#ai)
+- [AI音频分配器](#ai)
 - [Chord AI](#chord-ai)
 - [Google Ads AI](#google-ads-ai)
 - [Humanizer AI](#humanizer-ai)
@@ -150,6 +151,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 - [人工智能代码审查](#)
 - [人工智能助手](#)
 - [人工智能开发工具](#)
+- [人工智能搜索引擎优化工具](#)
 - [人工智能文本转语音](#)
 - [人工智能潜在客户开发](#)
 - [人工智能用户体验设计](#)
@@ -163,6 +165,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 - [人工智能阅读器](#)
 - [人工智能音乐生成器](#)
 - [开源人工智能模型](#)
+- [文字转视频](#)
 - [脚本到视频 AI 生成器](#-ai-)
 
 ## AI 3D Model Generator
@@ -176,6 +179,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 
 ## AI 3D模型生成器
 
+- [SolidCraft](https://www.tolsai.com/tools/solidcraft-open-source-3d-cad-mcp) — Open-source parametric 3D CAD built in Rust with MCP automation for coding agents （[中文](https://www.tolsai.com/zh/tools/solidcraft-open-source-3d-cad-mcp)：纯 Rust 打造的开源参数化 3D CAD，支持通过 MCP 由编码代理自动化建模） `added 2026-12-29`
 - [ActionMeshV2](https://www.tolsai.com/tools/actionmeshv2) — Generates animated 4D meshes and 3D Gaussians from video or existing 3D assets. （[中文](https://www.tolsai.com/zh/tools/actionmeshv2)：根据视频或已有 3D 资产生成可动画的 4D 网格与高斯点模型。） `added 2026-12-26`
 
 ## AI Agent
@@ -1298,10 +1302,18 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 
 ## AI 推理
 
+- [frink](https://www.tolsai.com/tools/frink) — Pure-Rust GGUF inference engine with CPU, Metal and CUDA kernels, CLI, and an OpenAI-compatible server. （[中文](https://www.tolsai.com/zh/tools/frink)：纯 Rust 编写的 GGUF 推理引擎，支持 CPU、Metal 与 CUDA，并提供命令行与 OpenAI 兼容服务器。） `added 2026-12-29`
 - [DwarfStar](https://www.tolsai.com/tools/dwarfstar) — DwarfStar is a native local inference engine for running DeepSeek, GLM, Mistral and Qwen models on consumer hardware. （[中文](https://www.tolsai.com/zh/tools/dwarfstar)：DwarfStar 是一个原生本地推理引擎，可在消费级硬件上运行 DeepSeek、GLM、Mistral 和 Qwen 等大模型。） `added 2026-12-26`
 
 ## AI 智能体
 
+- [dsh-studio](https://www.tolsai.com/tools/dsh-studio) — A portable DeepSeek Harness plugin setup that adds second-model review, loop recovery, and local memory to coding agent sessions. （[中文](https://www.tolsai.com/zh/tools/dsh-studio)：面向 DeepSeek Harness 的可移植插件套件，为编码智能体会话加入第二模型审查、循环恢复与本地记忆等能力。） `added 2026-12-29`
+- [Promptarr](https://www.tolsai.com/tools/promptarr) — Self-hosted AI assistant that checks Sonarr and Radarr downloads against plain-English rules and swaps bad grabs. （[中文](https://www.tolsai.com/zh/tools/promptarr)：自托管的 AI 助手，用自然语言规则检查 Sonarr 和 Radarr 的下载并替换不合格的资源。） `added 2026-12-29`
+- [Mjolnir](https://www.tolsai.com/tools/mjolnir) — Terminal dashboard and background service for running and managing multiple coding agents in parallel. （[中文](https://www.tolsai.com/zh/tools/mjolnir)：用于并行运行和管理多个编码智能体的终端仪表盘与后台服务。） `added 2026-12-29`
+- [Agent WeChat](https://www.tolsai.com/tools/agent-wechat-open-source-client-cli-api) — Open-source Rust WeChat client alternative with desktop UI, CLI, HTTP API, and AI agent support （[中文](https://www.tolsai.com/zh/tools/agent-wechat-open-source-client-cli-api)：面向桌面端、CLI、HTTP API 与 OpenClaw AI 智能体的开源 Rust 微信客户端） `added 2026-12-29`
+- [Moltskin Browser](https://www.tolsai.com/tools/moltskin-browser-fingerprint-runtime-ai-agents) — Open-source anti-detect fingerprint browser on patched Chromium with local runtime for AI agents （[中文](https://www.tolsai.com/zh/tools/moltskin-browser-fingerprint-runtime-ai-agents)：基于魔改 Chromium 的开源指纹浏览器，提供隔离配置、代理与 AI 代理本地运行时） `added 2026-12-29`
+- [ARTEX](https://www.tolsai.com/tools/artex-autonomous-ai-penetration-testing) — Self-hosted, model-agnostic AI autonomous penetration testing system with evidence-backed findings （[中文](https://www.tolsai.com/zh/tools/artex-autonomous-ai-penetration-testing)：自托管、模型无关的开源 AI 自主渗透测试系统，每条漏洞结论均绑定实证流量） `added 2026-12-29`
+- [Kalino](https://www.tolsai.com/tools/kalino-full-duplex-voice-computer-use-agent) — Lightweight open-source full-duplex voice agent that clicks, types, and controls your desktop （[中文](https://www.tolsai.com/zh/tools/kalino-full-duplex-voice-computer-use-agent)：轻量级开源全双工语音电脑操作代理，动口即可在桌面点击、输入与打开应用） `added 2026-12-29`
 - [Heym](https://www.tolsai.com/tools/heym) — Self-hosted runtime for building, orchestrating, observing and controlling multi-agent workflows with MCP tools and human review. （[中文](https://www.tolsai.com/zh/tools/heym)：可自托管的智能体运行时，用于可视化构建、编排、观测和控制多智能体工作流。） `added 2026-12-28`
 - [Orchestrator](https://www.tolsai.com/tools/orchestrator) — An orchestrator that splits a coding goal into milestones and tasks, runs coding agents, tests, reviews and commits the results. （[中文](https://www.tolsai.com/zh/tools/orchestrator)：一个把编码目标拆分为里程碑与任务、调度编码代理执行并自动测试、审查和提交的编排工具。） `added 2026-12-28`
 - [Lusor](https://www.tolsai.com/tools/lusor-ai-agents-on-real-iphone-android-apps) — Lets AI agents operate real iPhone and Android apps on your own phone or a cloud phone （[中文](https://www.tolsai.com/zh/tools/lusor-ai-agents-on-real-iphone-android-apps)：让 AI 代理操作真实的 iPhone 和 Android 应用，可用自己的手机或云手机） `added 2026-12-28`
@@ -1319,6 +1331,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 
 ## AI代码助手
 
+- [Muse Spark Code](https://www.tolsai.com/tools/muse-spark-code) — Editor extension and ACP agent that brings Meta's Muse Spark model into VS Code, JetBrains, Neovim and Emacs as a coding agent. （[中文](https://www.tolsai.com/zh/tools/muse-spark-code)：一款编辑器扩展与 ACP 代理，将 Meta 的 Muse Spark 模型接入 VS Code、JetBrains、Neovim 等编辑器作为编码助手。） `added 2026-12-29`
+- [transitions.dev](https://www.tolsai.com/tools/transitions-dev) — AI motion agent, transition library, and coding-agent skills for building and fixing UI motion in web projects. （[中文](https://www.tolsai.com/zh/tools/transitions-dev)：面向编码代理的 UI 动效工具，提供动效扫描修复代理、可复制的过渡库与技能包。） `added 2026-12-29`
+- [Nori CLI](https://www.tolsai.com/tools/nori-cli-unified-terminal-coding-agents) — Open-source unified terminal UI for Claude Code, Codex, Antigravity, and any ACP coding agent （[中文](https://www.tolsai.com/zh/tools/nori-cli-unified-terminal-coding-agents)：统一终端界面 TUI，一套工具自由切换 Claude Code、Codex、Antigravity 与任意 ACP 代理） `added 2026-12-29`
+- [MemoWagon](https://www.tolsai.com/tools/memowagon-cross-agent-project-history) — Share local project history and cited decisions across Claude Code and Codex sessions （[中文](https://www.tolsai.com/zh/tools/memowagon-cross-agent-project-history)：在 Claude Code 与 Codex 之间共享本地项目历史与决策来源的开源记忆工具） `added 2026-12-29`
 - [Stabia](https://www.tolsai.com/tools/stabia) — Stabia is a local-first Rust coding agent with swarms, memory, MCP tools and a VS Code extension. （[中文](https://www.tolsai.com/zh/tools/stabia)：Stabia 是一个本地优先的 Rust 编码智能体，支持多智能体协作、记忆、MCP 工具和 VS Code 扩展。） `added 2026-12-28`
 - [Skills](https://www.tolsai.com/tools/skills) — Open-source agent skills that guide Codex, Claude Code and Cursor to build 3D scenes, games and web pages. （[中文](https://www.tolsai.com/zh/tools/skills)：面向 Codex、Claude Code 与 Cursor 的开源代理技能集合，用于构建 3D 场景、游戏与网页。） `added 2026-12-28`
 - [0G FACTORY](https://www.tolsai.com/tools/0g-factory) — A human-gated AI coding plugin for Antigravity and Android Studio that plans, builds, reviews, and tests software. （[中文](https://www.tolsai.com/zh/tools/0g-factory)：面向 Antigravity 与 Android Studio 的人工把关 AI 编码插件，可规划、构建、审查并测试软件。） `added 2026-12-28`
@@ -1339,6 +1355,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 ## AI服装生成器
 
 - [Togged](https://www.tolsai.com/tools/togged) — AI menswear styling app that builds complete, budget-priced outfits for any occasion and previews them on you. （[中文](https://www.tolsai.com/zh/tools/togged)：Togged 是一款男装 AI 造型应用，可按场合与预算生成整套搭配，并支持照片试穿预览。） `added 2026-12-27`
+
+## AI音频分配器
+
+- [Stem Fission](https://www.tolsai.com/tools/stem-fission-music-source-separation) — Meta FAIR open-source music source separation model splitting songs into vocals, bass, drums, and instruments （[中文](https://www.tolsai.com/zh/tools/stem-fission-music-source-separation)：Meta FAIR 开源的高质量音乐分轨模型，可将歌曲拆分为人声、贝斯、鼓点与伴奏） `added 2026-12-29`
 
 ## Chord AI
 
@@ -1402,8 +1422,16 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 
 ## 人工智能开发工具
 
+- [patent](https://www.tolsai.com/tools/patent) — A CLI that semantically searches package registries, GitHub and Hacker News to check whether a dev-tool idea already exists. （[中文](https://www.tolsai.com/zh/tools/patent)：一个命令行工具，用语义检索在包仓库、GitHub 和 Hacker News 中查找某个开发工具想法是否已有先例。） `added 2026-12-29`
+- [OpenHack](https://www.tolsai.com/tools/openhack-open-source-pentest-harness) — Open-source TypeScript pentest harness for structured AI-assisted security testing （[中文](https://www.tolsai.com/zh/tools/openhack-open-source-pentest-harness)：基于 TypeScript 的开源渗透测试框架与运行底座，助力结构化 AI 安全测试） `added 2026-12-29`
+- [Callgeist](https://www.tolsai.com/tools/callgeist-portable-ai-artifacts-mcp-hub) — Portable workspace for AI artifacts and one unified MCP link across Claude, ChatGPT, Codex, and Cursor （[中文](https://www.tolsai.com/zh/tools/callgeist-portable-ai-artifacts-mcp-hub)：跨平台 AI Artifacts 托管与统一 MCP 入口，打通 Claude、ChatGPT、Codex 与 Cursor） `added 2026-12-29`
+- [visiongrep](https://www.tolsai.com/tools/visiongrep-cli-semantic-image-search) — Agent-first private semantic image search CLI powered by CLIP in a single Rust binary （[中文](https://www.tolsai.com/zh/tools/visiongrep-cli-semantic-image-search)：面向 AI 代理的本地语义搜图命令行工具，基于 CLIP 与单文件 Rust 二进制） `added 2026-12-29`
 - [Messy Bun](https://www.tolsai.com/tools/messy-bun) — Windows desktop app that runs Claude Code and Codex, moves chats between them, and separates work and personal accounts. （[中文](https://www.tolsai.com/zh/tools/messy-bun)：一款 Windows 桌面应用，可同时运行 Claude Code 与 Codex，在两者间迁移对话并隔离工作与个人账号。） `added 2026-12-27`
 - [MikroTik MCP](https://www.tolsai.com/tools/mikrotik-mcp) — MCP server for MikroTik RouterOS that traces slow connections and previews network changes before approval. （[中文](https://www.tolsai.com/zh/tools/mikrotik-mcp)：面向 MikroTik RouterOS 的 MCP 工具，可追踪慢连接并在批准前预览网络变更。） `added 2026-12-26`
+
+## 人工智能搜索引擎优化工具
+
+- [E-GEO](https://www.tolsai.com/tools/e-geo) — Open-source CLI that audits and rewrites content for generative engine optimization with a fidelity gate. （[中文](https://www.tolsai.com/zh/tools/e-geo)：开源命令行工具，用于生成式引擎优化，可审计并改写内容并附带保真校验。） `added 2026-12-29`
 
 ## 人工智能文本转语音
 
@@ -1458,6 +1486,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-28](daily/2026-12-28.md) �
 ## 开源人工智能模型
 
 - [NVIDIA PhysicsNeMo](https://www.tolsai.com/tools/nvidia-physicsnemo) — Open-source PyTorch framework for building, training, and deploying physics-informed AI models. （[中文](https://www.tolsai.com/zh/tools/nvidia-physicsnemo)：用于构建、训练和部署物理信息 AI 模型的开源 PyTorch 框架。） `added 2026-12-26`
+
+## 文字转视频
+
+- [pi-H3 MysticXXX_MMH3-V5](https://www.tolsai.com/tools/pi-h3-mysticxxx-mmh3-v5) — Official pi-H3 demo generating Minimax H3 videos in 2–4 steps without a video VAE decoder. （[中文](https://www.tolsai.com/zh/tools/pi-h3-mysticxxx-mmh3-v5)：官方 pi-H3 演示，可在 2–4 步内生成 Minimax H3 视频，无需视频 VAE 解码器。） `added 2026-12-29`
 
 ## 脚本到视频 AI 生成器
 
