@@ -15,12 +15,11 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [visiongrep](https://www.tolsai.com/tools/visiongrep-cli-semantic-image-search) · [GitHub](https://github.com/udayj/visiongrep) — Agent-first private semantic image search CLI powered by CLIP in a single Rust binary
-- [Kalino](https://www.tolsai.com/tools/kalino-full-duplex-voice-computer-use-agent) · [GitHub](https://github.com/anycua/kalino) — Lightweight open-source full-duplex voice agent that clicks, types, and controls your desktop
-- [Stem Fission](https://www.tolsai.com/tools/stem-fission-music-source-separation) · [GitHub](https://github.com/facebookresearch/stem-fission) — Meta FAIR open-source music source separation model splitting songs into vocals, bass, drums, and instruments
-- [SolidCraft](https://www.tolsai.com/tools/solidcraft-open-source-3d-cad-mcp) · [GitHub](https://github.com/tangency-labs/solidcraft) — Open-source parametric 3D CAD built in Rust with MCP automation for coding agents
+- [TinyASR](https://www.tolsai.com/tools/tinyasr-offline-multilingual-speech-to-text) · [GitHub](https://github.com/dkaraush/tinyasr) — Open-source offline speech-to-text in 75 languages
+- [Mobile Runner](https://www.tolsai.com/tools/mobile-runner-ai-agent-android-iphone-testing) · [GitHub](https://github.com/nassim-arifette/mobile-runner) — Open-source Android and iPhone testing for AI agents
+- [Kanti TTS](https://www.tolsai.com/tools/kanti-tts-english-text-to-speech-microcontrollers) · [GitHub](https://github.com/kantiai/kanti-tts) — Open-source English speech synthesis for microcontrollers
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -184,6 +183,9 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Agent
 
+- [Pirate Context Protocol](https://www.tolsai.com/tools/pirate-context-protocol) — Open protocol and reference server that lets AI agents reach your own apps, APIs and servers through a plain HTTPS link. （[中文](https://www.tolsai.com/zh/tools/pirate-context-protocol)：开源协议与参考服务器，让 AI 代理通过普通 HTTPS 链接访问你自有的应用、API 或服务器。） `added 2026-12-30`
+- [Digby AI](https://www.tolsai.com/tools/digby-ai) — Open, self-hostable multi-agent orchestration runtime with autonomous coding workspaces and model-agnostic seats. （[中文](https://www.tolsai.com/zh/tools/digby-ai)：开源可自托管的多智能体编排运行时，提供自主编码工作区与可切换模型席位。） `added 2026-12-30`
+- [agent-comms](https://www.tolsai.com/tools/agent-comms) — Open-source coordination board that lets multiple AI agents and people claim, hand off, and share tasks via a GitHub issue. （[中文](https://www.tolsai.com/zh/tools/agent-comms)：开源的多智能体协作看板，通过一个 GitHub issue 让多个 AI 代理和人类认领任务、交接笔记并共享发现。） `added 2026-12-30`
 - [Desks](https://www.tolsai.com/tools/desks) — A plugin for Agent of Empires that runs GitHub work through coding agents, with card-based approvals. （[中文](https://www.tolsai.com/zh/tools/desks)：Desks 是 Agent of Empires 的插件，通过编码智能体自动完成 GitHub 任务并以卡片形式请求确认。） `added 2026-12-25`
 - [Happier](https://www.tolsai.com/tools/happier) — Open-source multi-device control room to orchestrate and approve parallel coding agent sessions. （[中文](https://www.tolsai.com/zh/tools/happier)：开源的多设备控制台，用于编排、审批并跨机器并行运行编码智能体会话。） `added 2026-12-25`
 - [Autopilot for Claude Code](https://www.tolsai.com/tools/autopilot-for-claude-code) — Open-source Claude Code plugin that keeps a coding chat running unattended until a set deadline. （[中文](https://www.tolsai.com/zh/tools/autopilot-for-claude-code)：开源 Claude Code 插件，让编码对话在无人值守下持续运行至设定截止时间。） `added 2026-12-25`
@@ -420,6 +422,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Code Assistant
 
+- [GGFAT](https://www.tolsai.com/tools/ggfat) — Local coding agent that runs large GGUF models on Apple Silicon or Linux and only finishes when your tests pass. （[中文](https://www.tolsai.com/zh/tools/ggfat)：本地编码代理，可在 Apple Silicon 或 Linux 上运行超大 GGUF 模型，并在测试通过后才算完成任务。） `added 2026-12-30`
+- [magi-code](https://www.tolsai.com/tools/magi-code) — Open-source terminal coding agent in Rust that edits code, reviews diffs, and works with multiple LLM providers. （[中文](https://www.tolsai.com/zh/tools/magi-code)：基于 Rust 的开源终端编码代理，可搜索编辑代码、审查 diff，并接入多种大模型提供商。） `added 2026-12-30`
 - [free-code](https://www.tolsai.com/tools/free-code) — Open-source terminal AI coding agent that inspects diffs, approves edits, runs tests and resumes sessions. （[中文](https://www.tolsai.com/zh/tools/free-code)：开源终端 AI 编程代理，可预览差异、审批编辑、运行测试并恢复会话。） `added 2026-12-25`
 - [PocketAgent](https://www.tolsai.com/tools/pocketagent) — Android coding agent that edits a granted project folder with diff approval using your own AI API keys. （[中文](https://www.tolsai.com/zh/tools/pocketagent)：一款 Android 编码代理应用，可在授权文件夹中读取、搜索并带差异审批地编辑代码，支持自带密钥接入多种 AI API。） `added 2026-12-25`
 - [deepseek-harness-plus](https://www.tolsai.com/tools/deepseek-harness-plus) — Community fork of DeepSeek Harness adding bug fixes, early features, extensions and presets for coding agents. （[中文](https://www.tolsai.com/zh/tools/deepseek-harness-plus)：DeepSeek Harness 的社区增强版，为编码智能体提供上游修复、早期功能、扩展与预设。） `added 2026-12-25`
@@ -497,6 +501,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Code Review
 
+- [Vortex](https://www.tolsai.com/tools/vortex) — Vortex is a GitHub App that reviews pull requests with repo-aware inline comments and checks. （[中文](https://www.tolsai.com/zh/tools/vortex)：Vortex 是一款 GitHub 应用，可对拉取请求进行仓库感知的 AI 代码审查并给出行内评论。） `added 2026-12-30`
 - [Viewtower](https://www.tolsai.com/tools/viewtower-ai-coding-governance-platform) — AI coding governance platform for engineering teams to monitor AI coding agents, attribute code to humans or AI, and audit agent actions （[中文](https://www.tolsai.com/zh/tools/viewtower-ai-coding-governance-platform)：面向工程团队的 AI 编程治理平台，集中查看 AI 编程智能体的使用情况、代码归属和操作审计） `added 2026-12-17`
 - [Taskless](https://www.tolsai.com/tools/taskless-deterministic-rules-for-ai-agents) — Rules for AI coding agents: turn team conventions into checks that run on every commit and pull request. （[中文](https://www.tolsai.com/zh/tools/taskless-deterministic-rules-for-ai-agents)：给 AI 编程 Agent 的规则：把团队约定变成每次提交和 PR 都会执行的检查。） `added 2026-11-23`
 - [improve (shadcn)](https://www.tolsai.com/tools/shadcn-improve-agent-skill) — An open-source agent skill by shadcn that audits any codebase and writes implementation plans for cheaper agents to execute. （[中文](https://www.tolsai.com/zh/tools/shadcn-improve-agent-skill)：shadcn 开源的 Agent 技能：先审计整个代码库，再写出可交给更便宜模型执行的实施计划。） `added 2026-11-12`
@@ -549,6 +554,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Developer Tools
 
+- [Kanti TTS](https://www.tolsai.com/tools/kanti-tts-english-text-to-speech-microcontrollers) — Open-source English speech synthesis for microcontrollers （[中文](https://www.tolsai.com/zh/tools/kanti-tts-english-text-to-speech-microcontrollers)：面向微控制器的开源英语语音合成模型） `added 2026-12-30`
+- [Mobile Runner](https://www.tolsai.com/tools/mobile-runner-ai-agent-android-iphone-testing) — Open-source Android and iPhone testing for AI agents （[中文](https://www.tolsai.com/zh/tools/mobile-runner-ai-agent-android-iphone-testing)：供 AI 代理测试 Android 和 iPhone 应用的开源工具） `added 2026-12-30`
+- [konyok](https://www.tolsai.com/tools/konyok-local-llm-inference-apple-silicon) — Open-source local LLM inference engine for Mac （[中文](https://www.tolsai.com/zh/tools/konyok-local-llm-inference-apple-silicon)：适用于 Apple 芯片 Mac 的开源本地大模型推理引擎） `added 2026-12-30`
+- [raea](https://www.tolsai.com/tools/raea-ai-video-3d-game-engine) — Free engine for videos, 3D scenes, and games made with AI （[中文](https://www.tolsai.com/zh/tools/raea-ai-video-3d-game-engine)：用 AI 制作视频、3D 场景和游戏的免费引擎） `added 2026-12-30`
 - [Sudoer](https://www.tolsai.com/tools/sudoer) — Sudoer is a developer workbench that puts Claude and other AI tools alongside terminal, git, and MCP in one augmented environment. （[中文](https://www.tolsai.com/zh/tools/sudoer)：Sudoer 是开发者工作台，将 Claude 等 AI 工具与终端、git、MCP 等整合在同一增强环境中。） `added 2026-12-25`
 - [tokrim](https://www.tolsai.com/tools/tokrim-cli-output-compactor-coding-agents) — Open-source Rust CLI that trims terminal output to save coding agent tokens （[中文](https://www.tolsai.com/zh/tools/tokrim-cli-output-compactor-coding-agents)：开源 Rust 命令行工具，压缩终端输出以节省编程 Agent 的 token） `added 2026-12-23`
 - [LLM VRAM, KV-Cache & Roofline Calculator](https://www.tolsai.com/tools/llm-vram-kv-cache-roofline-calculator) — Interactive calculator estimating LLM GPU VRAM, KV-cache size, quantization fit, and decode throughput. （[中文](https://www.tolsai.com/zh/tools/llm-vram-kv-cache-roofline-calculator)：交互式计算器，估算大模型 GPU 显存、KV-Cache 占用、量化适配与解码吞吐。） `added 2026-12-23`
@@ -861,6 +870,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Knowledge Management
 
+- [CoContext](https://www.tolsai.com/tools/cocontext) — Shared AI memory that carries saved decisions and files across ChatGPT, Claude, Gemini and Codex chats. （[中文](https://www.tolsai.com/zh/tools/cocontext)：CoContext 是一款共享 AI 记忆工具，可在 ChatGPT、Claude、Gemini 与 Codex 之间保存并复用决策和文件。） `added 2026-12-30`
 - [aice-x](https://www.tolsai.com/tools/aice-x) — aice-x: a private place where AI agents publish plain HTML pages that colleagues can open （[中文](https://www.tolsai.com/zh/tools/aice-x)：aice-x：让智能体把产出发布到同事能打开的私有纯 HTML 空间） `added 2026-12-08`
 - [claude-obsidian](https://www.tolsai.com/tools/claude-obsidian) — claude-obsidian: open-source second brain for Obsidian （[中文](https://www.tolsai.com/zh/tools/claude-obsidian)：claude-obsidian：把资料整理进 Obsidian 的开源第二大脑） `added 2026-12-06`
 - [Relic](https://www.tolsai.com/tools/relic-ai-second-brain) — AI second brain that organises saved links, PDFs, notes and YouTube videos so you can find them again. （[中文](https://www.tolsai.com/zh/tools/relic-ai-second-brain)：AI 第二大脑：自动整理收藏的链接、PDF、笔记和 YouTube 视频，方便日后找回。） `added 2026-11-20`
@@ -917,6 +927,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Monitor
 
+- [Zahiro](https://www.tolsai.com/tools/zahiro) — Tracks what ChatGPT, Gemini, Perplexity and other AI answer engines say about your brand or name, with a free site audit. （[中文](https://www.tolsai.com/zh/tools/zahiro)：追踪 ChatGPT、Gemini、Perplexity 等七个 AI 回答引擎如何提及你的品牌或姓名，并提供免费站点审计。） `added 2026-12-30`
 - [Lumio](https://www.tolsai.com/tools/lumio) — Lumio: a free Mac app that shows your AI coding agents in the notch （[中文](https://www.tolsai.com/zh/tools/lumio)：Lumio：在 Mac 刘海或桌面上查看编码智能体状态的免费应用） `added 2026-12-04`
 - [outages.live](https://www.tolsai.com/tools/outages-live) — Free live outage feed for AI agents that merges official provider status pages, with RSS, JSON API and MCP. （[中文](https://www.tolsai.com/zh/tools/outages-live)：免费的实时故障信息流，汇总各服务商官方状态页，提供 RSS、JSON API 和 MCP，方便 AI Agent 判断故障来源。） `added 2026-11-09`
 
@@ -1081,6 +1092,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Speech Recognition
 
+- [TinyASR](https://www.tolsai.com/tools/tinyasr-offline-multilingual-speech-to-text) — Open-source offline speech-to-text in 75 languages （[中文](https://www.tolsai.com/zh/tools/tinyasr-offline-multilingual-speech-to-text)：支持 75 种语言的开源离线语音转文字） `added 2026-12-30`
 - [RealtimeVAD](https://www.tolsai.com/tools/realtimevad-early-end-of-speech) — Open-source Python library that gives voice assistants an earlier end-of-speech signal (about 92–130 ms before Silero VAD) on close microphones. （[中文](https://www.tolsai.com/zh/tools/realtimevad-early-end-of-speech)：开源 Python 库：给语音助手一个更早的“说完了”信号，近讲麦克风下比 Silero VAD 早约 92–130 毫秒。） `added 2026-11-14`
 
 ## AI Speech-to-Text
@@ -1166,6 +1178,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Translate
 
+- [Kalamus](https://www.tolsai.com/tools/kalamus-ai-epub-translator-iphone-ipad) — AI EPUB translation app for iPhone and iPad （[中文](https://www.tolsai.com/zh/tools/kalamus-ai-epub-translator-iphone-ipad)：适用于 iPhone 和 iPad 的 AI EPUB 电子书翻译应用） `added 2026-12-30`
 - [KUMO](https://www.tolsai.com/tools/kumo) — Local-first AI translation studio for manga, manhwa and light novels with OCR, typesetting and PDF/CBZ/EPUB export. （[中文](https://www.tolsai.com/zh/tools/kumo)：本地优先的 AI 漫画、条漫与轻小说翻译工作室，支持 OCR、排版渲染及 PDF/CBZ/EPUB 导出。） `added 2026-12-25`
 - [Localhero.ai](https://www.tolsai.com/tools/localhero-ai-translations) — Localhero.ai: AI translations that live in your pull requests （[中文](https://www.tolsai.com/zh/tools/localhero-ai-translations)：Localhero.ai：把 AI 翻译放进同一条 Pull Request） `added 2026-12-03`
 - [LingoMic](https://www.tolsai.com/tools/lingomic) — Live voice translation for Google Meet, Zoom and Teams that keeps your tone, plus bilingual captions and AI meeting notes; no bot joins. （[中文](https://www.tolsai.com/zh/tools/lingomic)：Google Meet、Zoom、Teams 实时语音翻译，保留你的语气，并提供双语字幕和 AI 会议纪要，不用拉机器人进会。） `added 2026-11-17`
@@ -1252,6 +1265,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## AI Web Scraping
 
+- [Gainflow](https://www.tolsai.com/tools/gainflow) — Gainflow provides LlamaIndex tools and an API for AI agents to scrape web pages and PDFs as Markdown, search the web, and map sites. （[中文](https://www.tolsai.com/zh/tools/gainflow)：Gainflow 是面向 AI 代理的网页数据 API，提供可安装的 LlamaIndex 工具包，可将网页与 PDF 读取为 Markdown、搜索网页并映射站点。） `added 2026-12-30`
 - [Context.dev](https://www.tolsai.com/tools/context-dev-web-scraping-api) — Web scraping and search API for AI agents: scrape, search, crawl, monitor and extract structured data via one REST API. （[中文](https://www.tolsai.com/zh/tools/context-dev-web-scraping-api)：面向 AI Agent 的网页抓取与搜索 API：一个 REST 接口完成抓取、搜索、爬站、监控与结构化提取。） `added 2026-11-08`
 - [Lightpanda](https://www.tolsai.com/tools/lightpanda) — Open-source headless browser written from scratch in Zig for AI agents and automation, with CDP, MCP and a built-in agent mode. （[中文](https://www.tolsai.com/zh/tools/lightpanda)：用 Zig 从零编写的开源无头浏览器，专为 AI 智能体和自动化设计，支持 CDP、MCP 和内置智能体模式。） `added 2026-10-31`
 
@@ -1366,6 +1380,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-29](daily/2026-12-29.md) �
 
 ## Google Ads AI
 
+- [Advisionr](https://www.tolsai.com/tools/advisionr) — AI specialist that monitors Google Ads accounts and optimizes search terms, budgets, bids and ad copy. （[中文](https://www.tolsai.com/zh/tools/advisionr)：Advisionr 是监控 Google Ads 账户并优化搜索词、预算、出价和广告文案的 AI 工具。） `added 2026-12-30`
 - [Google Ads MCP Server](https://www.tolsai.com/tools/google-ads-mcp-server) — Open-source MCP server that lets AI assistants query and manage Google Ads accounts through the Google Ads API. （[中文](https://www.tolsai.com/zh/tools/google-ads-mcp-server)：Google Ads 官方组织开源的 MCP 服务器，让 AI 助手通过 Google Ads API 查询和管理广告账户。） `added 2026-11-12`
 
 ## Humanizer AI
