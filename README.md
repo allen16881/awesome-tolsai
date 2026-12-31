@@ -15,11 +15,12 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [TinyASR](https://www.tolsai.com/tools/tinyasr-offline-multilingual-speech-to-text) · [GitHub](https://github.com/dkaraush/tinyasr) — Open-source offline speech-to-text in 75 languages
-- [Mobile Runner](https://www.tolsai.com/tools/mobile-runner-ai-agent-android-iphone-testing) · [GitHub](https://github.com/nassim-arifette/mobile-runner) — Open-source Android and iPhone testing for AI agents
-- [Kanti TTS](https://www.tolsai.com/tools/kanti-tts-english-text-to-speech-microcontrollers) · [GitHub](https://github.com/kantiai/kanti-tts) — Open-source English speech synthesis for microcontrollers
+- [Warp TTS](https://www.tolsai.com/tools/warp-tts-browser-webassembly-english-speech) · [GitHub](https://github.com/chuanqisun/warp-tts) — Local English text-to-speech for web browsers
+- [Fincept Terminal](https://www.tolsai.com/tools/fincept-terminal-open-source-ai-finance) · [GitHub](https://github.com/fincept-corporation/finceptterminal) — Open-source desktop financial app with AI analysis
+- [Marketing Skills](https://www.tolsai.com/tools/marketing-skills-claude-code-seo-copywriting) · [GitHub](https://github.com/coreyhaines31/marketingskills) — Open-source marketing skills for AI agents
+- [Wet Pixels](https://www.tolsai.com/tools/wet-pixels-ai-pixel-art-godot-lighting) · [GitHub](https://github.com/deadinternetstudios/wet-pixels) — AI pixel art and animation for game developers
 
-All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2026-12-31](daily/2026-12-31.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -40,6 +41,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 - [AI Coaching](#ai-coaching)
 - [AI Code Assistant](#ai-code-assistant)
 - [AI Code Review](#ai-code-review)
+- [AI Contract Management](#ai-contract-management)
 - [AI Copilot](#ai-copilot)
 - [AI Course](#ai-course)
 - [AI CRM](#ai-crm)
@@ -52,6 +54,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 - [AI Drawing](#ai-drawing)
 - [AI Dubbing](#ai-dubbing)
 - [AI Email Assistant](#ai-email-assistant)
+- [AI Face Swap Video](#ai-face-swap-video)
 - [AI For Data Analytics](#ai-for-data-analytics)
 - [AI for Finance](#ai-for-finance)
 - [AI For Finance](#ai-for-finance)
@@ -68,6 +71,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 - [AI Inference](#ai-inference)
 - [AI Interior Design](#ai-interior-design)
 - [AI Investing](#ai-investing)
+- [AI Jobs](#ai-jobs)
 - [AI Knowledge Base](#ai-knowledge-base)
 - [AI Knowledge Graph](#ai-knowledge-graph)
 - [AI Knowledge Management](#ai-knowledge-management)
@@ -83,6 +87,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 - [AI Observability](#ai-observability)
 - [AI OCR](#ai-ocr)
 - [AI PDF](#ai-pdf)
+- [AI Photo Editor](#ai-photo-editor)
 - [AI Plagiarism Checker](#ai-plagiarism-checker)
 - [AI Presentation Generator](#ai-presentation-generator)
 - [AI Productivity Tools](#ai-productivity-tools)
@@ -94,12 +99,14 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 - [AI Research Tool](#ai-research-tool)
 - [AI Resume Builder](#ai-resume-builder)
 - [AI Sales](#ai-sales)
+- [AI Sales Assistant](#ai-sales-assistant)
 - [AI Search Engine](#ai-search-engine)
 - [AI Security](#ai-security)
 - [AI SEO Tools](#ai-seo-tools)
 - [AI Shopping Assistant](#ai-shopping-assistant)
 - [AI Short Video Generator](#ai-short-video-generator)
 - [AI Social Media](#ai-social-media)
+- [AI Social Media Post Generator](#ai-social-media-post-generator)
 - [AI Speech Recognition](#ai-speech-recognition)
 - [AI Speech-to-Text](#ai-speech-to-text)
 - [AI Spreadsheet](#ai-spreadsheet)
@@ -169,6 +176,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI 3D Model Generator
 
+- [TellCAD](https://www.tolsai.com/tools/tellcad-ai-parametric-cad-browser-3d) — Turn text into adjustable 3D CAD models with AI （[中文](https://www.tolsai.com/zh/tools/tellcad-ai-parametric-cad-browser-3d)：用 AI 将文字描述变成可调整的 3D CAD 模型） `added 2026-12-31`
 - [Blender Skills](https://www.tolsai.com/tools/blender-skills-agent-skills-for-blender) — Blender Skills: skill pack for Blender artists that lets Cursor, Claude Code and Codex model, shade and render through Blender MCP （[中文](https://www.tolsai.com/zh/tools/blender-skills-agent-skills-for-blender)：Blender Skills：面向 Blender 创作者的开源技能包，让 Cursor、Claude Code、Codex 通过 Blender MCP 完成建模、材质和渲染） `added 2026-12-15`
 - [text-to-cad](https://www.tolsai.com/tools/text-to-cad-ai-cad-plugin-coding-agents) — text-to-cad: CAD plugin that lets Claude Code, Codex and other coding agents design 3D parts from text, export STEP or STL and run manufacturing checks （[中文](https://www.tolsai.com/zh/tools/text-to-cad-ai-cad-plugin-coding-agents)：text-to-cad：让 Claude Code、Codex 等编程智能体按文字描述设计 3D 零件的开源 CAD 插件，可导出 STEP、STL 并做制造检查） `added 2026-12-15`
 - [torno](https://www.tolsai.com/tools/torno-ai-cad-workbench-claude-code-build123d) — Desktop workbench for making CAD parts with Claude Code and build123d. （[中文](https://www.tolsai.com/zh/tools/torno-ai-cad-workbench-claude-code-build123d)：用 Claude Code 写 build123d 代码画 CAD 零件的桌面工作台。） `added 2026-11-27`
@@ -422,6 +430,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI Code Assistant
 
+- [ChatDBG](https://www.tolsai.com/tools/chatdbg) — AI debugging assistant that integrates LLMs into pdb, lldb and gdb to explain crashes and suggest fixes. （[中文](https://www.tolsai.com/zh/tools/chatdbg)：将大语言模型集成进 pdb、lldb、gdb 的 AI 调试助手，可解释崩溃原因并给出修复建议。） `added 2026-12-31`
+- [OpenDesign MCP](https://www.tolsai.com/tools/opendesign-mcp-ui-components-coding-agents) — Find ready-made UI components from coding agents （[中文](https://www.tolsai.com/zh/tools/opendesign-mcp-ui-components-coding-agents)：让编程代理查找现成界面组件的 MCP 工具） `added 2026-12-31`
 - [GGFAT](https://www.tolsai.com/tools/ggfat) — Local coding agent that runs large GGUF models on Apple Silicon or Linux and only finishes when your tests pass. （[中文](https://www.tolsai.com/zh/tools/ggfat)：本地编码代理，可在 Apple Silicon 或 Linux 上运行超大 GGUF 模型，并在测试通过后才算完成任务。） `added 2026-12-30`
 - [magi-code](https://www.tolsai.com/tools/magi-code) — Open-source terminal coding agent in Rust that edits code, reviews diffs, and works with multiple LLM providers. （[中文](https://www.tolsai.com/zh/tools/magi-code)：基于 Rust 的开源终端编码代理，可搜索编辑代码、审查 diff，并接入多种大模型提供商。） `added 2026-12-30`
 - [free-code](https://www.tolsai.com/tools/free-code) — Open-source terminal AI coding agent that inspects diffs, approves edits, runs tests and resumes sessions. （[中文](https://www.tolsai.com/zh/tools/free-code)：开源终端 AI 编程代理，可预览差异、审批编辑、运行测试并恢复会话。） `added 2026-12-25`
@@ -510,6 +520,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 - [PatchWave](https://www.tolsai.com/tools/patchwave) — GitHub App that analyzes, fixes and auto-merges Dependabot PRs using static analysis plus agents. （[中文](https://www.tolsai.com/zh/tools/patchwave)：GitHub App：用静态分析 + 智能体分析、修复并自动合并 Dependabot PR。） `added 2026-10-21`
 - [Cloudflare Security Audit Skill](https://www.tolsai.com/tools/cloudflare-security-audit-skill) — A coding-agent skill from Cloudflare for multi-phase security audits with verified, machine-readable findings. （[中文](https://www.tolsai.com/zh/tools/cloudflare-security-audit-skill)：Cloudflare 出品的编程智能体技能，执行多阶段安全审计，输出经独立验证、机器可读的结果。） `added 2026-10-20`
 
+## AI Contract Management
+
+- [Drafa](https://www.tolsai.com/tools/drafa) — AI contract agent that drafts, reviews, negotiates, e-signs and tracks contracts from first draft to renewal. （[中文](https://www.tolsai.com/zh/tools/drafa)：Drafa 是一款 AI 合同代理，可起草、审查、谈判、电子签署并跟踪合同续约与义务。） `added 2026-12-31`
+
 ## AI Copilot
 
 - [Kogvio](https://www.tolsai.com/tools/kogvio-system-wide-ai-vision-copilot) — Kogvio: a system-wide AI vision copilot for your screen （[中文](https://www.tolsai.com/zh/tools/kogvio-system-wide-ai-vision-copilot)：Kogvio：全系统 AI 视觉助手，框选屏幕即可讲解） `added 2026-12-01`
@@ -554,6 +568,8 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI Developer Tools
 
+- [Warp TTS](https://www.tolsai.com/tools/warp-tts-browser-webassembly-english-speech) — Local English text-to-speech for web browsers （[中文](https://www.tolsai.com/zh/tools/warp-tts-browser-webassembly-english-speech)：在浏览器本地运行的英语文本转语音） `added 2026-12-31`
+- [Canvas Pulse MCP](https://www.tolsai.com/tools/canvas-pulse-mcp-ai-webgl-canvas-debugging) — Help AI agents debug Canvas and WebGL apps （[中文](https://www.tolsai.com/zh/tools/canvas-pulse-mcp-ai-webgl-canvas-debugging)：帮助 AI 代理调试 Canvas 和 WebGL 应用） `added 2026-12-31`
 - [Kanti TTS](https://www.tolsai.com/tools/kanti-tts-english-text-to-speech-microcontrollers) — Open-source English speech synthesis for microcontrollers （[中文](https://www.tolsai.com/zh/tools/kanti-tts-english-text-to-speech-microcontrollers)：面向微控制器的开源英语语音合成模型） `added 2026-12-30`
 - [Mobile Runner](https://www.tolsai.com/tools/mobile-runner-ai-agent-android-iphone-testing) — Open-source Android and iPhone testing for AI agents （[中文](https://www.tolsai.com/zh/tools/mobile-runner-ai-agent-android-iphone-testing)：供 AI 代理测试 Android 和 iPhone 应用的开源工具） `added 2026-12-30`
 - [konyok](https://www.tolsai.com/tools/konyok-local-llm-inference-apple-silicon) — Open-source local LLM inference engine for Mac （[中文](https://www.tolsai.com/zh/tools/konyok-local-llm-inference-apple-silicon)：适用于 Apple 芯片 Mac 的开源本地大模型推理引擎） `added 2026-12-30`
@@ -740,8 +756,13 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 - [Koltrix](https://www.tolsai.com/tools/koltrix-ai-team-inbox) — AI-run team inbox and email API: shared inbox on your domain, agents with their own addresses, plus SMTP relay and MCP. （[中文](https://www.tolsai.com/zh/tools/koltrix-ai-team-inbox)：由 AI 打理的团队收件箱 + 邮件 API：自有域名共享邮箱、Agent 独立地址，附 SMTP 中继与 MCP。） `added 2026-11-08`
 - [Pidgeon](https://www.tolsai.com/tools/pidgeon-ai) — EU-hosted email inboxes for AI agents, with an API, webhooks, IMAP/SMTP, MCP and a firewall that screens inbound mail. （[中文](https://www.tolsai.com/zh/tools/pidgeon-ai)：为 AI 智能体提供的欧盟托管邮箱：API、Webhook、IMAP/SMTP、MCP，以及会筛查来信的防火墙。） `added 2026-10-30`
 
+## AI Face Swap Video
+
+- [LiveGen](https://www.tolsai.com/tools/livegen) — Browser-based real-time AI face swap for webcams, streaming to OBS, and video calls. （[中文](https://www.tolsai.com/zh/tools/livegen)：LiveGen 是一款可在浏览器中实时进行 AI 换脸并推流至 OBS 的工具。） `added 2026-12-31`
+
 ## AI For Data Analytics
 
+- [Prereasoner](https://www.tolsai.com/tools/prereasoner-interpretable-ai-spreadsheets-databases) — Traceable AI answers for spreadsheets and databases （[中文](https://www.tolsai.com/zh/tools/prereasoner-interpretable-ai-spreadsheets-databases)：可追溯计算过程的表格与数据库 AI 问答） `added 2026-12-31`
 - [DashPrompts](https://www.tolsai.com/tools/dashprompts-ai-power-bi-dashboard-generator) — AI Power BI dashboard generator: upload CSV or Excel, describe it, get an editable .pbip. （[中文](https://www.tolsai.com/zh/tools/dashprompts-ai-power-bi-dashboard-generator)：AI 生成 Power BI 仪表板：上传 CSV 或 Excel，一句话描述就出可编辑报表） `added 2026-11-29`
 - [SaturnSQL Context](https://www.tolsai.com/tools/saturnsql-context-layer-for-ai) — Context layer that teaches Claude, ChatGPT and Cursor what your database columns mean, so AI answers match your team's numbers. （[中文](https://www.tolsai.com/zh/tools/saturnsql-context-layer-for-ai)：数据库 AI 上下文层：告诉 Claude、ChatGPT、Cursor 每个字段是什么意思，查数不再算错。） `added 2026-11-21`
 - [Wren AI](https://www.tolsai.com/tools/wren-ai-genbi-text-to-sql) — Open-source GenBI engine: a governed semantic layer so AI agents turn business questions into correct SQL and dashboards. （[中文](https://www.tolsai.com/zh/tools/wren-ai-genbi-text-to-sql)：开源 GenBI 引擎：给 AI Agent 提供受治理的语义层，把业务问题转成正确的 SQL 和看板。） `added 2026-11-16`
@@ -756,6 +777,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI For Finance
 
+- [Fincept Terminal](https://www.tolsai.com/tools/fincept-terminal-open-source-ai-finance) — Open-source desktop financial app with AI analysis （[中文](https://www.tolsai.com/zh/tools/fincept-terminal-open-source-ai-finance)：内置 AI 分析的开源桌面金融终端） `added 2026-12-31`
 - [Dexter](https://www.tolsai.com/tools/dexter-financial-research-agent) — Open-source autonomous agent for deep financial research, described as Claude Code for finance. （[中文](https://www.tolsai.com/zh/tools/dexter-financial-research-agent)：开源的自主金融研究 Agent，定位是“专做金融研究的 Claude Code”。） `added 2026-11-10`
 - [Daily Stock Analysis (DSA)](https://www.tolsai.com/tools/daily-stock-analysis-dsa) — Open-source LLM-powered stock analysis system that sends a daily decision dashboard for your watchlist. （[中文](https://www.tolsai.com/zh/tools/daily-stock-analysis-dsa)：开源的 LLM 股票智能分析系统，每天为自选股生成并推送“决策仪表盘”。） `added 2026-11-10`
 - [Thesis](https://www.tolsai.com/tools/thesis-investment-tracker) — Investment thesis tracker that checks filings, earnings and headlines against why you own each stock. （[中文](https://www.tolsai.com/zh/tools/thesis-investment-tracker)：投资论点追踪：对照你持股理由，检查公告、财报与新闻是否仍成立。） `added 2026-11-07`
@@ -767,6 +789,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI Game Generator
 
+- [Wet Pixels](https://www.tolsai.com/tools/wet-pixels-ai-pixel-art-godot-lighting) — AI pixel art and animation for game developers （[中文](https://www.tolsai.com/zh/tools/wet-pixels-ai-pixel-art-godot-lighting)：用 AI 制作游戏像素画和动画） `added 2026-12-31`
 - [Three.js Game Skills](https://www.tolsai.com/tools/threejs-game-skills) — Three.js Game Skills: skill pack that lets Codex, Claude Code and Antigravity build playable Three.js browser games （[中文](https://www.tolsai.com/zh/tools/threejs-game-skills)：Three.js Game Skills：让 Codex、Claude Code 和 Antigravity 制作可玩的 Three.js 浏览器游戏的开源技能包） `added 2026-12-11`
 - [OpenGame](https://www.tolsai.com/tools/opengame) — OpenGame: open-source game agent that turns Claude Code, Codex and other local coding agents into a studio for 3D and mini-games （[中文](https://www.tolsai.com/zh/tools/opengame)：OpenGame：开源游戏智能体，把 Claude Code、Codex 等本地编程智能体变成制作 3D 和迷你游戏的游戏工作室） `added 2026-12-09`
 - [OhMyGame](https://www.tolsai.com/tools/ohmygame) — Open-source AI game studio: describe a game and an agent designs it, makes assets, builds, playtests and publishes it. （[中文](https://www.tolsai.com/zh/tools/ohmygame)：开源 AI 游戏工作室：描述你的游戏，Agent 负责设计、做素材、写代码、试玩并发布。） `added 2026-11-11`
@@ -798,6 +821,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI Image Generator
 
+- [LabTool AI](https://www.tolsai.com/tools/labtool-ai) — LabTool AI generates and edits images and videos with multiple AI models on one infinite canvas. （[中文](https://www.tolsai.com/zh/tools/labtool-ai)：LabTool AI 是一个在无限画布上用多种 AI 模型生成和编辑图像与视频的在线工具。） `added 2026-12-31`
 - [Midjourney V9](https://www.tolsai.com/tools/midjourney-v9) — Midjourney V9: Midjourney's next-generation image model, the default since December 9, 2026, with live preview, thinking mode and a 4K upscaler （[中文](https://www.tolsai.com/zh/tools/midjourney-v9)：Midjourney V9：Midjourney 的新一代图像模型，2026 年 12 月 9 日起成为默认版本，新增实时预览、思考模式和 4K 放大） `added 2026-12-11`
 - [Nano Banana 3](https://www.tolsai.com/tools/nano-banana-3) — Nano Banana 3: Google's image generation and editing model with precise object-level edits, transparent backgrounds and layer splitting （[中文](https://www.tolsai.com/zh/tools/nano-banana-3)：Nano Banana 3：Google 发布的图像生成与编辑模型，支持按对象精确修改、透明背景和图层拆分） `added 2026-12-11`
 - [Ideogram 4.6 Dev](https://www.tolsai.com/tools/ideogram-4-6-dev) — Ideogram 4.6 Dev: Ideogram's open-weights image editing model that makes one requested change and keeps the rest of the image （[中文](https://www.tolsai.com/zh/tools/ideogram-4-6-dev)：Ideogram 4.6 Dev：Ideogram 发布的开放权重图像编辑模型，用一句指令精确修改图片并保留其余部分） `added 2026-12-11`
@@ -850,6 +874,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 - [Claude Trading Skills](https://www.tolsai.com/tools/claude-trading-skills) — Open-source Claude Skills toolkit for individual investors: daily market checks, portfolio reviews, swing screens and trade journaling. （[中文](https://www.tolsai.com/zh/tools/claude-trading-skills)：开源 Claude Skills 交易工作流：每日市况检查、组合周度复盘、波段选股和交易日志，面向个人投资者。） `added 2026-11-14`
 
+## AI Jobs
+
+- [Frontrunner Jobs](https://www.tolsai.com/tools/frontrunner-jobs) — AI job search agent that matches your resume to roles and reaches hiring managers via LinkedIn and email. （[中文](https://www.tolsai.com/zh/tools/frontrunner-jobs)：AI 求职代理，根据简历匹配职位并通过 LinkedIn 和邮件直接联系招聘经理。） `added 2026-12-31`
+
 ## AI Knowledge Base
 
 - [obsidian-wiki](https://www.tolsai.com/tools/obsidian-wiki) — obsidian-wiki: skill framework that lets AI agents build and maintain a personal knowledge wiki in Obsidian （[中文](https://www.tolsai.com/zh/tools/obsidian-wiki)：obsidian-wiki：让 AI 智能体在 Obsidian 中搭建并维护个人知识库的开源技能框架） `added 2026-12-11`
@@ -899,6 +927,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI Marketing
 
+- [Marketing Skills](https://www.tolsai.com/tools/marketing-skills-claude-code-seo-copywriting) — Open-source marketing skills for AI agents （[中文](https://www.tolsai.com/zh/tools/marketing-skills-claude-code-seo-copywriting)：面向 AI 代理的开源营销技能库） `added 2026-12-31`
 - [Winch](https://www.tolsai.com/tools/winch-aso) — Mac app for App Store and Google Play optimization run by your own AI agent: tracks keywords in 175 countries, rewrites listings and draws store art. （[中文](https://www.tolsai.com/zh/tools/winch-aso)：让你自己的 AI 智能体来做应用商店优化（ASO）的 Mac 应用：追踪 175 个国家的关键词、重写商店文案、生成商店图。） `added 2026-11-01`
 - [MarketMee](https://www.tolsai.com/tools/marketmee) — AI marketing app that creates and commits videos, images and posts on LinkedIn, X, Facebook and Instagram. （[中文](https://www.tolsai.com/zh/tools/marketmee)：AI 营销应用：自动生成视频、图片和帖子，并发布到 LinkedIn、X、Facebook、Instagram。） `added 2026-10-23`
 
@@ -965,6 +994,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 - [Gamma PDF](https://www.tolsai.com/tools/gamma-pdf-ai-paper-reader) — Open-source, self-hostable PDF reader for papers with outliner notes, live LaTeX and an AI that gives cited answers. （[中文](https://www.tolsai.com/zh/tools/gamma-pdf-ai-paper-reader)：开源、可自建的论文 PDF 阅读器，带大纲笔记、实时 LaTeX，AI 回答附原文引用。） `added 2026-11-16`
 
+## AI Photo Editor
+
+- [Krea 2 Turbo Revamped: Image Editor](https://www.tolsai.com/tools/krea-2-turbo-revamped-image-editor) — A running Gradio app for prompt-based image editing and text-to-image generation with Krea 2 Turbo. （[中文](https://www.tolsai.com/zh/tools/krea-2-turbo-revamped-image-editor)：一个可在线使用的 Gradio 应用，支持按提示词编辑图像并保持风格一致，也可文生图。） `added 2026-12-31`
+
 ## AI Plagiarism Checker
 
 - [AEGIS Integrity](https://www.tolsai.com/tools/aegis-integrity-ai-citation-checker) — AEGIS: catch invented citations and AI-text signals in a manuscript （[中文](https://www.tolsai.com/zh/tools/aegis-integrity-ai-citation-checker)：AEGIS：查论文虚构引用和 AI 写作痕迹的开源工具） `added 2026-11-30`
@@ -1026,6 +1059,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 - [Sellbird](https://www.tolsai.com/tools/sellbird) — Sellbird: open-source outreach that runs on your Claude or ChatGPT plan （[中文](https://www.tolsai.com/zh/tools/sellbird)：Sellbird：可在你已有的 Claude 或 ChatGPT 套餐上运行的开源外联工具） `added 2026-12-05`
 - [Harvey (AI Sales Agent)](https://www.tolsai.com/tools/harvey-ai-sales-agent) — Open-source autonomous sales agent that runs on your Claude Code or Codex subscription: finds prospects, writes cold email and works replies. （[中文](https://www.tolsai.com/zh/tools/harvey-ai-sales-agent)：开源的自主销售智能体，用你的 Claude Code 或 Codex 订阅运行：找潜在客户、写冷邮件、跟进回复。） `added 2026-11-01`
+
+## AI Sales Assistant
+
+- [Gelee](https://www.tolsai.com/tools/gelee) — AI SDR that finds LinkedIn buyers, sends personalized outreach, replies to messages and books sales calls. （[中文](https://www.tolsai.com/zh/tools/gelee)：Gelee 是一款 AI 销售开发代表，可在 LinkedIn 上寻找买家、发送个性化外联消息、自动回复并预约销售通话。） `added 2026-12-31`
 
 ## AI Search Engine
 
@@ -1090,6 +1127,10 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 - [xiaohongshu-mcp](https://www.tolsai.com/tools/xiaohongshu-mcp) — Open-source MCP server that lets AI assistants log in to Xiaohongshu (RedNote), publish image and video posts, search notes and read post details and comments. （[中文](https://www.tolsai.com/zh/tools/xiaohongshu-mcp)：开源 MCP 服务：让 AI 助手登录小红书，发布图文和视频笔记，搜索内容，读取笔记详情和评论。） `added 2026-11-05`
 - [Postiz](https://www.tolsai.com/tools/postiz) — Open-source, agentic social media scheduling tool with AI features, analytics, team collaboration and an API for n8n, Make and Zapier. （[中文](https://www.tolsai.com/zh/tools/postiz)：开源的“智能体化”社交媒体排程工具：带 AI 创作、数据分析、团队协作，并提供可接 n8n、Make、Zapier 的 API。） `added 2026-10-27`
 
+## AI Social Media Post Generator
+
+- [PostDrip](https://www.tolsai.com/tools/postdrip) — PostDrip is an AI agent that writes, designs and auto-publishes a daily social media post for your business. （[中文](https://www.tolsai.com/zh/tools/postdrip)：PostDrip 是一款 AI 代理，可自动为企业撰写、设计并每日发布社交媒体帖子。） `added 2026-12-31`
+
 ## AI Speech Recognition
 
 - [TinyASR](https://www.tolsai.com/tools/tinyasr-offline-multilingual-speech-to-text) — Open-source offline speech-to-text in 75 languages （[中文](https://www.tolsai.com/zh/tools/tinyasr-offline-multilingual-speech-to-text)：支持 75 种语言的开源离线语音转文字） `added 2026-12-30`
@@ -1134,6 +1175,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI Testing
 
+- [FlowReplay](https://www.tolsai.com/tools/flowreplay) — Python package for regression testing AI agents by recording tool calls and replaying them with a live model. （[中文](https://www.tolsai.com/zh/tools/flowreplay)：FlowReplay 是一个 Python 包，通过录制工具调用并用实时模型回放来对 AI 智能体进行回归测试。） `added 2026-12-31`
 - [ShipCheck](https://www.tolsai.com/tools/shipcheck-ai-first-time-user-web-app-testing) — AI agent that tests your web app like a first-time user on phone and desktop （[中文](https://www.tolsai.com/zh/tools/shipcheck-ai-first-time-user-web-app-testing)：AI Agent 模拟首次访问用户，在手机和电脑浏览器上测试你的网站） `added 2026-12-23`
 - [TUI-Test](https://www.tolsai.com/tools/microsoft-tui-test-terminal-testing-ai-agents) — Microsoft open-source tool to control, test and record terminal apps, usable by AI agents （[中文](https://www.tolsai.com/zh/tools/microsoft-tui-test-terminal-testing-ai-agents)：微软开源的终端应用控制、测试与录制工具，可供 AI Agent 操作终端） `added 2026-12-23`
 - [Agnost AI](https://www.tolsai.com/tools/agnost-ai) — Trace AI-agent runs and turn recorded conversations into regression evaluations. （[中文](https://www.tolsai.com/zh/tools/agnost-ai)：收集 AI 代理的运行记录，把真实对话转为可重复运行的回归评测。） `added 2026-12-09`
@@ -1288,6 +1330,7 @@ All daily lists: [daily/](daily/) · Latest: [2026-12-30](daily/2026-12-30.md) �
 
 ## AI Writing Assistants
 
+- [XST Writing Assistant](https://www.tolsai.com/tools/xst-writing-assistant) — An English writing assistant that rewrites paragraphs to improve clarity and flow, with a free 300-word trial. （[中文](https://www.tolsai.com/zh/tools/xst-writing-assistant)：一款英文写作助手，可改写段落以提升清晰度与流畅度，并提供 300 词免费试用。） `added 2026-12-31`
 - [Timbre](https://www.tolsai.com/tools/timbre-ai-writing-voice) — Timbre: a profile that helps AI write in your voice （[中文](https://www.tolsai.com/zh/tools/timbre-ai-writing-voice)：Timbre：让常用 AI 学会按你的文风写） `added 2026-12-03`
 - [Semantic Zoom](https://www.tolsai.com/tools/semantic-zoom-mac-app-plain-english-rewriter) — Mac app that turns workplace English into plain English and makes your replies sound natural. （[中文](https://www.tolsai.com/zh/tools/semantic-zoom-mac-app-plain-english-rewriter)：Mac 英文邮件润色和翻译助手：把地道英文读懂，把中式英语改自然） `added 2026-11-29`
 - [Draftmux](https://www.tolsai.com/tools/draftmux-polish-agent-written-pr-descriptions-slack-updates) — Editor for polishing the PR descriptions, issues and Slack updates your coding agent writes. （[中文](https://www.tolsai.com/zh/tools/draftmux-polish-agent-written-pr-descriptions-slack-updates)：让编程 Agent 起草 PR 说明和 Slack 消息，边改边看效果。） `added 2026-11-27`
