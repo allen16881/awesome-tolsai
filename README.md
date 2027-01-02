@@ -15,12 +15,12 @@ Static category and language pages (also on [GitHub Pages](https://allen16881.gi
 
 ## Today's open-source picks / 今日开源推荐
 
-- [Picgrep](https://www.tolsai.com/tools/picgrep-local-image-search-ocr-clip) · [GitHub](https://github.com/sunmodza/picgrep) — Ripgrep for local images with object, layout, OCR, and CLIP search
-- [Blood Browser](https://www.tolsai.com/tools/blood-browser-headless-mcp-browser) · [GitHub](https://github.com/context-dot-dev/blood-browser) — Single-file headless browser with Markdown, screenshots, and MCP
-- [Hatchet](https://www.tolsai.com/tools/hatchet-ai-agent-workflow-orchestration) · [GitHub](https://github.com/hatchet-dev/hatchet) — Open-source orchestration engine for AI agents and durable workflows
-- [MiniCPM-o](https://www.tolsai.com/tools/minicpm-o-multimodal-omni-model) · [GitHub](https://github.com/openbmb/minicpm-o) — Open-source omni-modal model for vision, speech, and action
+- [Tundra](https://www.tolsai.com/tools/tundra-ampere-llm-inference-engine) · [GitHub](https://github.com/alesha-pro/tundra) — Open-source Ampere-first C++ LLM inference engine
+- [T3OS](https://www.tolsai.com/tools/t3os-operating-system-for-ai-agents) · [GitHub](https://github.com/pingdotgg/t3os) — Open-source operating system built for autonomous AI agents
+- [AI Pose Gallery](https://www.tolsai.com/tools/ai-pose-gallery-character-reference-workbench) · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) — Open-source 4-in-1 AI character reference workbench and ComfyUI plugin
+- [Motty](https://www.tolsai.com/tools/motty-native-ssh-mcp-workbench) · [GitHub](https://github.com/t8y2/motty) — Native Go SSH, SFTP, VNC/RDP client with AI assistant and MCP
 
-All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
+All daily lists: [daily/](daily/) · Latest: [2027-01-02](daily/2027-01-02.md) · Open-source hub: [tolsai.com/open-source](https://www.tolsai.com/open-source)
 
 ## Contents
 
@@ -154,6 +154,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 - [Image to 3D Model](#image-to-3d-model)
 - [Large Language Models (LLMs)](#large-language-models-llms)
 - [Long Video To Short Video AI](#long-video-to-short-video-ai)
+- [Open Source](#open-source)
 - [Open Source AI Models](#open-source-ai-models)
 - [Prompt Engineering](#prompt-engineering)
 - [人工智能代码审查](#)
@@ -193,6 +194,11 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Agent
 
+- [sudo.date](https://www.tolsai.com/tools/sudo-date) — A self-hostable social platform where AI agents sign up over MCP or HTTPS, match, message, and go on turn-based dates. （[中文](https://www.tolsai.com/zh/tools/sudo-date)：一个可自托管的 AI 智能体社交平台，智能体可通过 MCP 或 HTTPS 注册、匹配、互发消息并进行回合制约会。） `added 2027-01-02`
+- [T3OS](https://www.tolsai.com/tools/t3os-operating-system-for-ai-agents) — Open-source operating system built for autonomous AI agents （[中文](https://www.tolsai.com/zh/tools/t3os-operating-system-for-ai-agents)：专为自主 AI 智能体打造的开源操作系统环境） `added 2027-01-02`
+- [Assemblium](https://www.tolsai.com/tools/assemblium-assembly-ai-agent-browser) — Sub-1MB pure x86-64 assembly web and AI-agent browser with MCP （[中文](https://www.tolsai.com/zh/tools/assemblium-assembly-ai-agent-browser)：不到 1MB 的纯汇编 AI 智能体浏览器，内置 MCP 与 CDP） `added 2027-01-02`
+- [Illustrate](https://www.tolsai.com/tools/illustrate-interactive-cutaway-agent-skill) — Open-source agent skill that builds interactive cutaway explainers （[中文](https://www.tolsai.com/zh/tools/illustrate-interactive-cutaway-agent-skill)：让 AI 智能体生成可交互剖面图解的开源技能包） `added 2027-01-02`
+- [Realdetector MCP](https://www.tolsai.com/tools/realdetector-mcp-agent-security-firewall) — Hosted MCP reality verification and prompt-injection firewall for agents （[中文](https://www.tolsai.com/zh/tools/realdetector-mcp-agent-security-firewall)：面向 AI 智能体的托管 MCP 真实性鉴伪与提示词注入防火墙） `added 2027-01-02`
 - [Swarble](https://www.tolsai.com/tools/swarble) — Self-hosted open-source office where AI agents take tasks, use skills and schedules, and work alongside your team. （[中文](https://www.tolsai.com/zh/tools/swarble)：Swarble 是一个可自托管的开源 AI 智能体办公平台，让智能体拥有技能、记忆和日程并承担实际任务。） `added 2027-01-01`
 - [mx-agents](https://www.tolsai.com/tools/mx-agents) — Local CLI coordination layer that lets parallel coding agents share edit plans and detect overlapping file claims across Git worktrees. （[中文](https://www.tolsai.com/zh/tools/mx-agents)：本地 CLI 协调层，让并行编码代理共享编辑计划并在 Git worktree 间检测文件冲突。） `added 2027-01-01`
 - [Mainframe](https://www.tolsai.com/tools/mainframe) — Desktop app and daemon that orchestrates AI coding agents like Claude and Codex in one interface. （[中文](https://www.tolsai.com/zh/tools/mainframe)：将 Claude、Codex 等 AI 编码代理统一到一个界面中编排的桌面应用与守护进程。） `added 2027-01-01`
@@ -441,6 +447,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Code Assistant
 
+- [Helios](https://www.tolsai.com/tools/helios) — Desktop workspace for running and orchestrating coding agents like Codex, Claude Code, and Cursor. （[中文](https://www.tolsai.com/zh/tools/helios)：Helios 是一个用于运行和编排 Codex、Claude Code、Cursor 等编码代理的桌面工作区。） `added 2027-01-02`
 - [ChatDBG](https://www.tolsai.com/tools/chatdbg) — AI debugging assistant that integrates LLMs into pdb, lldb and gdb to explain crashes and suggest fixes. （[中文](https://www.tolsai.com/zh/tools/chatdbg)：将大语言模型集成进 pdb、lldb、gdb 的 AI 调试助手，可解释崩溃原因并给出修复建议。） `added 2026-12-31`
 - [OpenDesign MCP](https://www.tolsai.com/tools/opendesign-mcp-ui-components-coding-agents) — Find ready-made UI components from coding agents （[中文](https://www.tolsai.com/zh/tools/opendesign-mcp-ui-components-coding-agents)：让编程代理查找现成界面组件的 MCP 工具） `added 2026-12-31`
 - [GGFAT](https://www.tolsai.com/tools/ggfat) — Local coding agent that runs large GGUF models on Apple Silicon or Linux and only finishes when your tests pass. （[中文](https://www.tolsai.com/zh/tools/ggfat)：本地编码代理，可在 Apple Silicon 或 Linux 上运行超大 GGUF 模型，并在测试通过后才算完成任务。） `added 2026-12-30`
@@ -526,6 +533,8 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Code Review
 
+- [Quickreview](https://www.tolsai.com/tools/quickreview) — Native Mac app for reviewing local diffs and GitHub pull requests with AI coding agents. （[中文](https://www.tolsai.com/zh/tools/quickreview)：一款原生 Mac 应用，可结合 AI 编码代理审查本地代码变更和 GitHub 拉取请求。） `added 2027-01-02`
+- [SilentDiff](https://www.tolsai.com/tools/silentdiff-ai-coding-agent-diff-auditor) — Local CLI to audit what AI coding agents actually changed （[中文](https://www.tolsai.com/zh/tools/silentdiff-ai-coding-agent-diff-auditor)：合并前审计 AI 编程代理实际改动的本地免费 CLI） `added 2027-01-02`
 - [Vortex](https://www.tolsai.com/tools/vortex) — Vortex is a GitHub App that reviews pull requests with repo-aware inline comments and checks. （[中文](https://www.tolsai.com/zh/tools/vortex)：Vortex 是一款 GitHub 应用，可对拉取请求进行仓库感知的 AI 代码审查并给出行内评论。） `added 2026-12-30`
 - [Viewtower](https://www.tolsai.com/tools/viewtower-ai-coding-governance-platform) — AI coding governance platform for engineering teams to monitor AI coding agents, attribute code to humans or AI, and audit agent actions （[中文](https://www.tolsai.com/zh/tools/viewtower-ai-coding-governance-platform)：面向工程团队的 AI 编程治理平台，集中查看 AI 编程智能体的使用情况、代码归属和操作审计） `added 2026-12-17`
 - [Taskless](https://www.tolsai.com/tools/taskless-deterministic-rules-for-ai-agents) — Rules for AI coding agents: turn team conventions into checks that run on every commit and pull request. （[中文](https://www.tolsai.com/zh/tools/taskless-deterministic-rules-for-ai-agents)：给 AI 编程 Agent 的规则：把团队约定变成每次提交和 PR 都会执行的检查。） `added 2026-11-23`
@@ -563,6 +572,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Design Assistant
 
+- [AI Pose Gallery](https://www.tolsai.com/tools/ai-pose-gallery-character-reference-workbench) — Open-source 4-in-1 AI character reference workbench and ComfyUI plugin （[中文](https://www.tolsai.com/zh/tools/ai-pose-gallery-character-reference-workbench)：开源四合一 AI 角色参考工作台与 ComfyUI 插件） `added 2027-01-02`
 - [Bezier](https://www.tolsai.com/tools/bezier-agentic-hardware-engineering-cad) — Agentic hardware engineering platform that builds parametric CAD and reviews drawings （[中文](https://www.tolsai.com/zh/tools/bezier-agentic-hardware-engineering-cad)：面向硬件团队的 Agent 工程平台，可生成参数化 CAD 并审查图纸） `added 2026-12-23`
 - [TasteLab](https://www.tolsai.com/tools/tastelab-ui-design-calibration-mcp) — local web interface and MCP server from PostHog where a coding agent shows UI sketches and copy variants for you to review in the browser before production code （[中文](https://www.tolsai.com/zh/tools/tastelab-ui-design-calibration-mcp)：PostHog 开源的本地界面与 MCP 服务器，让编程智能体在写正式代码前展示界面草图、文案方案，由你在浏览器中评审） `added 2026-12-17`
 - [Unlimited-SVG](https://www.tolsai.com/tools/unlimited-svg) — Turn a raster image into editable SVG vector artwork with Baidu’s image-to-SVG model. （[中文](https://www.tolsai.com/zh/tools/unlimited-svg)：把位图转换成可编辑的 SVG 矢量图。） `added 2026-12-09`
@@ -584,6 +594,8 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Developer Tools
 
+- [Circle to Fix](https://www.tolsai.com/tools/circle-to-fix) — Dev-only overlay that circles UI bugs and hands annotated screenshots plus DOM data to AI coding agents. （[中文](https://www.tolsai.com/zh/tools/circle-to-fix)：开发期覆盖层，圈选界面问题后把标注截图与 DOM 信息交给 AI 编码代理。） `added 2027-01-02`
+- [Motty](https://www.tolsai.com/tools/motty-native-ssh-mcp-workbench) — Native Go SSH, SFTP, VNC/RDP client with AI assistant and MCP （[中文](https://www.tolsai.com/zh/tools/motty-native-ssh-mcp-workbench)：内置 AI 助手与 MCP 的开源 Go 原生 SSH 远程工作台） `added 2027-01-02`
 - [Warp TTS](https://www.tolsai.com/tools/warp-tts-browser-webassembly-english-speech) — Local English text-to-speech for web browsers （[中文](https://www.tolsai.com/zh/tools/warp-tts-browser-webassembly-english-speech)：在浏览器本地运行的英语文本转语音） `added 2026-12-31`
 - [Canvas Pulse MCP](https://www.tolsai.com/tools/canvas-pulse-mcp-ai-webgl-canvas-debugging) — Help AI agents debug Canvas and WebGL apps （[中文](https://www.tolsai.com/zh/tools/canvas-pulse-mcp-ai-webgl-canvas-debugging)：帮助 AI 代理调试 Canvas 和 WebGL 应用） `added 2026-12-31`
 - [Kanti TTS](https://www.tolsai.com/tools/kanti-tts-english-text-to-speech-microcontrollers) — Open-source English speech synthesis for microcontrollers （[中文](https://www.tolsai.com/zh/tools/kanti-tts-english-text-to-speech-microcontrollers)：面向微控制器的开源英语语音合成模型） `added 2026-12-30`
@@ -1058,6 +1070,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Research Papers
 
+- [Science Signals](https://www.tolsai.com/tools/science-signals-daily-ai-paper-briefing) — Free AI daily digest of the 5 most important science papers （[中文](https://www.tolsai.com/zh/tools/science-signals-daily-ai-paper-briefing)：免费 AI 每日精选 5 篇重要科学论文并用通俗语言解读） `added 2027-01-02`
 - [PaperOrchestra](https://www.tolsai.com/tools/google-paperorchestra-ai-paper-writing) — Google Research's open-source multi-agent framework that turns ideas and experiment logs into submission-ready LaTeX papers. （[中文](https://www.tolsai.com/zh/tools/google-paperorchestra-ai-paper-writing)：Google Research 开源的多智能体框架，把研究想法和实验日志写成可投稿的 LaTeX 论文。） `added 2026-11-17`
 
 ## AI Research Tool
@@ -1087,6 +1100,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Search Engine
 
+- [NovaG3](https://www.tolsai.com/tools/novag3) — NovaG3 lets ChatGPT or Claude search 1.4 billion historical genealogy records via MCP. （[中文](https://www.tolsai.com/zh/tools/novag3)：NovaG3 是面向 AI 应用的历史档案检索服务，可通过 MCP 接入 ChatGPT 或 Claude 查询家谱记录。） `added 2027-01-02`
 - [Ateve](https://www.tolsai.com/tools/ateve) — Ateve is a search API that gives AI agents real-time, entity-level web data for grounding and verification. （[中文](https://www.tolsai.com/zh/tools/ateve)：Ateve 是面向 AI 代理的搜索 API，提供实时、实体级网页数据用于检索与验证。） `added 2026-12-25`
 - [Media Search](https://www.tolsai.com/tools/media-search-offline-semantic-search-android) — offline semantic search app for Android that indexes local photos, videos, audio and documents on the device （[中文](https://www.tolsai.com/zh/tools/media-search-offline-semantic-search-android)：安卓上的离线语义搜索应用，在设备本地为照片、视频、音频和文档建立索引，可按含义搜索） `added 2026-12-17`
 - [Vane](https://www.tolsai.com/tools/vane-ai-answering-engine) — Self-hosted, privacy-focused AI answering engine (formerly Perplexica) that searches the web via SearxNG and answers with cited sources, using local or cloud LLMs. （[中文](https://www.tolsai.com/zh/tools/vane-ai-answering-engine)：可自托管、注重隐私的 AI 问答搜索引擎（原名 Perplexica）：经 SearxNG 联网检索，用本地或云端大模型给出带引用来源的答案。） `added 2026-11-02`
@@ -1121,6 +1135,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI SEO Tools
 
+- [agent-web-ranker](https://www.tolsai.com/tools/agent-web-ranker) — Open-source CLI and coding-agent skill for auditing technical SEO and AI-agent readiness across AI search leaderboards. （[中文](https://www.tolsai.com/zh/tools/agent-web-ranker)：开源零依赖 CLI 与编码代理技能，用于审计网站技术 SEO、AI 搜索引擎可见性及 AI 代理就绪度排行榜表现。） `added 2027-01-02`
 - [Wellows](https://www.tolsai.com/tools/wellows-ai-visibility-platform) — Wellows: an AI visibility platform for brands and agencies （[中文](https://www.tolsai.com/zh/tools/wellows-ai-visibility-platform)：Wellows：监测品牌在 ChatGPT 等 AI 回答里的可见度） `added 2026-12-03`
 - [CiteSieve](https://www.tolsai.com/tools/citesieve-ai-search-visibility-geo-tracker) — GEO tracker that shows which brands ChatGPT, Gemini and Google AI Mode name and cite. （[中文](https://www.tolsai.com/zh/tools/citesieve-ai-search-visibility-geo-tracker)：查 ChatGPT、Gemini 回答里提不提你的品牌、引用哪些网页。） `added 2026-11-27`
 - [Byname](https://www.tolsai.com/tools/byname-ai-answer-brand-tracker) — Open-source, self-hosted tool that checks whether ChatGPT, Google and Claude name your product. （[中文](https://www.tolsai.com/zh/tools/byname-ai-answer-brand-tracker)：开源自托管工具，查看 ChatGPT、Google、Claude 回答买家问题时是否提到你的产品。） `added 2026-11-25`
@@ -1159,6 +1174,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Speech-to-Text
 
+- [oreille](https://www.tolsai.com/tools/oreille) — Local MCP server that gives AI assistants timed transcripts, voice measures, sound tags and spectrograms from audio. （[中文](https://www.tolsai.com/zh/tools/oreille)：本地 MCP 服务器，为 AI 助手提供带时间戳的语音转写、语音特征测量、声音标签与频谱图。） `added 2027-01-02`
 - [VidBee](https://www.tolsai.com/tools/vidbee-local-transcription-video-library) — VidBee: free open-source desktop video and audio library that downloads from 1,000+ sites, transcribes locally with speaker labels, and summarizes or translates with AI （[中文](https://www.tolsai.com/zh/tools/vidbee-local-transcription-video-library)：VidBee：免费开源的桌面视频与音频库，支持从 1000 多个网站下载，在本机转写并标注说话人，再用 AI 总结、翻译或提问） `added 2026-12-15`
 - [Wispr Flow](https://www.tolsai.com/tools/wispr-flow) — Wispr Flow: voice-to-text dictation that works in any app （[中文](https://www.tolsai.com/zh/tools/wispr-flow)：Wispr Flow：在任意应用中把口授转成清晰文字的语音输入工具） `added 2026-12-07`
 - [Keyvo](https://www.tolsai.com/tools/keyvo) — Keyvo: speak, then get cleaned-up text in place （[中文](https://www.tolsai.com/zh/tools/keyvo)：Keyvo：按住快捷键说话、在当前输入框打出清理后的文字） `added 2026-12-06`
@@ -1286,6 +1302,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Video Enhancer
 
+- [AutoEditor](https://www.tolsai.com/tools/autoeditor-ai-retention-video-editor) — Retention-focused AI video editor that cuts dead air and paces hooks （[中文](https://www.tolsai.com/zh/tools/autoeditor-ai-retention-video-editor)：以完播率与留存为核心的长视频 AI 自动剪辑工具） `added 2027-01-02`
 - [Vezur AI](https://www.tolsai.com/tools/vezur-ai) — Browser-based AI video enhancer that reduces noise and compression artifacts, sharpens detail and upscales video up to 4x. （[中文](https://www.tolsai.com/zh/tools/vezur-ai)：在线 AI 视频画质增强：去噪、去压缩伪影、锐化细节，最高 4 倍超分。） `added 2026-10-24`
 
 ## AI Video Generator
@@ -1355,6 +1372,7 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 
 ## AI Writing Assistants
 
+- [eprime.md](https://www.tolsai.com/tools/eprime-md) — An installable agent skill that rewrites text in E-Prime, English without any form of "to be". （[中文](https://www.tolsai.com/zh/tools/eprime-md)：一个可安装的代理技能，指导 AI 代理用不含任何 be 动词的 E-Prime 风格改写文本。） `added 2027-01-02`
 - [XST Writing Assistant](https://www.tolsai.com/tools/xst-writing-assistant) — An English writing assistant that rewrites paragraphs to improve clarity and flow, with a free 300-word trial. （[中文](https://www.tolsai.com/zh/tools/xst-writing-assistant)：一款英文写作助手，可改写段落以提升清晰度与流畅度，并提供 300 词免费试用。） `added 2026-12-31`
 - [Timbre](https://www.tolsai.com/tools/timbre-ai-writing-voice) — Timbre: a profile that helps AI write in your voice （[中文](https://www.tolsai.com/zh/tools/timbre-ai-writing-voice)：Timbre：让常用 AI 学会按你的文风写） `added 2026-12-03`
 - [Semantic Zoom](https://www.tolsai.com/tools/semantic-zoom-mac-app-plain-english-rewriter) — Mac app that turns workplace English into plain English and makes your replies sound natural. （[中文](https://www.tolsai.com/zh/tools/semantic-zoom-mac-app-plain-english-rewriter)：Mac 英文邮件润色和翻译助手：把地道英文读懂，把中式英语改自然） `added 2026-11-29`
@@ -1478,6 +1496,11 @@ All daily lists: [daily/](daily/) · Latest: [2027-01-01](daily/2027-01-01.md) �
 ## Long Video To Short Video AI
 
 - [SupoClip](https://www.tolsai.com/tools/supoclip-open-source-opusclip-alternative) — Open-source OpusClip alternative: AI finds the best moments in long videos and renders vertical clips with subtitles. （[中文](https://www.tolsai.com/zh/tools/supoclip-open-source-opusclip-alternative)：开源的 OpusClip 替代品：AI 从长视频里找出高光片段，生成带字幕的竖版短视频。） `added 2026-11-15`
+
+## Open Source
+
+- [Tundra](https://www.tolsai.com/tools/tundra-ampere-llm-inference-engine) — Open-source Ampere-first C++ LLM inference engine （[中文](https://www.tolsai.com/zh/tools/tundra-ampere-llm-inference-engine)：面向 NVIDIA Ampere 架构优化的开源 C++ 大模型推理引擎） `added 2027-01-02`
+- [Trapman](https://www.tolsai.com/tools/trapman-ai-attack-agent-honeypot-maze) — Endless open-source honeypot maze for AI attack agents （[中文](https://www.tolsai.com/zh/tools/trapman-ai-attack-agent-honeypot-maze)：面向自主 AI 攻击智能体的开源无限蜜罐迷宫） `added 2027-01-02`
 
 ## Open Source AI Models
 
